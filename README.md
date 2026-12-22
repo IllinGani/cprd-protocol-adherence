@@ -23,6 +23,46 @@ Among multi-paper umbrella protocols (210 of 1,101 linked protocols produced 2 t
 
 ![PRISMA 2020 Flow Diagram](outputs/osf_bundle/figures/fig1_prisma_cprd_flow.png)
 
+## How the Brummie Researcher Lab Was Used
+
+This exploratory project was built and orchestrated using the **Brummie Researcher Lab** ([illingani.co.uk](https://illingani.co.uk)), a multi-agent academic research workflow designed to pair specialist AI agents with structured epidemiological protocols, automated testing, and independent verification gates. Rather than relying on a single ad-hoc prompt, the study ran as a modular, test-driven research pipeline coordinated by a Principal Investigator (PI) agent directing specialist roles across extraction, literature enrichment, causal/statistical design, independent review, and scientific visualisation.
+
+```mermaid
+flowchart TD
+    PI["Human Researcher & PI Coordinator (Scope, Ethics & Final Decisions)"]
+    E1["Data Engineering & Extraction (Live CPRD Portals + PubMed/Europe PMC/OpenAlex)"]
+    E2["Quantitative & Linkage Specialists (Tiered Cascade, Tier 1B Repair & Multiplicity)"]
+    E3["Systematic Review & Adherence Coders (6-Domain Rubric & Drift Separation)"]
+    QA1["Independent Blinded Reviewer & Peer-Reviewer #2 (n = 83 Kappa Audit + Cold-Start Rubric)"]
+    QA2["Automated Verification Gate (109 Pytest Checks + 59 Locked Metric Reconciliations)"]
+    FIG["Scientific Figure Designer (PRISMA 2020 & Okabe-Ito Publication Figures)"]
+    HUM["Next Step: Human Epidemiologist Verification (Required Before Journal Submission)"]
+
+    PI --> E1
+    E1 --> E2
+    E2 --> E3
+    E3 --> QA1
+    E2 --> QA2
+    QA1 --> QA2
+    QA2 --> FIG
+    FIG --> HUM
+```
+
+### How each lab role contributed
+
+| Research Stage | Brummie Researcher Lab Role | Concrete Output in This Repository |
+| --- | --- | --- |
+| Scoping & governance | Human Researcher + PI Coordinator + Lab Administrator | Defined research questions, enforced aggregate-only public privacy boundaries, and tracked verification gates |
+| Portal scraping & enrichment | Quantitative Pipeline & Literature Specialists | Extracted 3,433 approved studies and 3,824 bibliography entries; enriched abstracts and OA full text via PubMed, Europe PMC, CrossRef, and OpenAlex (`src/cprd_adherence/scraper.py`, `enricher.py`, `external_search.py`) |
+| Linkage & bias repair | Quantitative Statistician & Empirical Challenger | Built the tiered linkage cascade, identified and removed 59 Tier 1B zero-padding ID collisions, and ran stratified IPW precision/recall audits (`linkage.py`, `audit.py`) |
+| Adherence & multiplicity | Public Health / Systematic Reviewer | Operationalised the six-domain rubric, separated preparatory sub-studies from protocol drift, and ran protocol-level union sensitivity analysis (`adherence.py`, `classification.py`) |
+| Independent QA | Blinded Reviewer + Peer Reviewer ("Reviewer #2") | Performed blinded secondary coding (`n = 83`, kappa = 0.802), empirical challenge checks, and 109 automated pytest assertions (`tests/`) |
+| Figures & reporting | Scientific Figure Designer & Academic Editor | Generated the PRISMA 2020 flow diagram and Okabe-Ito colourblind-safe figures (`outputs/figures/`) |
+
+### What AI automated vs what still requires human judgement
+
+The Brummie Researcher Lab automated the heavy engineering and meta-research scaffolding: scraping, API enrichment, regex protocol-ID extraction, collision auditing, unit testing, metric reconciliation, and reproducible figure generation. However, **automated coding is not a substitute for human epidemiological review**. Before any findings are submitted for peer-reviewed publication, human epidemiologists must independently adjudicate flagged protocol-paper pairs and interpret them alongside CPRD's confidential amendment process.
+
 ## Methods
 
 ### 1. Live Portal Extraction
