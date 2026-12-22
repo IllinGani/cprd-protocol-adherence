@@ -25,6 +25,10 @@ Among multi-paper umbrella protocols (210 of 1,101 linked protocols produced 2 t
 
 ## How the Brummie Researcher Lab Was Used
 
+![Brummie Researcher Lab CPRD Workflow Demo](outputs/figures/brummie_lab_cprd_demo.gif)
+
+*20-second animated walkthrough of the workflow (full 720p MP4 also available at [`outputs/figures/brummie_lab_cprd_demo.mp4`](outputs/figures/brummie_lab_cprd_demo.mp4)).*
+
 This exploratory project was built and orchestrated using the **Brummie Researcher Lab** ([illingani.co.uk](https://illingani.co.uk)), a multi-agent academic research workflow designed to pair specialist AI agents with structured epidemiological protocols, automated testing, and independent verification gates. Rather than relying on a single ad-hoc prompt, the study ran as a modular, test-driven research pipeline coordinated by a Principal Investigator (PI) agent directing specialist roles across extraction, literature enrichment, causal/statistical design, independent review, and scientific visualisation.
 
 ```mermaid
