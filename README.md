@@ -1,5 +1,8 @@
 # Protocol-to-Publication Linkage and Adherence Across CPRD Studies
 
+> **Disclaimer: Preliminary AI-Assisted Analysis (Not Yet Verified by Human Reviewers)**  
+> This repository presents an exploratory, automated feasibility study generated using AI-assisted extraction, linkage, and coding workflows. All linkage counts, domain classifications, and aggregate adherence figures have **not yet been independently verified by human epidemiologists** and should not be cited as peer-reviewed evidence or treated as an audit of any individual study, investigator, institution, or journal. Full confidential CPRD protocols and approved ISAC/RDG amendments are not publicly available.
+
 This repository contains the reproducible extraction, enrichment, linkage, auditing, and protocol-adherence evaluation pipeline for Clinical Practice Research Datalink (CPRD) studies, comparing live approved protocols (`https://www.cprd.com/approved-studies`) against published literature (`https://www.cprd.com/bibliography`, Europe PMC, OpenAlex, and cross-checked against the 2025 *European Journal of Epidemiology* scientometric CPRD corpus, DOI `10.1007/s10654-025-01347-1`).
 
 ## Overview
