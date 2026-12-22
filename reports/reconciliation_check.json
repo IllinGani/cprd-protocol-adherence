@@ -1,0 +1,226 @@
+{
+  "generated_utc": "2026-12-22T08:56:37Z",
+  "status": "PASS",
+  "discrepancies": 0,
+  "md_path": "/Users/simple/teamwork_projects/cprd_protocol_adherence/reports/cprd_feasibility_report.md",
+  "docx_path": "/Users/simple/teamwork_projects/cprd_protocol_adherence/reports/cprd_feasibility_report.docx",
+  "evidence_path": "/Users/simple/teamwork_projects/cprd_protocol_adherence/outputs/tables/evidence_matrix.json",
+  "md_verify_numbers": {
+    "draft": "/Users/simple/teamwork_projects/cprd_protocol_adherence/reports/cprd_feasibility_report.md",
+    "evidence_files": [
+      "/Users/simple/teamwork_projects/cprd_protocol_adherence/outputs/tables/evidence_matrix.json"
+    ],
+    "locked_total": 59,
+    "locked_matched": 59,
+    "locked_missing": [],
+    "ungrounded_results": [],
+    "errors": [],
+    "warnings": [],
+    "ok": true
+  },
+  "docx_verify_numbers": {
+    "draft": "/Users/simple/teamwork_projects/cprd_protocol_adherence/reports/cprd_feasibility_report.docx",
+    "evidence_files": [
+      "/Users/simple/teamwork_projects/cprd_protocol_adherence/outputs/tables/evidence_matrix.json"
+    ],
+    "locked_total": 59,
+    "locked_matched": 59,
+    "locked_missing": [],
+    "ungrounded_results": [],
+    "errors": [],
+    "warnings": [],
+    "ok": true
+  },
+  "md_preflight": {
+    "body_words": 1427,
+    "estimated_pages": 6.2,
+    "errors": [],
+    "warnings": [],
+    "ok": true
+  },
+  "docx_preflight": {
+    "body_words": 1998,
+    "estimated_pages": 4.1,
+    "errors": [],
+    "warnings": [],
+    "ok": true
+  },
+  "docx_integrity": {
+    "zip_ok": true,
+    "media_files": [
+      "word/media/image1.png",
+      "word/media/image2.png",
+      "word/media/image3.png",
+      "word/media/image4.png",
+      "word/media/image5.png"
+    ],
+    "leftover_embed_tokens": 0,
+    "figure_files": {
+      "fig1_temporal_coverage": {
+        "png": true,
+        "svg": true
+      },
+      "fig2_linkage_funnel": {
+        "png": true,
+        "svg": true
+      },
+      "fig3_adherence_breakdown": {
+        "png": true,
+        "svg": true
+      },
+      "fig8_pair_vs_protocol_union_adherence": {
+        "png": true,
+        "svg": true
+      },
+      "fig9_cohort_flow_and_external_yield": {
+        "png": true,
+        "svg": true
+      }
+    },
+    "errors": []
+  },
+  "r5_cross_check": {
+    "applicable": true,
+    "checks": [
+      {
+        "check": "cohort_flow.approved_studies_total",
+        "lhs": 3433,
+        "rhs": 3433,
+        "ok": true
+      },
+      {
+        "check": "cohort_flow.approved_protocols_total",
+        "lhs": 3346,
+        "rhs": 3346,
+        "ok": true
+      },
+      {
+        "check": "cohort_flow.primary_adherence_pairs_total",
+        "lhs": 1366,
+        "rhs": 1366,
+        "ok": true
+      },
+      {
+        "check": "cohort_flow.unique_protocols_summary",
+        "lhs": 1089,
+        "rhs": 1089,
+        "ok": true
+      },
+      {
+        "check": "cohort_flow.protocols_linked_primary_results",
+        "lhs": 1089,
+        "rhs": 1089,
+        "ok": true
+      },
+      {
+        "check": "denom_sens.results_publications.protocols_linked",
+        "lhs": 1089,
+        "rhs": 1089,
+        "ok": true
+      },
+      {
+        "check": "denom_sens.results_publications.scored_pairs_n",
+        "lhs": 1366,
+        "rhs": 1366,
+        "ok": true
+      },
+      {
+        "check": "denom_sens.results_publications.discrepant_n",
+        "lhs": 150,
+        "rhs": 150,
+        "ok": true
+      },
+      {
+        "check": "mult_sens.protocol_union.n_units",
+        "lhs": 1089,
+        "rhs": 1089,
+        "ok": true
+      },
+      {
+        "check": "mult_sens.protocol_union.discrepant_n",
+        "lhs": 86,
+        "rhs": 86,
+        "ok": true
+      },
+      {
+        "check": "mult_sens.protocol_drift.true_drift_n",
+        "lhs": 100,
+        "rhs": 100,
+        "ok": true
+      },
+      {
+        "check": "adherence_summary.denominator",
+        "lhs": 1366,
+        "rhs": 1366,
+        "ok": true
+      },
+      {
+        "check": "adherence_summary.overall.aligned",
+        "lhs": 104,
+        "rhs": 104,
+        "ok": true
+      },
+      {
+        "check": "adherence_summary.overall.partially_aligned",
+        "lhs": 1055,
+        "rhs": 1055,
+        "ok": true
+      },
+      {
+        "check": "adherence_summary.overall.discrepant",
+        "lhs": 150,
+        "rhs": 150,
+        "ok": true
+      },
+      {
+        "check": "adherence_summary.overall.unverifiable",
+        "lhs": 57,
+        "rhs": 57,
+        "ok": true
+      },
+      {
+        "check": "discrepant_studies_list.count",
+        "lhs": 150,
+        "rhs": 150,
+        "ok": true
+      },
+      {
+        "check": "master_linked_pairs.primary_count",
+        "lhs": 1366,
+        "rhs": 1366,
+        "ok": true
+      },
+      {
+        "check": "master_linked_pairs.primary_discrepant",
+        "lhs": 150,
+        "rhs": 150,
+        "ok": true
+      },
+      {
+        "check": "protocol_union_adherence.row_count",
+        "lhs": 1089,
+        "rhs": 1089,
+        "ok": true
+      },
+      {
+        "check": "xlsx.min_12_sheets",
+        "lhs": true,
+        "rhs": true,
+        "ok": true
+      },
+      {
+        "check": "xlsx.Protocol_Union_Adherence.rows",
+        "lhs": 1089,
+        "rhs": 1089,
+        "ok": true
+      },
+      {
+        "check": "xlsx.Discrepant_Review.rows",
+        "lhs": 150,
+        "rhs": 150,
+        "ok": true
+      }
+    ],
+    "errors": []
+  }
+}

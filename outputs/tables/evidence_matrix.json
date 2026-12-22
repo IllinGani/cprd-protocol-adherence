@@ -1,0 +1,3729 @@
+{
+  "generated_utc": "2026-12-22T08:56:36Z",
+  "r2_r5_enabled": true,
+  "extraction": {
+    "run_started_utc": "2026-12-21T17:22:35Z",
+    "run_completed_utc": "2026-12-21T19:05:20Z",
+    "limit_applied": null,
+    "bibliography": {
+      "declared_header_total": 3825,
+      "scraped_count": 3824,
+      "coverage_pct": 100.0,
+      "detail_succeeded": 3824,
+      "detail_failed": 0,
+      "max_page_seen": 76,
+      "min_year": 1988,
+      "max_year": 2027,
+      "missing_fields": {
+        "publication_year": 0,
+        "journal": 2937,
+        "pmid": 2945,
+        "doi": 333,
+        "topics_raw": 3064
+      }
+    },
+    "approved_studies": {
+      "declared_header_total": 3433,
+      "scraped_count": 3433,
+      "coverage_pct": 100.0,
+      "detail_succeeded": 3433,
+      "detail_failed": 0,
+      "protocol_count": 3346,
+      "protocol_pct": 97.5,
+      "feasibility_count": 87,
+      "feasibility_pct": 2.5,
+      "unspecified_type_count": 0,
+      "min_year": 2015,
+      "max_year": 2026,
+      "missing_fields": {
+        "approval_year": 0,
+        "health_outcomes": 199,
+        "linkages": 520,
+        "lay_summary": 0,
+        "technical_summary": 0
+      },
+      "missing_health_outcomes_pct": 5.8
+    }
+  },
+  "enrichment": {
+    "available": true,
+    "total_records": 3824,
+    "with_abstract": 3734,
+    "with_abstract_pct": 97.6,
+    "with_oa_fulltext": 1821,
+    "with_oa_fulltext_pct": 47.6,
+    "with_pmcid": 2125,
+    "with_protocol_id_extracted": 1157,
+    "with_protocol_id_pct": 30.3,
+    "source_breakdown": {
+      "pubmed+epmc_doi": 233,
+      "pubmed+epmc_oa": 1803,
+      "pubmed": 209,
+      "epmc_doi+epmc_oa": 6,
+      "epmc_doi": 1221,
+      "none": 50,
+      "epmc_title_year": 283,
+      "pubmed+epmc_doi+crossref": 1,
+      "crossref": 6,
+      "pubmed+epmc_doi+epmc_oa": 3,
+      "epmc_title_year+epmc_oa": 9
+    },
+    "fallback_rejected_count": 2
+  },
+  "temporal": {
+    "annual_approved_studies": [
+      {
+        "year": 2015,
+        "total": 86,
+        "linked": 26,
+        "linkage_rate_pct": 30.2,
+        "protocol_total": 86,
+        "protocol_linked": 26,
+        "protocol_linkage_rate_pct": 30.2,
+        "feasibility_total": 0,
+        "feasibility_linked": 0
+      },
+      {
+        "year": 2016,
+        "total": 217,
+        "linked": 95,
+        "linkage_rate_pct": 43.8,
+        "protocol_total": 217,
+        "protocol_linked": 95,
+        "protocol_linkage_rate_pct": 43.8,
+        "feasibility_total": 0,
+        "feasibility_linked": 0
+      },
+      {
+        "year": 2017,
+        "total": 287,
+        "linked": 132,
+        "linkage_rate_pct": 46.0,
+        "protocol_total": 287,
+        "protocol_linked": 132,
+        "protocol_linkage_rate_pct": 46.0,
+        "feasibility_total": 0,
+        "feasibility_linked": 0
+      },
+      {
+        "year": 2018,
+        "total": 329,
+        "linked": 129,
+        "linkage_rate_pct": 39.2,
+        "protocol_total": 327,
+        "protocol_linked": 129,
+        "protocol_linkage_rate_pct": 39.4,
+        "feasibility_total": 2,
+        "feasibility_linked": 0
+      },
+      {
+        "year": 2019,
+        "total": 293,
+        "linked": 137,
+        "linkage_rate_pct": 46.8,
+        "protocol_total": 291,
+        "protocol_linked": 137,
+        "protocol_linkage_rate_pct": 47.1,
+        "feasibility_total": 2,
+        "feasibility_linked": 0
+      },
+      {
+        "year": 2020,
+        "total": 283,
+        "linked": 121,
+        "linkage_rate_pct": 42.8,
+        "protocol_total": 280,
+        "protocol_linked": 121,
+        "protocol_linkage_rate_pct": 43.2,
+        "feasibility_total": 3,
+        "feasibility_linked": 0
+      },
+      {
+        "year": 2021,
+        "total": 301,
+        "linked": 145,
+        "linkage_rate_pct": 48.2,
+        "protocol_total": 294,
+        "protocol_linked": 145,
+        "protocol_linkage_rate_pct": 49.3,
+        "feasibility_total": 7,
+        "feasibility_linked": 0
+      },
+      {
+        "year": 2022,
+        "total": 305,
+        "linked": 110,
+        "linkage_rate_pct": 36.1,
+        "protocol_total": 297,
+        "protocol_linked": 110,
+        "protocol_linkage_rate_pct": 37.0,
+        "feasibility_total": 8,
+        "feasibility_linked": 0
+      },
+      {
+        "year": 2023,
+        "total": 342,
+        "linked": 112,
+        "linkage_rate_pct": 32.7,
+        "protocol_total": 324,
+        "protocol_linked": 112,
+        "protocol_linkage_rate_pct": 34.6,
+        "feasibility_total": 18,
+        "feasibility_linked": 0
+      },
+      {
+        "year": 2024,
+        "total": 329,
+        "linked": 67,
+        "linkage_rate_pct": 20.4,
+        "protocol_total": 309,
+        "protocol_linked": 67,
+        "protocol_linkage_rate_pct": 21.7,
+        "feasibility_total": 20,
+        "feasibility_linked": 0
+      },
+      {
+        "year": 2025,
+        "total": 375,
+        "linked": 15,
+        "linkage_rate_pct": 4.0,
+        "protocol_total": 357,
+        "protocol_linked": 15,
+        "protocol_linkage_rate_pct": 4.2,
+        "feasibility_total": 18,
+        "feasibility_linked": 0
+      },
+      {
+        "year": 2026,
+        "total": 286,
+        "linked": 0,
+        "linkage_rate_pct": 0.0,
+        "protocol_total": 277,
+        "protocol_linked": 0,
+        "protocol_linkage_rate_pct": 0.0,
+        "feasibility_total": 9,
+        "feasibility_linked": 0
+      }
+    ],
+    "annual_bibliography": [
+      {
+        "year": 1988,
+        "total": 1,
+        "linked": 0,
+        "linkage_rate_pct": 0.0
+      },
+      {
+        "year": 1990,
+        "total": 2,
+        "linked": 0,
+        "linkage_rate_pct": 0.0
+      },
+      {
+        "year": 1991,
+        "total": 1,
+        "linked": 0,
+        "linkage_rate_pct": 0.0
+      },
+      {
+        "year": 1992,
+        "total": 9,
+        "linked": 0,
+        "linkage_rate_pct": 0.0
+      },
+      {
+        "year": 1993,
+        "total": 10,
+        "linked": 0,
+        "linkage_rate_pct": 0.0
+      },
+      {
+        "year": 1994,
+        "total": 9,
+        "linked": 0,
+        "linkage_rate_pct": 0.0
+      },
+      {
+        "year": 1995,
+        "total": 8,
+        "linked": 0,
+        "linkage_rate_pct": 0.0
+      },
+      {
+        "year": 1996,
+        "total": 7,
+        "linked": 0,
+        "linkage_rate_pct": 0.0
+      },
+      {
+        "year": 1997,
+        "total": 17,
+        "linked": 0,
+        "linkage_rate_pct": 0.0
+      },
+      {
+        "year": 1998,
+        "total": 30,
+        "linked": 0,
+        "linkage_rate_pct": 0.0
+      },
+      {
+        "year": 1999,
+        "total": 26,
+        "linked": 0,
+        "linkage_rate_pct": 0.0
+      },
+      {
+        "year": 2000,
+        "total": 52,
+        "linked": 0,
+        "linkage_rate_pct": 0.0
+      },
+      {
+        "year": 2001,
+        "total": 48,
+        "linked": 0,
+        "linkage_rate_pct": 0.0
+      },
+      {
+        "year": 2002,
+        "total": 56,
+        "linked": 0,
+        "linkage_rate_pct": 0.0
+      },
+      {
+        "year": 2003,
+        "total": 46,
+        "linked": 0,
+        "linkage_rate_pct": 0.0
+      },
+      {
+        "year": 2004,
+        "total": 68,
+        "linked": 0,
+        "linkage_rate_pct": 0.0
+      },
+      {
+        "year": 2005,
+        "total": 64,
+        "linked": 0,
+        "linkage_rate_pct": 0.0
+      },
+      {
+        "year": 2006,
+        "total": 58,
+        "linked": 0,
+        "linkage_rate_pct": 0.0
+      },
+      {
+        "year": 2007,
+        "total": 58,
+        "linked": 0,
+        "linkage_rate_pct": 0.0
+      },
+      {
+        "year": 2008,
+        "total": 65,
+        "linked": 0,
+        "linkage_rate_pct": 0.0
+      },
+      {
+        "year": 2009,
+        "total": 80,
+        "linked": 0,
+        "linkage_rate_pct": 0.0
+      },
+      {
+        "year": 2010,
+        "total": 67,
+        "linked": 0,
+        "linkage_rate_pct": 0.0
+      },
+      {
+        "year": 2011,
+        "total": 86,
+        "linked": 0,
+        "linkage_rate_pct": 0.0
+      },
+      {
+        "year": 2012,
+        "total": 104,
+        "linked": 0,
+        "linkage_rate_pct": 0.0
+      },
+      {
+        "year": 2013,
+        "total": 139,
+        "linked": 0,
+        "linkage_rate_pct": 0.0
+      },
+      {
+        "year": 2014,
+        "total": 160,
+        "linked": 0,
+        "linkage_rate_pct": 0.0
+      },
+      {
+        "year": 2015,
+        "total": 172,
+        "linked": 0,
+        "linkage_rate_pct": 0.0
+      },
+      {
+        "year": 2016,
+        "total": 227,
+        "linked": 10,
+        "linkage_rate_pct": 4.4
+      },
+      {
+        "year": 2017,
+        "total": 242,
+        "linked": 33,
+        "linkage_rate_pct": 13.6
+      },
+      {
+        "year": 2018,
+        "total": 274,
+        "linked": 74,
+        "linkage_rate_pct": 27.0
+      },
+      {
+        "year": 2019,
+        "total": 269,
+        "linked": 97,
+        "linkage_rate_pct": 36.1
+      },
+      {
+        "year": 2020,
+        "total": 243,
+        "linked": 109,
+        "linkage_rate_pct": 44.9
+      },
+      {
+        "year": 2021,
+        "total": 257,
+        "linked": 144,
+        "linkage_rate_pct": 56.0
+      },
+      {
+        "year": 2022,
+        "total": 253,
+        "linked": 155,
+        "linkage_rate_pct": 61.3
+      },
+      {
+        "year": 2023,
+        "total": 244,
+        "linked": 162,
+        "linkage_rate_pct": 66.4
+      },
+      {
+        "year": 2024,
+        "total": 196,
+        "linked": 123,
+        "linkage_rate_pct": 62.8
+      },
+      {
+        "year": 2025,
+        "total": 115,
+        "linked": 83,
+        "linkage_rate_pct": 72.2
+      },
+      {
+        "year": 2026,
+        "total": 60,
+        "linked": 40,
+        "linkage_rate_pct": 66.7
+      },
+      {
+        "year": 2027,
+        "total": 1,
+        "linked": 0,
+        "linkage_rate_pct": 0.0
+      }
+    ]
+  },
+  "linkage": {
+    "accepted_pairs_total": 1394,
+    "primary_results_pairs_total": 1366,
+    "excluded_non_results_pairs_total": 28,
+    "unique_linked_studies": 1099,
+    "unique_linked_publications": 1030,
+    "unique_linked_external_publications": 336,
+    "tie_flag_count": 7,
+    "tier3_candidates_count": 5686,
+    "link_origin_breakdown": {
+      "internal_existing": {
+        "all_pairs": 990,
+        "primary_pairs": 962
+      },
+      "internal_recovered": {
+        "all_pairs": 63,
+        "primary_pairs": 63
+      },
+      "external_epmc": {
+        "all_pairs": 19,
+        "primary_pairs": 19
+      },
+      "external_openalex": {
+        "all_pairs": 69,
+        "primary_pairs": 69
+      },
+      "external_epmc_openalex": {
+        "all_pairs": 253,
+        "primary_pairs": 253
+      }
+    },
+    "tier_breakdown": {
+      "Tier 1A": {
+        "count": 967,
+        "pct": 69.4
+      },
+      "Tier 1B": {
+        "count": 272,
+        "pct": 19.5
+      },
+      "Tier 2A": {
+        "count": 154,
+        "pct": 11.0
+      },
+      "Tier 2B": {
+        "count": 1,
+        "pct": 0.1
+      }
+    },
+    "confidence_breakdown": {
+      "definite": 1239,
+      "probable": 155
+    },
+    "approved_studies_overall": {
+      "total": 3433,
+      "linked": 1089,
+      "unlinked": 2344,
+      "linkage_rate_pct": 31.7
+    },
+    "protocols_overall": {
+      "total": 3346,
+      "linked": 1089,
+      "unlinked": 2257,
+      "linkage_rate_pct": 32.5
+    },
+    "protocols_overall_all_items": {
+      "total": 3346,
+      "linked": 1099,
+      "unlinked": 2247,
+      "linkage_rate_pct": 32.8
+    },
+    "feasibility_overall": {
+      "total": 87,
+      "linked": 0,
+      "unlinked": 87,
+      "linkage_rate_pct": 0.0
+    },
+    "bibliography_overall": {
+      "total": 3824,
+      "linked": 1030,
+      "unlinked": 2794,
+      "linkage_rate_pct": 26.9
+    },
+    "approved_strata": {
+      "2015_2021": {
+        "total": 1796,
+        "linked": 785,
+        "linkage_rate_pct": 43.7
+      },
+      "2022_2024": {
+        "total": 976,
+        "linked": 289,
+        "linkage_rate_pct": 29.6
+      },
+      "2025_2026": {
+        "total": 661,
+        "linked": 15,
+        "linkage_rate_pct": 2.3
+      },
+      "year_missing": {
+        "total": 0,
+        "linked": 0,
+        "linkage_rate_pct": 0.0
+      }
+    },
+    "protocol_strata": {
+      "2015_2021": {
+        "total": 1782,
+        "linked": 785,
+        "linkage_rate_pct": 44.1
+      },
+      "2022_2024": {
+        "total": 930,
+        "linked": 289,
+        "linkage_rate_pct": 31.1
+      },
+      "2025_2026": {
+        "total": 634,
+        "linked": 15,
+        "linkage_rate_pct": 2.4
+      },
+      "year_missing": {
+        "total": 0,
+        "linked": 0,
+        "linkage_rate_pct": 0.0
+      }
+    },
+    "bibliography_strata": {
+      "pre_2015": {
+        "total": 1271,
+        "linked": 0,
+        "linkage_rate_pct": 0.0
+      },
+      "2015_2024": {
+        "total": 2377,
+        "linked": 907,
+        "linkage_rate_pct": 38.2
+      },
+      "2025_2027": {
+        "total": 176,
+        "linked": 123,
+        "linkage_rate_pct": 69.9
+      },
+      "year_missing": {
+        "total": 0,
+        "linked": 0,
+        "linkage_rate_pct": 0.0
+      }
+    }
+  },
+  "lag": {
+    "pair_level_all": {
+      "n": 1366,
+      "median": 3.0,
+      "q25": 2.0,
+      "q75": 4.0,
+      "iqr": 2.0,
+      "min": -1.0,
+      "max": 9.0,
+      "mean": 2.8,
+      "negative_lag_count": 4
+    },
+    "pair_level_protocol": {
+      "n": 1366,
+      "median": 3.0,
+      "q25": 2.0,
+      "q75": 4.0,
+      "iqr": 2.0,
+      "min": -1.0,
+      "max": 9.0,
+      "mean": 2.8,
+      "negative_lag_count": 4
+    },
+    "pair_level_feasibility": {
+      "n": 0,
+      "median": null,
+      "q25": null,
+      "q75": null,
+      "iqr": null,
+      "min": null,
+      "max": null,
+      "mean": null,
+      "negative_lag_count": 0
+    },
+    "protocol_min_lag_all": {
+      "n": 1089,
+      "median": 2.0,
+      "q25": 2.0,
+      "q75": 3.0,
+      "iqr": 1.0,
+      "min": -1.0,
+      "max": 9.0,
+      "mean": 2.6,
+      "negative_lag_count": 4
+    },
+    "protocol_min_lag_protocol_only": {
+      "n": 1089,
+      "median": 2.0,
+      "q25": 2.0,
+      "q75": 3.0,
+      "iqr": 1.0,
+      "min": -1.0,
+      "max": 9.0,
+      "mean": 2.6,
+      "negative_lag_count": 4
+    }
+  },
+  "audit": {
+    "available": true,
+    "audit_scope": "baseline_pre_r1_internal_linkage",
+    "sample_total": 190,
+    "strata": {
+      "A": {
+        "n": 40,
+        "sample_n": 40,
+        "events": 2,
+        "pct": 5.0,
+        "ci_low_pct": 1.4,
+        "ci_high_pct": 16.5,
+        "label": "A_tier1",
+        "population_n": 809
+      },
+      "B": {
+        "n": 48,
+        "sample_n": 50,
+        "events": 4,
+        "pct": 8.3,
+        "ci_low_pct": 3.3,
+        "ci_high_pct": 19.6,
+        "label": "B_tier2",
+        "population_n": 165
+      },
+      "C": {
+        "n": 48,
+        "sample_n": 50,
+        "events": 16,
+        "pct": 33.3,
+        "ci_low_pct": 21.7,
+        "ci_high_pct": 47.5,
+        "label": "C_unmatched_approved_2015_2022",
+        "population_n": 1411
+      },
+      "D": {
+        "n": 49,
+        "sample_n": 50,
+        "events": 21,
+        "pct": 42.9,
+        "ci_low_pct": 30.0,
+        "ci_high_pct": 56.7,
+        "label": "D_unmatched_bib_2016_plus",
+        "population_n": 1480
+      }
+    },
+    "ipw_precision": {
+      "n": null,
+      "sample_n": null,
+      "events": null,
+      "pct": 94.4,
+      "ci_low_pct": 88.2,
+      "ci_high_pct": 99.3
+    },
+    "ipw_recall": {
+      "n": null,
+      "sample_n": null,
+      "events": null,
+      "pct": 57.6,
+      "ci_low_pct": 51.7,
+      "ci_high_pct": 64.5
+    }
+  },
+  "external_verification_audit": {
+    "available": true,
+    "sample_n": 50,
+    "confirmed_valid_n": 50,
+    "text_grounded_n": 44,
+    "precision_pct": 100.0,
+    "ci_low_pct": 92.9,
+    "ci_high_pct": 100.0,
+    "by_source": {}
+  },
+  "adherence": {
+    "total_pairs_scored": 1394,
+    "protocol_pairs_count": 1366,
+    "protocol_excluded_non_results_count": 28,
+    "feasibility_pairs_count": 0,
+    "all_pairs": {
+      "total": 1394,
+      "denominator": 1394,
+      "evaluable_overall": 1336,
+      "overall_counts": {
+        "aligned": 106,
+        "partially_aligned": 1075,
+        "discrepant": 155,
+        "unverifiable": 58
+      },
+      "overall_pct_all": {
+        "aligned": 7.6,
+        "partially_aligned": 77.1,
+        "discrepant": 11.1,
+        "unverifiable": 4.2
+      },
+      "overall_pct_evaluable": {
+        "aligned": 7.9,
+        "partially_aligned": 80.5,
+        "discrepant": 11.6
+      },
+      "d4_single_arm_count": 307,
+      "domains": {
+        "d1_data_linkages": {
+          "label": "D1. Data & Linkages",
+          "total": 1394,
+          "evaluable": 1294,
+          "counts": {
+            "aligned": 531,
+            "partially_aligned": 753,
+            "discrepant": 10,
+            "unverifiable": 100
+          },
+          "pct_all": {
+            "aligned": 38.1,
+            "partially_aligned": 54.0,
+            "discrepant": 0.7,
+            "unverifiable": 7.2
+          },
+          "pct_evaluable": {
+            "aligned": 41.0,
+            "partially_aligned": 58.2,
+            "discrepant": 0.8
+          }
+        },
+        "d2_design_population": {
+          "label": "D2. Design & Population",
+          "total": 1394,
+          "evaluable": 1328,
+          "counts": {
+            "aligned": 583,
+            "partially_aligned": 697,
+            "discrepant": 48,
+            "unverifiable": 66
+          },
+          "pct_all": {
+            "aligned": 41.8,
+            "partially_aligned": 50.0,
+            "discrepant": 3.4,
+            "unverifiable": 4.7
+          },
+          "pct_evaluable": {
+            "aligned": 43.9,
+            "partially_aligned": 52.5,
+            "discrepant": 3.6
+          }
+        },
+        "d3_exposure": {
+          "label": "D3. Exposure",
+          "total": 1394,
+          "evaluable": 1330,
+          "counts": {
+            "aligned": 874,
+            "partially_aligned": 385,
+            "discrepant": 71,
+            "unverifiable": 64
+          },
+          "pct_all": {
+            "aligned": 62.7,
+            "partially_aligned": 27.6,
+            "discrepant": 5.1,
+            "unverifiable": 4.6
+          },
+          "pct_evaluable": {
+            "aligned": 65.7,
+            "partially_aligned": 28.9,
+            "discrepant": 5.3
+          }
+        },
+        "d4_comparator": {
+          "label": "D4. Comparator",
+          "total": 1394,
+          "evaluable": 1320,
+          "counts": {
+            "aligned": 1061,
+            "partially_aligned": 182,
+            "discrepant": 77,
+            "unverifiable": 74
+          },
+          "pct_all": {
+            "aligned": 76.1,
+            "partially_aligned": 13.1,
+            "discrepant": 5.5,
+            "unverifiable": 5.3
+          },
+          "pct_evaluable": {
+            "aligned": 80.4,
+            "partially_aligned": 13.8,
+            "discrepant": 5.8
+          }
+        },
+        "d5_outcomes": {
+          "label": "D5. Outcomes",
+          "total": 1394,
+          "evaluable": 1326,
+          "counts": {
+            "aligned": 405,
+            "partially_aligned": 828,
+            "discrepant": 93,
+            "unverifiable": 68
+          },
+          "pct_all": {
+            "aligned": 29.1,
+            "partially_aligned": 59.4,
+            "discrepant": 6.7,
+            "unverifiable": 4.9
+          },
+          "pct_evaluable": {
+            "aligned": 30.5,
+            "partially_aligned": 62.4,
+            "discrepant": 7.0
+          }
+        },
+        "d6_methods": {
+          "label": "D6. Analytical Methods",
+          "total": 1394,
+          "evaluable": 1265,
+          "counts": {
+            "aligned": 617,
+            "partially_aligned": 573,
+            "discrepant": 75,
+            "unverifiable": 129
+          },
+          "pct_all": {
+            "aligned": 44.3,
+            "partially_aligned": 41.1,
+            "discrepant": 5.4,
+            "unverifiable": 9.3
+          },
+          "pct_evaluable": {
+            "aligned": 48.8,
+            "partially_aligned": 45.3,
+            "discrepant": 5.9
+          }
+        }
+      }
+    },
+    "protocol_primary": {
+      "total": 1366,
+      "denominator": 1366,
+      "evaluable_overall": 1309,
+      "overall_counts": {
+        "aligned": 104,
+        "partially_aligned": 1055,
+        "discrepant": 150,
+        "unverifiable": 57
+      },
+      "overall_pct_all": {
+        "aligned": 7.6,
+        "partially_aligned": 77.2,
+        "discrepant": 11.0,
+        "unverifiable": 4.2
+      },
+      "overall_pct_evaluable": {
+        "aligned": 7.9,
+        "partially_aligned": 80.6,
+        "discrepant": 11.5
+      },
+      "d4_single_arm_count": 301,
+      "domains": {
+        "d1_data_linkages": {
+          "label": "D1. Data & Linkages",
+          "total": 1366,
+          "evaluable": 1267,
+          "counts": {
+            "aligned": 522,
+            "partially_aligned": 735,
+            "discrepant": 10,
+            "unverifiable": 99
+          },
+          "pct_all": {
+            "aligned": 38.2,
+            "partially_aligned": 53.8,
+            "discrepant": 0.7,
+            "unverifiable": 7.2
+          },
+          "pct_evaluable": {
+            "aligned": 41.2,
+            "partially_aligned": 58.0,
+            "discrepant": 0.8
+          }
+        },
+        "d2_design_population": {
+          "label": "D2. Design & Population",
+          "total": 1366,
+          "evaluable": 1301,
+          "counts": {
+            "aligned": 568,
+            "partially_aligned": 689,
+            "discrepant": 44,
+            "unverifiable": 65
+          },
+          "pct_all": {
+            "aligned": 41.6,
+            "partially_aligned": 50.4,
+            "discrepant": 3.2,
+            "unverifiable": 4.8
+          },
+          "pct_evaluable": {
+            "aligned": 43.7,
+            "partially_aligned": 53.0,
+            "discrepant": 3.4
+          }
+        },
+        "d3_exposure": {
+          "label": "D3. Exposure",
+          "total": 1366,
+          "evaluable": 1303,
+          "counts": {
+            "aligned": 853,
+            "partially_aligned": 383,
+            "discrepant": 67,
+            "unverifiable": 63
+          },
+          "pct_all": {
+            "aligned": 62.4,
+            "partially_aligned": 28.0,
+            "discrepant": 4.9,
+            "unverifiable": 4.6
+          },
+          "pct_evaluable": {
+            "aligned": 65.5,
+            "partially_aligned": 29.4,
+            "discrepant": 5.1
+          }
+        },
+        "d4_comparator": {
+          "label": "D4. Comparator",
+          "total": 1366,
+          "evaluable": 1294,
+          "counts": {
+            "aligned": 1041,
+            "partially_aligned": 179,
+            "discrepant": 74,
+            "unverifiable": 72
+          },
+          "pct_all": {
+            "aligned": 76.2,
+            "partially_aligned": 13.1,
+            "discrepant": 5.4,
+            "unverifiable": 5.3
+          },
+          "pct_evaluable": {
+            "aligned": 80.4,
+            "partially_aligned": 13.8,
+            "discrepant": 5.7
+          }
+        },
+        "d5_outcomes": {
+          "label": "D5. Outcomes",
+          "total": 1366,
+          "evaluable": 1299,
+          "counts": {
+            "aligned": 392,
+            "partially_aligned": 819,
+            "discrepant": 88,
+            "unverifiable": 67
+          },
+          "pct_all": {
+            "aligned": 28.7,
+            "partially_aligned": 60.0,
+            "discrepant": 6.4,
+            "unverifiable": 4.9
+          },
+          "pct_evaluable": {
+            "aligned": 30.2,
+            "partially_aligned": 63.0,
+            "discrepant": 6.8
+          }
+        },
+        "d6_methods": {
+          "label": "D6. Analytical Methods",
+          "total": 1366,
+          "evaluable": 1239,
+          "counts": {
+            "aligned": 601,
+            "partially_aligned": 567,
+            "discrepant": 71,
+            "unverifiable": 127
+          },
+          "pct_all": {
+            "aligned": 44.0,
+            "partially_aligned": 41.5,
+            "discrepant": 5.2,
+            "unverifiable": 9.3
+          },
+          "pct_evaluable": {
+            "aligned": 48.5,
+            "partially_aligned": 45.8,
+            "discrepant": 5.7
+          }
+        }
+      }
+    },
+    "feasibility_exploratory": {
+      "total": 0,
+      "denominator": 0,
+      "evaluable_overall": 0,
+      "overall_counts": {
+        "aligned": 0,
+        "partially_aligned": 0,
+        "discrepant": 0,
+        "unverifiable": 0
+      },
+      "overall_pct_all": {
+        "aligned": 0.0,
+        "partially_aligned": 0.0,
+        "discrepant": 0.0,
+        "unverifiable": 0.0
+      },
+      "overall_pct_evaluable": {
+        "aligned": 0.0,
+        "partially_aligned": 0.0,
+        "discrepant": 0.0
+      },
+      "d4_single_arm_count": 0,
+      "domains": {
+        "d1_data_linkages": {
+          "label": "D1. Data & Linkages",
+          "total": 0,
+          "evaluable": 0,
+          "counts": {
+            "aligned": 0,
+            "partially_aligned": 0,
+            "discrepant": 0,
+            "unverifiable": 0
+          },
+          "pct_all": {
+            "aligned": 0.0,
+            "partially_aligned": 0.0,
+            "discrepant": 0.0,
+            "unverifiable": 0.0
+          },
+          "pct_evaluable": {
+            "aligned": 0.0,
+            "partially_aligned": 0.0,
+            "discrepant": 0.0
+          }
+        },
+        "d2_design_population": {
+          "label": "D2. Design & Population",
+          "total": 0,
+          "evaluable": 0,
+          "counts": {
+            "aligned": 0,
+            "partially_aligned": 0,
+            "discrepant": 0,
+            "unverifiable": 0
+          },
+          "pct_all": {
+            "aligned": 0.0,
+            "partially_aligned": 0.0,
+            "discrepant": 0.0,
+            "unverifiable": 0.0
+          },
+          "pct_evaluable": {
+            "aligned": 0.0,
+            "partially_aligned": 0.0,
+            "discrepant": 0.0
+          }
+        },
+        "d3_exposure": {
+          "label": "D3. Exposure",
+          "total": 0,
+          "evaluable": 0,
+          "counts": {
+            "aligned": 0,
+            "partially_aligned": 0,
+            "discrepant": 0,
+            "unverifiable": 0
+          },
+          "pct_all": {
+            "aligned": 0.0,
+            "partially_aligned": 0.0,
+            "discrepant": 0.0,
+            "unverifiable": 0.0
+          },
+          "pct_evaluable": {
+            "aligned": 0.0,
+            "partially_aligned": 0.0,
+            "discrepant": 0.0
+          }
+        },
+        "d4_comparator": {
+          "label": "D4. Comparator",
+          "total": 0,
+          "evaluable": 0,
+          "counts": {
+            "aligned": 0,
+            "partially_aligned": 0,
+            "discrepant": 0,
+            "unverifiable": 0
+          },
+          "pct_all": {
+            "aligned": 0.0,
+            "partially_aligned": 0.0,
+            "discrepant": 0.0,
+            "unverifiable": 0.0
+          },
+          "pct_evaluable": {
+            "aligned": 0.0,
+            "partially_aligned": 0.0,
+            "discrepant": 0.0
+          }
+        },
+        "d5_outcomes": {
+          "label": "D5. Outcomes",
+          "total": 0,
+          "evaluable": 0,
+          "counts": {
+            "aligned": 0,
+            "partially_aligned": 0,
+            "discrepant": 0,
+            "unverifiable": 0
+          },
+          "pct_all": {
+            "aligned": 0.0,
+            "partially_aligned": 0.0,
+            "discrepant": 0.0,
+            "unverifiable": 0.0
+          },
+          "pct_evaluable": {
+            "aligned": 0.0,
+            "partially_aligned": 0.0,
+            "discrepant": 0.0
+          }
+        },
+        "d6_methods": {
+          "label": "D6. Analytical Methods",
+          "total": 0,
+          "evaluable": 0,
+          "counts": {
+            "aligned": 0,
+            "partially_aligned": 0,
+            "discrepant": 0,
+            "unverifiable": 0
+          },
+          "pct_all": {
+            "aligned": 0.0,
+            "partially_aligned": 0.0,
+            "discrepant": 0.0,
+            "unverifiable": 0.0
+          },
+          "pct_evaluable": {
+            "aligned": 0.0,
+            "partially_aligned": 0.0,
+            "discrepant": 0.0
+          }
+        }
+      }
+    },
+    "protocol_by_evidence_depth": {
+      "full_text_oa": {
+        "count": 1125,
+        "pct_of_protocol_pairs": 82.4,
+        "total": 1125,
+        "denominator": 1125,
+        "evaluable_overall": 1125,
+        "overall_counts": {
+          "aligned": 81,
+          "partially_aligned": 911,
+          "discrepant": 133,
+          "unverifiable": 0
+        },
+        "overall_pct_all": {
+          "aligned": 7.2,
+          "partially_aligned": 81.0,
+          "discrepant": 11.8,
+          "unverifiable": 0.0
+        },
+        "overall_pct_evaluable": {
+          "aligned": 7.2,
+          "partially_aligned": 81.0,
+          "discrepant": 11.8
+        },
+        "d4_single_arm_count": 266,
+        "domains": {
+          "d1_data_linkages": {
+            "label": "D1. Data & Linkages",
+            "total": 1125,
+            "evaluable": 1125,
+            "counts": {
+              "aligned": 461,
+              "partially_aligned": 655,
+              "discrepant": 9,
+              "unverifiable": 0
+            },
+            "pct_all": {
+              "aligned": 41.0,
+              "partially_aligned": 58.2,
+              "discrepant": 0.8,
+              "unverifiable": 0.0
+            },
+            "pct_evaluable": {
+              "aligned": 41.0,
+              "partially_aligned": 58.2,
+              "discrepant": 0.8
+            }
+          },
+          "d2_design_population": {
+            "label": "D2. Design & Population",
+            "total": 1125,
+            "evaluable": 1124,
+            "counts": {
+              "aligned": 474,
+              "partially_aligned": 611,
+              "discrepant": 39,
+              "unverifiable": 1
+            },
+            "pct_all": {
+              "aligned": 42.1,
+              "partially_aligned": 54.3,
+              "discrepant": 3.5,
+              "unverifiable": 0.1
+            },
+            "pct_evaluable": {
+              "aligned": 42.2,
+              "partially_aligned": 54.4,
+              "discrepant": 3.5
+            }
+          },
+          "d3_exposure": {
+            "label": "D3. Exposure",
+            "total": 1125,
+            "evaluable": 1124,
+            "counts": {
+              "aligned": 717,
+              "partially_aligned": 343,
+              "discrepant": 64,
+              "unverifiable": 1
+            },
+            "pct_all": {
+              "aligned": 63.7,
+              "partially_aligned": 30.5,
+              "discrepant": 5.7,
+              "unverifiable": 0.1
+            },
+            "pct_evaluable": {
+              "aligned": 63.8,
+              "partially_aligned": 30.5,
+              "discrepant": 5.7
+            }
+          },
+          "d4_comparator": {
+            "label": "D4. Comparator",
+            "total": 1125,
+            "evaluable": 1122,
+            "counts": {
+              "aligned": 892,
+              "partially_aligned": 162,
+              "discrepant": 68,
+              "unverifiable": 3
+            },
+            "pct_all": {
+              "aligned": 79.3,
+              "partially_aligned": 14.4,
+              "discrepant": 6.0,
+              "unverifiable": 0.3
+            },
+            "pct_evaluable": {
+              "aligned": 79.5,
+              "partially_aligned": 14.4,
+              "discrepant": 6.1
+            }
+          },
+          "d5_outcomes": {
+            "label": "D5. Outcomes",
+            "total": 1125,
+            "evaluable": 1119,
+            "counts": {
+              "aligned": 322,
+              "partially_aligned": 720,
+              "discrepant": 77,
+              "unverifiable": 6
+            },
+            "pct_all": {
+              "aligned": 28.6,
+              "partially_aligned": 64.0,
+              "discrepant": 6.8,
+              "unverifiable": 0.5
+            },
+            "pct_evaluable": {
+              "aligned": 28.8,
+              "partially_aligned": 64.3,
+              "discrepant": 6.9
+            }
+          },
+          "d6_methods": {
+            "label": "D6. Analytical Methods",
+            "total": 1125,
+            "evaluable": 1094,
+            "counts": {
+              "aligned": 527,
+              "partially_aligned": 499,
+              "discrepant": 68,
+              "unverifiable": 31
+            },
+            "pct_all": {
+              "aligned": 46.8,
+              "partially_aligned": 44.4,
+              "discrepant": 6.0,
+              "unverifiable": 2.8
+            },
+            "pct_evaluable": {
+              "aligned": 48.2,
+              "partially_aligned": 45.6,
+              "discrepant": 6.2
+            }
+          }
+        }
+      },
+      "abstract_only": {
+        "count": 236,
+        "pct_of_protocol_pairs": 17.3,
+        "total": 236,
+        "denominator": 236,
+        "evaluable_overall": 184,
+        "overall_counts": {
+          "aligned": 23,
+          "partially_aligned": 144,
+          "discrepant": 17,
+          "unverifiable": 52
+        },
+        "overall_pct_all": {
+          "aligned": 9.7,
+          "partially_aligned": 61.0,
+          "discrepant": 7.2,
+          "unverifiable": 22.0
+        },
+        "overall_pct_evaluable": {
+          "aligned": 12.5,
+          "partially_aligned": 78.3,
+          "discrepant": 9.2
+        },
+        "d4_single_arm_count": 35,
+        "domains": {
+          "d1_data_linkages": {
+            "label": "D1. Data & Linkages",
+            "total": 236,
+            "evaluable": 142,
+            "counts": {
+              "aligned": 61,
+              "partially_aligned": 80,
+              "discrepant": 1,
+              "unverifiable": 94
+            },
+            "pct_all": {
+              "aligned": 25.8,
+              "partially_aligned": 33.9,
+              "discrepant": 0.4,
+              "unverifiable": 39.8
+            },
+            "pct_evaluable": {
+              "aligned": 43.0,
+              "partially_aligned": 56.3,
+              "discrepant": 0.7
+            }
+          },
+          "d2_design_population": {
+            "label": "D2. Design & Population",
+            "total": 236,
+            "evaluable": 177,
+            "counts": {
+              "aligned": 94,
+              "partially_aligned": 78,
+              "discrepant": 5,
+              "unverifiable": 59
+            },
+            "pct_all": {
+              "aligned": 39.8,
+              "partially_aligned": 33.1,
+              "discrepant": 2.1,
+              "unverifiable": 25.0
+            },
+            "pct_evaluable": {
+              "aligned": 53.1,
+              "partially_aligned": 44.1,
+              "discrepant": 2.8
+            }
+          },
+          "d3_exposure": {
+            "label": "D3. Exposure",
+            "total": 236,
+            "evaluable": 179,
+            "counts": {
+              "aligned": 136,
+              "partially_aligned": 40,
+              "discrepant": 3,
+              "unverifiable": 57
+            },
+            "pct_all": {
+              "aligned": 57.6,
+              "partially_aligned": 16.9,
+              "discrepant": 1.3,
+              "unverifiable": 24.2
+            },
+            "pct_evaluable": {
+              "aligned": 76.0,
+              "partially_aligned": 22.3,
+              "discrepant": 1.7
+            }
+          },
+          "d4_comparator": {
+            "label": "D4. Comparator",
+            "total": 236,
+            "evaluable": 172,
+            "counts": {
+              "aligned": 149,
+              "partially_aligned": 17,
+              "discrepant": 6,
+              "unverifiable": 64
+            },
+            "pct_all": {
+              "aligned": 63.1,
+              "partially_aligned": 7.2,
+              "discrepant": 2.5,
+              "unverifiable": 27.1
+            },
+            "pct_evaluable": {
+              "aligned": 86.6,
+              "partially_aligned": 9.9,
+              "discrepant": 3.5
+            }
+          },
+          "d5_outcomes": {
+            "label": "D5. Outcomes",
+            "total": 236,
+            "evaluable": 180,
+            "counts": {
+              "aligned": 70,
+              "partially_aligned": 99,
+              "discrepant": 11,
+              "unverifiable": 56
+            },
+            "pct_all": {
+              "aligned": 29.7,
+              "partially_aligned": 41.9,
+              "discrepant": 4.7,
+              "unverifiable": 23.7
+            },
+            "pct_evaluable": {
+              "aligned": 38.9,
+              "partially_aligned": 55.0,
+              "discrepant": 6.1
+            }
+          },
+          "d6_methods": {
+            "label": "D6. Analytical Methods",
+            "total": 236,
+            "evaluable": 145,
+            "counts": {
+              "aligned": 74,
+              "partially_aligned": 68,
+              "discrepant": 3,
+              "unverifiable": 91
+            },
+            "pct_all": {
+              "aligned": 31.4,
+              "partially_aligned": 28.8,
+              "discrepant": 1.3,
+              "unverifiable": 38.6
+            },
+            "pct_evaluable": {
+              "aligned": 51.0,
+              "partially_aligned": 46.9,
+              "discrepant": 2.1
+            }
+          }
+        }
+      },
+      "metadata_only": {
+        "count": 5,
+        "pct_of_protocol_pairs": 0.4,
+        "total": 5,
+        "denominator": 5,
+        "evaluable_overall": 0,
+        "overall_counts": {
+          "aligned": 0,
+          "partially_aligned": 0,
+          "discrepant": 0,
+          "unverifiable": 5
+        },
+        "overall_pct_all": {
+          "aligned": 0.0,
+          "partially_aligned": 0.0,
+          "discrepant": 0.0,
+          "unverifiable": 100.0
+        },
+        "overall_pct_evaluable": {
+          "aligned": 0.0,
+          "partially_aligned": 0.0,
+          "discrepant": 0.0
+        },
+        "d4_single_arm_count": 0,
+        "domains": {
+          "d1_data_linkages": {
+            "label": "D1. Data & Linkages",
+            "total": 5,
+            "evaluable": 0,
+            "counts": {
+              "aligned": 0,
+              "partially_aligned": 0,
+              "discrepant": 0,
+              "unverifiable": 5
+            },
+            "pct_all": {
+              "aligned": 0.0,
+              "partially_aligned": 0.0,
+              "discrepant": 0.0,
+              "unverifiable": 100.0
+            },
+            "pct_evaluable": {
+              "aligned": 0.0,
+              "partially_aligned": 0.0,
+              "discrepant": 0.0
+            }
+          },
+          "d2_design_population": {
+            "label": "D2. Design & Population",
+            "total": 5,
+            "evaluable": 0,
+            "counts": {
+              "aligned": 0,
+              "partially_aligned": 0,
+              "discrepant": 0,
+              "unverifiable": 5
+            },
+            "pct_all": {
+              "aligned": 0.0,
+              "partially_aligned": 0.0,
+              "discrepant": 0.0,
+              "unverifiable": 100.0
+            },
+            "pct_evaluable": {
+              "aligned": 0.0,
+              "partially_aligned": 0.0,
+              "discrepant": 0.0
+            }
+          },
+          "d3_exposure": {
+            "label": "D3. Exposure",
+            "total": 5,
+            "evaluable": 0,
+            "counts": {
+              "aligned": 0,
+              "partially_aligned": 0,
+              "discrepant": 0,
+              "unverifiable": 5
+            },
+            "pct_all": {
+              "aligned": 0.0,
+              "partially_aligned": 0.0,
+              "discrepant": 0.0,
+              "unverifiable": 100.0
+            },
+            "pct_evaluable": {
+              "aligned": 0.0,
+              "partially_aligned": 0.0,
+              "discrepant": 0.0
+            }
+          },
+          "d4_comparator": {
+            "label": "D4. Comparator",
+            "total": 5,
+            "evaluable": 0,
+            "counts": {
+              "aligned": 0,
+              "partially_aligned": 0,
+              "discrepant": 0,
+              "unverifiable": 5
+            },
+            "pct_all": {
+              "aligned": 0.0,
+              "partially_aligned": 0.0,
+              "discrepant": 0.0,
+              "unverifiable": 100.0
+            },
+            "pct_evaluable": {
+              "aligned": 0.0,
+              "partially_aligned": 0.0,
+              "discrepant": 0.0
+            }
+          },
+          "d5_outcomes": {
+            "label": "D5. Outcomes",
+            "total": 5,
+            "evaluable": 0,
+            "counts": {
+              "aligned": 0,
+              "partially_aligned": 0,
+              "discrepant": 0,
+              "unverifiable": 5
+            },
+            "pct_all": {
+              "aligned": 0.0,
+              "partially_aligned": 0.0,
+              "discrepant": 0.0,
+              "unverifiable": 100.0
+            },
+            "pct_evaluable": {
+              "aligned": 0.0,
+              "partially_aligned": 0.0,
+              "discrepant": 0.0
+            }
+          },
+          "d6_methods": {
+            "label": "D6. Analytical Methods",
+            "total": 5,
+            "evaluable": 0,
+            "counts": {
+              "aligned": 0,
+              "partially_aligned": 0,
+              "discrepant": 0,
+              "unverifiable": 5
+            },
+            "pct_all": {
+              "aligned": 0.0,
+              "partially_aligned": 0.0,
+              "discrepant": 0.0,
+              "unverifiable": 100.0
+            },
+            "pct_evaluable": {
+              "aligned": 0.0,
+              "partially_aligned": 0.0,
+              "discrepant": 0.0
+            }
+          }
+        }
+      }
+    }
+  },
+  "agreement": {
+    "available": true,
+    "sample_n": 83,
+    "overall": {
+      "agreement_pct": 85.5,
+      "cohens_kappa": 0.802,
+      "weighted_kappa": 0.847
+    },
+    "domains": {
+      "d1_data_linkages": {
+        "label": "D1. Data & Linkages",
+        "agreement_pct": 92.8,
+        "cohens_kappa": 0.892,
+        "weighted_kappa": 0.883
+      },
+      "d2_design_population": {
+        "label": "D2. Design & Population",
+        "agreement_pct": 86.7,
+        "cohens_kappa": 0.811,
+        "weighted_kappa": 0.836
+      },
+      "d3_exposure": {
+        "label": "D3. Exposure",
+        "agreement_pct": 92.8,
+        "cohens_kappa": 0.886,
+        "weighted_kappa": 0.853
+      },
+      "d4_comparator": {
+        "label": "D4. Comparator",
+        "agreement_pct": 96.4,
+        "cohens_kappa": 0.935,
+        "weighted_kappa": 0.958
+      },
+      "d5_outcomes": {
+        "label": "D5. Outcomes",
+        "agreement_pct": 90.4,
+        "cohens_kappa": 0.865,
+        "weighted_kappa": 0.923
+      },
+      "d6_methods": {
+        "label": "D6. Analytical Methods",
+        "agreement_pct": 83.1,
+        "cohens_kappa": 0.757,
+        "weighted_kappa": 0.82
+      }
+    },
+    "adjudicated_overall": {
+      "aligned": 17,
+      "partially_aligned": 34,
+      "discrepant": 19,
+      "unverifiable": 13
+    }
+  },
+  "tier1b_audit": {
+    "available": true,
+    "total_evaluated": 78,
+    "removed_cross_format_collision": 59,
+    "retained_same_format_valid": 3,
+    "retained_cross_format_corroborated": 2
+  },
+  "classification": {
+    "available": true,
+    "total_classified": 3824,
+    "results_publications_count": 3748,
+    "non_results_count": 76,
+    "by_content_type": {
+      "original_research": 3724,
+      "hta_nihr_report": 24,
+      "published_protocol": 42,
+      "preprint": 2,
+      "letter_comment_editorial": 30,
+      "erratum_corrigendum": 2,
+      "conference_poster_abstract": 0
+    }
+  },
+  "external_search": {
+    "available": true,
+    "target_unmatched_protocols": 2585,
+    "both_apis_ok": 2585,
+    "validated_hits_total": 520,
+    "recovered_internal_hits": 101,
+    "external_outside_bibliography_hits": 419,
+    "external_included_results_hits": 341,
+    "external_excluded_non_research_hits": 78,
+    "excluded_by_type": {
+      "erratum_corrigendum": 2,
+      "conference_poster_abstract": 7,
+      "preprint": 41,
+      "published_protocol": 7,
+      "letter_comment_editorial": 7
+    }
+  },
+  "multiplicity": {
+    "unique_protocols_n": 1089,
+    "multi_paper_protocols_n": 201,
+    "multi_paper_pct": 18.5,
+    "by_linked_paper_count": {
+      "1": {
+        "count": 888,
+        "pct": 81.5
+      },
+      "2": {
+        "count": 146,
+        "pct": 13.4
+      },
+      "3": {
+        "count": 37,
+        "pct": 3.4
+      },
+      "4+": {
+        "count": 18,
+        "pct": 1.7
+      }
+    },
+    "union_overall": {
+      "aligned": {
+        "count": 108,
+        "pct": 9.9,
+        "ci_low_pct": 8.3,
+        "ci_high_pct": 11.8
+      },
+      "partially_aligned": {
+        "count": 846,
+        "pct": 77.7,
+        "ci_low_pct": 75.1,
+        "ci_high_pct": 80.1
+      },
+      "discrepant": {
+        "count": 86,
+        "pct": 7.9,
+        "ci_low_pct": 6.4,
+        "ci_high_pct": 9.7
+      },
+      "unverifiable": {
+        "count": 49,
+        "pct": 4.5,
+        "ci_low_pct": 3.4,
+        "ci_high_pct": 5.9
+      }
+    },
+    "worst_overall": {
+      "aligned": {
+        "count": 93,
+        "pct": 8.5,
+        "ci_low_pct": 7.0,
+        "ci_high_pct": 10.3
+      },
+      "partially_aligned": {
+        "count": 814,
+        "pct": 74.7,
+        "ci_low_pct": 72.1,
+        "ci_high_pct": 77.2
+      },
+      "discrepant": {
+        "count": 133,
+        "pct": 12.2,
+        "ci_low_pct": 10.4,
+        "ci_high_pct": 14.3
+      },
+      "unverifiable": {
+        "count": 49,
+        "pct": 4.5,
+        "ci_low_pct": 3.4,
+        "ci_high_pct": 5.9
+      }
+    },
+    "protocol_drift_status": {
+      "aligned": {
+        "count": 93,
+        "pct": 8.5,
+        "ci_low_pct": 7.0,
+        "ci_high_pct": 10.3
+      },
+      "partially_aligned_or_substudy": {
+        "count": 847,
+        "pct": 77.8,
+        "ci_low_pct": 75.2,
+        "ci_high_pct": 80.1
+      },
+      "true_protocol_drift": {
+        "count": 100,
+        "pct": 9.2,
+        "ci_low_pct": 7.6,
+        "ci_high_pct": 11.0
+      },
+      "unverifiable": {
+        "count": 49,
+        "pct": 4.5,
+        "ci_low_pct": 3.4,
+        "ci_high_pct": 5.9
+      }
+    },
+    "union_domains": {
+      "union_d1": {
+        "counts": {
+          "aligned": 465,
+          "partially_aligned": 534,
+          "discrepant": 7,
+          "unverifiable": 83
+        },
+        "pct": {
+          "aligned": 42.7,
+          "partially_aligned": 49.0,
+          "discrepant": 0.6,
+          "unverifiable": 7.6
+        }
+      },
+      "union_d2": {
+        "counts": {
+          "aligned": 521,
+          "partially_aligned": 487,
+          "discrepant": 25,
+          "unverifiable": 56
+        },
+        "pct": {
+          "aligned": 47.8,
+          "partially_aligned": 44.7,
+          "discrepant": 2.3,
+          "unverifiable": 5.1
+        }
+      },
+      "union_d3": {
+        "counts": {
+          "aligned": 745,
+          "partially_aligned": 257,
+          "discrepant": 34,
+          "unverifiable": 53
+        },
+        "pct": {
+          "aligned": 68.4,
+          "partially_aligned": 23.6,
+          "discrepant": 3.1,
+          "unverifiable": 4.9
+        }
+      },
+      "union_d4": {
+        "counts": {
+          "aligned": 867,
+          "partially_aligned": 120,
+          "discrepant": 41,
+          "unverifiable": 61
+        },
+        "pct": {
+          "aligned": 79.6,
+          "partially_aligned": 11.0,
+          "discrepant": 3.8,
+          "unverifiable": 5.6
+        }
+      },
+      "union_d5": {
+        "counts": {
+          "aligned": 370,
+          "partially_aligned": 618,
+          "discrepant": 45,
+          "unverifiable": 56
+        },
+        "pct": {
+          "aligned": 34.0,
+          "partially_aligned": 56.7,
+          "discrepant": 4.1,
+          "unverifiable": 5.1
+        }
+      },
+      "union_d6": {
+        "counts": {
+          "aligned": 532,
+          "partially_aligned": 409,
+          "discrepant": 41,
+          "unverifiable": 107
+        },
+        "pct": {
+          "aligned": 48.9,
+          "partially_aligned": 37.6,
+          "discrepant": 3.8,
+          "unverifiable": 9.8
+        }
+      }
+    },
+    "pair_drift_classification": {
+      "aligned_complete": {
+        "count": 104,
+        "pct": 7.6
+      },
+      "preparatory_or_substudy": {
+        "count": 1098,
+        "pct": 80.4
+      },
+      "true_protocol_drift": {
+        "count": 107,
+        "pct": 7.8
+      },
+      "unverifiable_insufficient_text": {
+        "count": 57,
+        "pct": 4.2
+      }
+    }
+  },
+  "tables": {
+    "cohort_flow_reconciliation": [
+      {
+        "stage_order": "1",
+        "cohort_stream": "approved_studies",
+        "stage": "approved_studies_total",
+        "count": "3433",
+        "delta": "0",
+        "denominator": "3433",
+        "percentage": "100.0",
+        "reconciliation_note": "All scraped records in cprd_approved_studies.csv"
+      },
+      {
+        "stage_order": "2",
+        "cohort_stream": "approved_studies",
+        "stage": "approved_feasibility_excluded",
+        "count": "87",
+        "delta": "-87",
+        "denominator": "3433",
+        "percentage": "2.5",
+        "reconciliation_note": "Feasibility studies excluded from primary protocol evaluation"
+      },
+      {
+        "stage_order": "3",
+        "cohort_stream": "approved_studies",
+        "stage": "approved_protocols_total",
+        "count": "3346",
+        "delta": "0",
+        "denominator": "3433",
+        "percentage": "97.5",
+        "reconciliation_note": "3433 - 87 = 3346"
+      },
+      {
+        "stage_order": "4",
+        "cohort_stream": "approved_studies",
+        "stage": "protocols_linked_internal_existing",
+        "count": "765",
+        "delta": "765",
+        "denominator": "3346",
+        "percentage": "22.9",
+        "reconciliation_note": "Protocols with >=1 cleaned baseline internal link"
+      },
+      {
+        "stage_order": "5",
+        "cohort_stream": "approved_studies",
+        "stage": "protocols_linked_internal_recovered_only",
+        "count": "57",
+        "delta": "57",
+        "denominator": "3346",
+        "percentage": "1.7",
+        "reconciliation_note": "Additional protocols newly linked via internal ID recovery"
+      },
+      {
+        "stage_order": "6",
+        "cohort_stream": "approved_studies",
+        "stage": "protocols_linked_external_only",
+        "count": "277",
+        "delta": "277",
+        "denominator": "3346",
+        "percentage": "8.3",
+        "reconciliation_note": "Additional protocols newly linked solely via Europe PMC / OpenAlex"
+      },
+      {
+        "stage_order": "7",
+        "cohort_stream": "approved_studies",
+        "stage": "protocols_linked_any_item",
+        "count": "1099",
+        "delta": "0",
+        "denominator": "3346",
+        "percentage": "32.8",
+        "reconciliation_note": "Unique protocols with >=1 linked publication of any content type"
+      },
+      {
+        "stage_order": "8",
+        "cohort_stream": "approved_studies",
+        "stage": "protocols_linked_non_results_only",
+        "count": "10",
+        "delta": "-10",
+        "denominator": "3346",
+        "percentage": "0.3",
+        "reconciliation_note": "Protocols whose only linked items are non-results (protocols/preprints/letters/etc.)"
+      },
+      {
+        "stage_order": "9",
+        "cohort_stream": "approved_studies",
+        "stage": "protocols_linked_primary_results",
+        "count": "1089",
+        "delta": "0",
+        "denominator": "3346",
+        "percentage": "32.5",
+        "reconciliation_note": "Unique protocols with >=1 primary results publication (matches protocol_adherence_summary)"
+      },
+      {
+        "stage_order": "10",
+        "cohort_stream": "approved_studies",
+        "stage": "protocols_unlinked_primary_results",
+        "count": "2257",
+        "delta": "-2257",
+        "denominator": "3346",
+        "percentage": "67.5",
+        "reconciliation_note": "3346 - 1089 = 2257"
+      },
+      {
+        "stage_order": "11",
+        "cohort_stream": "approved_studies",
+        "stage": "protocols_2015_2021_mature_linked",
+        "count": "785",
+        "delta": "0",
+        "denominator": "1782",
+        "percentage": "44.1",
+        "reconciliation_note": "Mature 2015-2021 protocols with >=1 primary results publication"
+      },
+      {
+        "stage_order": "12",
+        "cohort_stream": "bibliography_and_external",
+        "stage": "cprd_bibliography_total",
+        "count": "3824",
+        "delta": "0",
+        "denominator": "3824",
+        "percentage": "100.0",
+        "reconciliation_note": "All scraped entries in cprd_bibliography.csv"
+      },
+      {
+        "stage_order": "13",
+        "cohort_stream": "bibliography_and_external",
+        "stage": "bibliography_results_publications",
+        "count": "3748",
+        "delta": "0",
+        "denominator": "3824",
+        "percentage": "98.0",
+        "reconciliation_note": "original_research + hta_nihr_report"
+      },
+      {
+        "stage_order": "14",
+        "cohort_stream": "bibliography_and_external",
+        "stage": "bibliography_non_results_items",
+        "count": "76",
+        "delta": "-76",
+        "denominator": "3824",
+        "percentage": "2.0",
+        "reconciliation_note": "Published protocols, preprints, letters/editorials, errata, posters, placeholders"
+      },
+      {
+        "stage_order": "15",
+        "cohort_stream": "bibliography_and_external",
+        "stage": "external_hits_validated_total",
+        "count": "520",
+        "delta": "0",
+        "denominator": "520",
+        "percentage": "100.0",
+        "reconciliation_note": "Validated protocol-ID external search hits"
+      },
+      {
+        "stage_order": "16",
+        "cohort_stream": "bibliography_and_external",
+        "stage": "external_hits_recovered_internal",
+        "count": "101",
+        "delta": "-101",
+        "denominator": "520",
+        "percentage": "19.4",
+        "reconciliation_note": "Validated hits already in CPRD Bibliography (promoted as recovered internal)"
+      },
+      {
+        "stage_order": "17",
+        "cohort_stream": "bibliography_and_external",
+        "stage": "external_hits_outside_bibliography",
+        "count": "419",
+        "delta": "0",
+        "denominator": "520",
+        "percentage": "80.6",
+        "reconciliation_note": "Validated hits outside CPRD Bibliography"
+      },
+      {
+        "stage_order": "18",
+        "cohort_stream": "bibliography_and_external",
+        "stage": "external_hits_excluded_non_research",
+        "count": "78",
+        "delta": "-78",
+        "denominator": "419",
+        "percentage": "18.6",
+        "reconciliation_note": "Excluded external non-research / uncorroborated hits"
+      },
+      {
+        "stage_order": "19",
+        "cohort_stream": "bibliography_and_external",
+        "stage": "external_hits_included_results",
+        "count": "341",
+        "delta": "0",
+        "denominator": "419",
+        "percentage": "81.4",
+        "reconciliation_note": "Included external original research / HTA hits"
+      },
+      {
+        "stage_order": "20",
+        "cohort_stream": "linkage_to_adherence",
+        "stage": "tier1b_cross_format_collisions_removed",
+        "count": "59",
+        "delta": "-59",
+        "denominator": "1049",
+        "percentage": "5.6",
+        "reconciliation_note": "Uncorroborated Tier 1B zero-padded ID collisions removed by R1 repair"
+      },
+      {
+        "stage_order": "21",
+        "cohort_stream": "linkage_to_adherence",
+        "stage": "pairs_internal_existing",
+        "count": "990",
+        "delta": "990",
+        "denominator": "1394",
+        "percentage": "71.0",
+        "reconciliation_note": "Cleaned baseline internal protocol-publication pairs"
+      },
+      {
+        "stage_order": "22",
+        "cohort_stream": "linkage_to_adherence",
+        "stage": "pairs_internal_recovered",
+        "count": "63",
+        "delta": "63",
+        "denominator": "1394",
+        "percentage": "4.5",
+        "reconciliation_note": "Recovered internal pairs (expanded ISAC/RDG/MHRA context + XML scan)"
+      },
+      {
+        "stage_order": "23",
+        "cohort_stream": "linkage_to_adherence",
+        "stage": "pairs_external_discovered",
+        "count": "341",
+        "delta": "341",
+        "denominator": "1394",
+        "percentage": "24.5",
+        "reconciliation_note": "Newly linked external results pairs (Europe PMC / OpenAlex)"
+      },
+      {
+        "stage_order": "24",
+        "cohort_stream": "linkage_to_adherence",
+        "stage": "unified_linkage_pairs_total",
+        "count": "1394",
+        "delta": "0",
+        "denominator": "1394",
+        "percentage": "100.0",
+        "reconciliation_note": "990 + 63 + 341 = 1394"
+      },
+      {
+        "stage_order": "25",
+        "cohort_stream": "linkage_to_adherence",
+        "stage": "pairs_excluded_non_results_or_feasibility",
+        "count": "28",
+        "delta": "-28",
+        "denominator": "1394",
+        "percentage": "2.0",
+        "reconciliation_note": "Non-results items & feasibility studies excluded from primary adherence"
+      },
+      {
+        "stage_order": "26",
+        "cohort_stream": "linkage_to_adherence",
+        "stage": "primary_adherence_pairs_total",
+        "count": "1366",
+        "delta": "0",
+        "denominator": "1394",
+        "percentage": "98.0",
+        "reconciliation_note": "Primary empirical-results protocol pairs (include_in_primary_adherence == True; scored=1366)"
+      },
+      {
+        "stage_order": "27",
+        "cohort_stream": "linkage_to_adherence",
+        "stage": "primary_adherence_original_research_pairs",
+        "count": "1353",
+        "delta": "0",
+        "denominator": "1366",
+        "percentage": "99.0",
+        "reconciliation_note": "Primary adherence pairs classified as original_research"
+      },
+      {
+        "stage_order": "28",
+        "cohort_stream": "linkage_to_adherence",
+        "stage": "primary_adherence_hta_nihr_pairs",
+        "count": "13",
+        "delta": "0",
+        "denominator": "1366",
+        "percentage": "1.0",
+        "reconciliation_note": "Primary adherence pairs classified as hta_nihr_report"
+      },
+      {
+        "stage_order": "29",
+        "cohort_stream": "linkage_to_adherence",
+        "stage": "protocol_adherence_summary_unique_protocols",
+        "count": "1089",
+        "delta": "0",
+        "denominator": "3346",
+        "percentage": "32.5",
+        "reconciliation_note": "Unique approved protocols in protocol_adherence_summary.csv"
+      }
+    ],
+    "denominator_sensitivity": [
+      {
+        "cohort_definition": "results_publications",
+        "description": "Primary cohort: original_research + hta_nihr_report across all link origins and years (2015-2026)",
+        "protocols_denominator": "3346",
+        "protocols_linked": "1089",
+        "linkage_rate_pct": "32.5",
+        "linkage_ci_low_pct": "31.0",
+        "linkage_ci_high_pct": "34.2",
+        "linked_pairs_n": "1366",
+        "scored_pairs_n": "1366",
+        "aligned_n": "104",
+        "aligned_pct": "7.6",
+        "aligned_ci_low_pct": "6.3",
+        "aligned_ci_high_pct": "9.1",
+        "partially_aligned_n": "1055",
+        "partially_aligned_pct": "77.2",
+        "partially_aligned_ci_low_pct": "74.9",
+        "partially_aligned_ci_high_pct": "79.4",
+        "discrepant_n": "150",
+        "discrepant_pct": "11.0",
+        "discrepant_ci_low_pct": "9.4",
+        "discrepant_ci_high_pct": "12.7",
+        "unverifiable_n": "57",
+        "unverifiable_pct": "4.2",
+        "unverifiable_ci_low_pct": "3.2",
+        "unverifiable_ci_high_pct": "5.4",
+        "evaluable_pairs_n": "1309",
+        "discrepant_evaluable_pct": "11.5",
+        "discrepant_evaluable_ci_low_pct": "9.8",
+        "discrepant_evaluable_ci_high_pct": "13.3"
+      },
+      {
+        "cohort_definition": "original_research_only",
+        "description": "Excludes hta_nihr_report monographs and all non-results items (all years 2015-2026)",
+        "protocols_denominator": "3346",
+        "protocols_linked": "1082",
+        "linkage_rate_pct": "32.3",
+        "linkage_ci_low_pct": "30.8",
+        "linkage_ci_high_pct": "33.9",
+        "linked_pairs_n": "1353",
+        "scored_pairs_n": "1353",
+        "aligned_n": "103",
+        "aligned_pct": "7.6",
+        "aligned_ci_low_pct": "6.3",
+        "aligned_ci_high_pct": "9.1",
+        "partially_aligned_n": "1044",
+        "partially_aligned_pct": "77.2",
+        "partially_aligned_ci_low_pct": "74.8",
+        "partially_aligned_ci_high_pct": "79.3",
+        "discrepant_n": "149",
+        "discrepant_pct": "11.0",
+        "discrepant_ci_low_pct": "9.5",
+        "discrepant_ci_high_pct": "12.8",
+        "unverifiable_n": "57",
+        "unverifiable_pct": "4.2",
+        "unverifiable_ci_low_pct": "3.3",
+        "unverifiable_ci_high_pct": "5.4",
+        "evaluable_pairs_n": "1296",
+        "discrepant_evaluable_pct": "11.5",
+        "discrepant_evaluable_ci_low_pct": "9.9",
+        "discrepant_evaluable_ci_high_pct": "13.3"
+      },
+      {
+        "cohort_definition": "all_linked_items",
+        "description": "Includes internal non-results items (published protocols, preprints, letters/editorials, errata, posters)",
+        "protocols_denominator": "3346",
+        "protocols_linked": "1099",
+        "linkage_rate_pct": "32.8",
+        "linkage_ci_low_pct": "31.3",
+        "linkage_ci_high_pct": "34.5",
+        "linked_pairs_n": "1394",
+        "scored_pairs_n": "1394",
+        "aligned_n": "106",
+        "aligned_pct": "7.6",
+        "aligned_ci_low_pct": "6.3",
+        "aligned_ci_high_pct": "9.1",
+        "partially_aligned_n": "1075",
+        "partially_aligned_pct": "77.1",
+        "partially_aligned_ci_low_pct": "74.8",
+        "partially_aligned_ci_high_pct": "79.2",
+        "discrepant_n": "155",
+        "discrepant_pct": "11.1",
+        "discrepant_ci_low_pct": "9.6",
+        "discrepant_ci_high_pct": "12.9",
+        "unverifiable_n": "58",
+        "unverifiable_pct": "4.2",
+        "unverifiable_ci_low_pct": "3.2",
+        "unverifiable_ci_high_pct": "5.3",
+        "evaluable_pairs_n": "1336",
+        "discrepant_evaluable_pct": "11.6",
+        "discrepant_evaluable_ci_low_pct": "10.0",
+        "discrepant_evaluable_ci_high_pct": "13.4"
+      },
+      {
+        "cohort_definition": "internal_only_results",
+        "description": "Internal CPRD Bibliography results only (internal_existing + internal_recovered)",
+        "protocols_denominator": "3346",
+        "protocols_linked": "812",
+        "linkage_rate_pct": "24.3",
+        "linkage_ci_low_pct": "22.8",
+        "linkage_ci_high_pct": "25.7",
+        "linked_pairs_n": "1025",
+        "scored_pairs_n": "1025",
+        "aligned_n": "85",
+        "aligned_pct": "8.3",
+        "aligned_ci_low_pct": "6.8",
+        "aligned_ci_high_pct": "10.1",
+        "partially_aligned_n": "788",
+        "partially_aligned_pct": "76.9",
+        "partially_aligned_ci_low_pct": "74.2",
+        "partially_aligned_ci_high_pct": "79.4",
+        "discrepant_n": "99",
+        "discrepant_pct": "9.7",
+        "discrepant_ci_low_pct": "8.0",
+        "discrepant_ci_high_pct": "11.6",
+        "unverifiable_n": "53",
+        "unverifiable_pct": "5.2",
+        "unverifiable_ci_low_pct": "4.0",
+        "unverifiable_ci_high_pct": "6.7",
+        "evaluable_pairs_n": "972",
+        "discrepant_evaluable_pct": "10.2",
+        "discrepant_evaluable_ci_low_pct": "8.4",
+        "discrepant_evaluable_ci_high_pct": "12.2"
+      },
+      {
+        "cohort_definition": "internal_existing_only_results",
+        "description": "Cleaned baseline internal CPRD Bibliography results only (internal_existing)",
+        "protocols_denominator": "3346",
+        "protocols_linked": "755",
+        "linkage_rate_pct": "22.6",
+        "linkage_ci_low_pct": "21.2",
+        "linkage_ci_high_pct": "24.0",
+        "linked_pairs_n": "962",
+        "scored_pairs_n": "962",
+        "aligned_n": "81",
+        "aligned_pct": "8.4",
+        "aligned_ci_low_pct": "6.8",
+        "aligned_ci_high_pct": "10.3",
+        "partially_aligned_n": "741",
+        "partially_aligned_pct": "77.0",
+        "partially_aligned_ci_low_pct": "74.3",
+        "partially_aligned_ci_high_pct": "79.6",
+        "discrepant_n": "96",
+        "discrepant_pct": "10.0",
+        "discrepant_ci_low_pct": "8.2",
+        "discrepant_ci_high_pct": "12.0",
+        "unverifiable_n": "44",
+        "unverifiable_pct": "4.6",
+        "unverifiable_ci_low_pct": "3.4",
+        "unverifiable_ci_high_pct": "6.1",
+        "evaluable_pairs_n": "918",
+        "discrepant_evaluable_pct": "10.5",
+        "discrepant_evaluable_ci_low_pct": "8.6",
+        "discrepant_evaluable_ci_high_pct": "12.6"
+      },
+      {
+        "cohort_definition": "internal_plus_external_results",
+        "description": "Combined internal + external results publications (equivalent to primary results_publications)",
+        "protocols_denominator": "3346",
+        "protocols_linked": "1089",
+        "linkage_rate_pct": "32.5",
+        "linkage_ci_low_pct": "31.0",
+        "linkage_ci_high_pct": "34.2",
+        "linked_pairs_n": "1366",
+        "scored_pairs_n": "1366",
+        "aligned_n": "104",
+        "aligned_pct": "7.6",
+        "aligned_ci_low_pct": "6.3",
+        "aligned_ci_high_pct": "9.1",
+        "partially_aligned_n": "1055",
+        "partially_aligned_pct": "77.2",
+        "partially_aligned_ci_low_pct": "74.9",
+        "partially_aligned_ci_high_pct": "79.4",
+        "discrepant_n": "150",
+        "discrepant_pct": "11.0",
+        "discrepant_ci_low_pct": "9.4",
+        "discrepant_ci_high_pct": "12.7",
+        "unverifiable_n": "57",
+        "unverifiable_pct": "4.2",
+        "unverifiable_ci_low_pct": "3.2",
+        "unverifiable_ci_high_pct": "5.4",
+        "evaluable_pairs_n": "1309",
+        "discrepant_evaluable_pct": "11.5",
+        "discrepant_evaluable_ci_low_pct": "9.8",
+        "discrepant_evaluable_ci_high_pct": "13.3"
+      },
+      {
+        "cohort_definition": "mature_2015_2021",
+        "description": "Primary results publications restricted to mature 2015-2021 approved protocols",
+        "protocols_denominator": "1782",
+        "protocols_linked": "785",
+        "linkage_rate_pct": "44.1",
+        "linkage_ci_low_pct": "41.8",
+        "linkage_ci_high_pct": "46.4",
+        "linked_pairs_n": "1013",
+        "scored_pairs_n": "1013",
+        "aligned_n": "76",
+        "aligned_pct": "7.5",
+        "aligned_ci_low_pct": "6.0",
+        "aligned_ci_high_pct": "9.3",
+        "partially_aligned_n": "776",
+        "partially_aligned_pct": "76.6",
+        "partially_aligned_ci_low_pct": "73.9",
+        "partially_aligned_ci_high_pct": "79.1",
+        "discrepant_n": "105",
+        "discrepant_pct": "10.4",
+        "discrepant_ci_low_pct": "8.6",
+        "discrepant_ci_high_pct": "12.4",
+        "unverifiable_n": "56",
+        "unverifiable_pct": "5.5",
+        "unverifiable_ci_low_pct": "4.3",
+        "unverifiable_ci_high_pct": "7.1",
+        "evaluable_pairs_n": "957",
+        "discrepant_evaluable_pct": "11.0",
+        "discrepant_evaluable_ci_low_pct": "9.1",
+        "discrepant_evaluable_ci_high_pct": "13.1"
+      },
+      {
+        "cohort_definition": "mature_2015_2022",
+        "description": "Primary results publications restricted to mature 2015-2022 approved protocols",
+        "protocols_denominator": "2079",
+        "protocols_linked": "895",
+        "linkage_rate_pct": "43.0",
+        "linkage_ci_low_pct": "40.9",
+        "linkage_ci_high_pct": "45.2",
+        "linked_pairs_n": "1145",
+        "scored_pairs_n": "1145",
+        "aligned_n": "88",
+        "aligned_pct": "7.7",
+        "aligned_ci_low_pct": "6.3",
+        "aligned_ci_high_pct": "9.4",
+        "partially_aligned_n": "874",
+        "partially_aligned_pct": "76.3",
+        "partially_aligned_ci_low_pct": "73.8",
+        "partially_aligned_ci_high_pct": "78.7",
+        "discrepant_n": "127",
+        "discrepant_pct": "11.1",
+        "discrepant_ci_low_pct": "9.4",
+        "discrepant_ci_high_pct": "13.0",
+        "unverifiable_n": "56",
+        "unverifiable_pct": "4.9",
+        "unverifiable_ci_low_pct": "3.8",
+        "unverifiable_ci_high_pct": "6.3",
+        "evaluable_pairs_n": "1089",
+        "discrepant_evaluable_pct": "11.7",
+        "discrepant_evaluable_ci_low_pct": "9.9",
+        "discrepant_evaluable_ci_high_pct": "13.7"
+      },
+      {
+        "cohort_definition": "all_years_2015_2026",
+        "description": "Primary results publications across all approval years (2015-2026)",
+        "protocols_denominator": "3346",
+        "protocols_linked": "1089",
+        "linkage_rate_pct": "32.5",
+        "linkage_ci_low_pct": "31.0",
+        "linkage_ci_high_pct": "34.2",
+        "linked_pairs_n": "1366",
+        "scored_pairs_n": "1366",
+        "aligned_n": "104",
+        "aligned_pct": "7.6",
+        "aligned_ci_low_pct": "6.3",
+        "aligned_ci_high_pct": "9.1",
+        "partially_aligned_n": "1055",
+        "partially_aligned_pct": "77.2",
+        "partially_aligned_ci_low_pct": "74.9",
+        "partially_aligned_ci_high_pct": "79.4",
+        "discrepant_n": "150",
+        "discrepant_pct": "11.0",
+        "discrepant_ci_low_pct": "9.4",
+        "discrepant_ci_high_pct": "12.7",
+        "unverifiable_n": "57",
+        "unverifiable_pct": "4.2",
+        "unverifiable_ci_low_pct": "3.2",
+        "unverifiable_ci_high_pct": "5.4",
+        "evaluable_pairs_n": "1309",
+        "discrepant_evaluable_pct": "11.5",
+        "discrepant_evaluable_ci_low_pct": "9.8",
+        "discrepant_evaluable_ci_high_pct": "13.3"
+      },
+      {
+        "cohort_definition": "recent_2022_2024",
+        "description": "Primary results publications for 2022-2024 approved protocols",
+        "protocols_denominator": "930",
+        "protocols_linked": "289",
+        "linkage_rate_pct": "31.1",
+        "linkage_ci_low_pct": "28.2",
+        "linkage_ci_high_pct": "34.1",
+        "linked_pairs_n": "337",
+        "scored_pairs_n": "337",
+        "aligned_n": "27",
+        "aligned_pct": "8.0",
+        "aligned_ci_low_pct": "5.6",
+        "aligned_ci_high_pct": "11.4",
+        "partially_aligned_n": "265",
+        "partially_aligned_pct": "78.6",
+        "partially_aligned_ci_low_pct": "73.9",
+        "partially_aligned_ci_high_pct": "82.7",
+        "discrepant_n": "44",
+        "discrepant_pct": "13.1",
+        "discrepant_ci_low_pct": "9.9",
+        "discrepant_ci_high_pct": "17.1",
+        "unverifiable_n": "1",
+        "unverifiable_pct": "0.3",
+        "unverifiable_ci_low_pct": "0.1",
+        "unverifiable_ci_high_pct": "1.7",
+        "evaluable_pairs_n": "336",
+        "discrepant_evaluable_pct": "13.1",
+        "discrepant_evaluable_ci_low_pct": "9.9",
+        "discrepant_evaluable_ci_high_pct": "17.1"
+      },
+      {
+        "cohort_definition": "recent_2025_2026",
+        "description": "Primary results publications for 2025-2026 approved protocols",
+        "protocols_denominator": "634",
+        "protocols_linked": "15",
+        "linkage_rate_pct": "2.4",
+        "linkage_ci_low_pct": "1.4",
+        "linkage_ci_high_pct": "3.9",
+        "linked_pairs_n": "16",
+        "scored_pairs_n": "16",
+        "aligned_n": "1",
+        "aligned_pct": "6.2",
+        "aligned_ci_low_pct": "1.1",
+        "aligned_ci_high_pct": "28.3",
+        "partially_aligned_n": "14",
+        "partially_aligned_pct": "87.5",
+        "partially_aligned_ci_low_pct": "64.0",
+        "partially_aligned_ci_high_pct": "96.5",
+        "discrepant_n": "1",
+        "discrepant_pct": "6.2",
+        "discrepant_ci_low_pct": "1.1",
+        "discrepant_ci_high_pct": "28.3",
+        "unverifiable_n": "0",
+        "unverifiable_pct": "0.0",
+        "unverifiable_ci_low_pct": "0.0",
+        "unverifiable_ci_high_pct": "19.4",
+        "evaluable_pairs_n": "16",
+        "discrepant_evaluable_pct": "6.2",
+        "discrepant_evaluable_ci_low_pct": "1.1",
+        "discrepant_evaluable_ci_high_pct": "28.3"
+      }
+    ],
+    "multiplicity_sensitivity": [
+      {
+        "analysis_level": "pair_level_unadjusted",
+        "multiplicity_stratum": "all",
+        "n_units": "1366",
+        "aligned_n": "104",
+        "aligned_pct": "7.6",
+        "aligned_ci_low_pct": "6.3",
+        "aligned_ci_high_pct": "9.1",
+        "partially_aligned_or_substudy_n": "1055",
+        "partially_aligned_or_substudy_pct": "77.2",
+        "partially_ci_low_pct": "74.9",
+        "partially_ci_high_pct": "79.4",
+        "discrepant_or_true_drift_n": "150",
+        "discrepant_or_true_drift_pct": "11.0",
+        "discrepant_ci_low_pct": "9.4",
+        "discrepant_ci_high_pct": "12.7",
+        "unverifiable_n": "57",
+        "unverifiable_pct": "4.2",
+        "unverifiable_ci_low_pct": "3.2",
+        "unverifiable_ci_high_pct": "5.4",
+        "preparatory_or_substudy_pairs_n": "1098",
+        "true_protocol_drift_pairs_n": "107",
+        "notes": "Primary adherence pairs using overall_adherence"
+      },
+      {
+        "analysis_level": "pair_level_drift_adjusted",
+        "multiplicity_stratum": "all",
+        "n_units": "1366",
+        "aligned_n": "104",
+        "aligned_pct": "7.6",
+        "aligned_ci_low_pct": "6.3",
+        "aligned_ci_high_pct": "9.1",
+        "partially_aligned_or_substudy_n": "1098",
+        "partially_aligned_or_substudy_pct": "80.4",
+        "partially_ci_low_pct": "78.2",
+        "partially_ci_high_pct": "82.4",
+        "discrepant_or_true_drift_n": "107",
+        "discrepant_or_true_drift_pct": "7.8",
+        "discrepant_ci_low_pct": "6.5",
+        "discrepant_ci_high_pct": "9.4",
+        "unverifiable_n": "57",
+        "unverifiable_pct": "4.2",
+        "unverifiable_ci_low_pct": "3.2",
+        "unverifiable_ci_high_pct": "5.4",
+        "preparatory_or_substudy_pairs_n": "1098",
+        "true_protocol_drift_pairs_n": "107",
+        "notes": "Primary adherence pairs using drift_classification (aligned_complete vs preparatory_or_substudy vs true_protocol_drift)"
+      },
+      {
+        "analysis_level": "pair_level_unadjusted",
+        "multiplicity_stratum": "1",
+        "n_units": "888",
+        "aligned_n": "92",
+        "aligned_pct": "10.4",
+        "aligned_ci_low_pct": "8.5",
+        "aligned_ci_high_pct": "12.5",
+        "partially_aligned_or_substudy_n": "670",
+        "partially_aligned_or_substudy_pct": "75.5",
+        "partially_ci_low_pct": "72.5",
+        "partially_ci_high_pct": "78.2",
+        "discrepant_or_true_drift_n": "77",
+        "discrepant_or_true_drift_pct": "8.7",
+        "discrepant_ci_low_pct": "7.0",
+        "discrepant_ci_high_pct": "10.7",
+        "unverifiable_n": "49",
+        "unverifiable_pct": "5.5",
+        "unverifiable_ci_low_pct": "4.2",
+        "unverifiable_ci_high_pct": "7.2",
+        "preparatory_or_substudy_pairs_n": "676",
+        "true_protocol_drift_pairs_n": "71",
+        "notes": "Primary adherence pairs using overall_adherence"
+      },
+      {
+        "analysis_level": "pair_level_drift_adjusted",
+        "multiplicity_stratum": "1",
+        "n_units": "888",
+        "aligned_n": "92",
+        "aligned_pct": "10.4",
+        "aligned_ci_low_pct": "8.5",
+        "aligned_ci_high_pct": "12.5",
+        "partially_aligned_or_substudy_n": "676",
+        "partially_aligned_or_substudy_pct": "76.1",
+        "partially_ci_low_pct": "73.2",
+        "partially_ci_high_pct": "78.8",
+        "discrepant_or_true_drift_n": "71",
+        "discrepant_or_true_drift_pct": "8.0",
+        "discrepant_ci_low_pct": "6.4",
+        "discrepant_ci_high_pct": "10.0",
+        "unverifiable_n": "49",
+        "unverifiable_pct": "5.5",
+        "unverifiable_ci_low_pct": "4.2",
+        "unverifiable_ci_high_pct": "7.2",
+        "preparatory_or_substudy_pairs_n": "676",
+        "true_protocol_drift_pairs_n": "71",
+        "notes": "Primary adherence pairs using drift_classification (aligned_complete vs preparatory_or_substudy vs true_protocol_drift)"
+      },
+      {
+        "analysis_level": "pair_level_unadjusted",
+        "multiplicity_stratum": "2",
+        "n_units": "292",
+        "aligned_n": "10",
+        "aligned_pct": "3.4",
+        "aligned_ci_low_pct": "1.9",
+        "aligned_ci_high_pct": "6.2",
+        "partially_aligned_or_substudy_n": "237",
+        "partially_aligned_or_substudy_pct": "81.2",
+        "partially_ci_low_pct": "76.3",
+        "partially_ci_high_pct": "85.2",
+        "discrepant_or_true_drift_n": "42",
+        "discrepant_or_true_drift_pct": "14.4",
+        "discrepant_ci_low_pct": "10.8",
+        "discrepant_ci_high_pct": "18.9",
+        "unverifiable_n": "3",
+        "unverifiable_pct": "1.0",
+        "unverifiable_ci_low_pct": "0.4",
+        "unverifiable_ci_high_pct": "3.0",
+        "preparatory_or_substudy_pairs_n": "259",
+        "true_protocol_drift_pairs_n": "20",
+        "notes": "Primary adherence pairs using overall_adherence"
+      },
+      {
+        "analysis_level": "pair_level_drift_adjusted",
+        "multiplicity_stratum": "2",
+        "n_units": "292",
+        "aligned_n": "10",
+        "aligned_pct": "3.4",
+        "aligned_ci_low_pct": "1.9",
+        "aligned_ci_high_pct": "6.2",
+        "partially_aligned_or_substudy_n": "259",
+        "partially_aligned_or_substudy_pct": "88.7",
+        "partially_ci_low_pct": "84.6",
+        "partially_ci_high_pct": "91.8",
+        "discrepant_or_true_drift_n": "20",
+        "discrepant_or_true_drift_pct": "6.8",
+        "discrepant_ci_low_pct": "4.5",
+        "discrepant_ci_high_pct": "10.3",
+        "unverifiable_n": "3",
+        "unverifiable_pct": "1.0",
+        "unverifiable_ci_low_pct": "0.4",
+        "unverifiable_ci_high_pct": "3.0",
+        "preparatory_or_substudy_pairs_n": "259",
+        "true_protocol_drift_pairs_n": "20",
+        "notes": "Primary adherence pairs using drift_classification (aligned_complete vs preparatory_or_substudy vs true_protocol_drift)"
+      },
+      {
+        "analysis_level": "pair_level_unadjusted",
+        "multiplicity_stratum": "3",
+        "n_units": "111",
+        "aligned_n": "0",
+        "aligned_pct": "0.0",
+        "aligned_ci_low_pct": "0.0",
+        "aligned_ci_high_pct": "3.3",
+        "partially_aligned_or_substudy_n": "83",
+        "partially_aligned_or_substudy_pct": "74.8",
+        "partially_ci_low_pct": "66.0",
+        "partially_ci_high_pct": "81.9",
+        "discrepant_or_true_drift_n": "24",
+        "discrepant_or_true_drift_pct": "21.6",
+        "discrepant_ci_low_pct": "15.0",
+        "discrepant_ci_high_pct": "30.2",
+        "unverifiable_n": "4",
+        "unverifiable_pct": "3.6",
+        "unverifiable_ci_low_pct": "1.4",
+        "unverifiable_ci_high_pct": "8.9",
+        "preparatory_or_substudy_pairs_n": "91",
+        "true_protocol_drift_pairs_n": "16",
+        "notes": "Primary adherence pairs using overall_adherence"
+      },
+      {
+        "analysis_level": "pair_level_drift_adjusted",
+        "multiplicity_stratum": "3",
+        "n_units": "111",
+        "aligned_n": "0",
+        "aligned_pct": "0.0",
+        "aligned_ci_low_pct": "0.0",
+        "aligned_ci_high_pct": "3.3",
+        "partially_aligned_or_substudy_n": "91",
+        "partially_aligned_or_substudy_pct": "82.0",
+        "partially_ci_low_pct": "73.8",
+        "partially_ci_high_pct": "88.0",
+        "discrepant_or_true_drift_n": "16",
+        "discrepant_or_true_drift_pct": "14.4",
+        "discrepant_ci_low_pct": "9.1",
+        "discrepant_ci_high_pct": "22.1",
+        "unverifiable_n": "4",
+        "unverifiable_pct": "3.6",
+        "unverifiable_ci_low_pct": "1.4",
+        "unverifiable_ci_high_pct": "8.9",
+        "preparatory_or_substudy_pairs_n": "91",
+        "true_protocol_drift_pairs_n": "16",
+        "notes": "Primary adherence pairs using drift_classification (aligned_complete vs preparatory_or_substudy vs true_protocol_drift)"
+      },
+      {
+        "analysis_level": "pair_level_unadjusted",
+        "multiplicity_stratum": "4+",
+        "n_units": "75",
+        "aligned_n": "2",
+        "aligned_pct": "2.7",
+        "aligned_ci_low_pct": "0.7",
+        "aligned_ci_high_pct": "9.2",
+        "partially_aligned_or_substudy_n": "65",
+        "partially_aligned_or_substudy_pct": "86.7",
+        "partially_ci_low_pct": "77.2",
+        "partially_ci_high_pct": "92.6",
+        "discrepant_or_true_drift_n": "7",
+        "discrepant_or_true_drift_pct": "9.3",
+        "discrepant_ci_low_pct": "4.6",
+        "discrepant_ci_high_pct": "18.0",
+        "unverifiable_n": "1",
+        "unverifiable_pct": "1.3",
+        "unverifiable_ci_low_pct": "0.2",
+        "unverifiable_ci_high_pct": "7.2",
+        "preparatory_or_substudy_pairs_n": "72",
+        "true_protocol_drift_pairs_n": "0",
+        "notes": "Primary adherence pairs using overall_adherence"
+      },
+      {
+        "analysis_level": "pair_level_drift_adjusted",
+        "multiplicity_stratum": "4+",
+        "n_units": "75",
+        "aligned_n": "2",
+        "aligned_pct": "2.7",
+        "aligned_ci_low_pct": "0.7",
+        "aligned_ci_high_pct": "9.2",
+        "partially_aligned_or_substudy_n": "72",
+        "partially_aligned_or_substudy_pct": "96.0",
+        "partially_ci_low_pct": "88.9",
+        "partially_ci_high_pct": "98.6",
+        "discrepant_or_true_drift_n": "0",
+        "discrepant_or_true_drift_pct": "0.0",
+        "discrepant_ci_low_pct": "0.0",
+        "discrepant_ci_high_pct": "4.9",
+        "unverifiable_n": "1",
+        "unverifiable_pct": "1.3",
+        "unverifiable_ci_low_pct": "0.2",
+        "unverifiable_ci_high_pct": "7.2",
+        "preparatory_or_substudy_pairs_n": "72",
+        "true_protocol_drift_pairs_n": "0",
+        "notes": "Primary adherence pairs using drift_classification (aligned_complete vs preparatory_or_substudy vs true_protocol_drift)"
+      },
+      {
+        "analysis_level": "protocol_union",
+        "multiplicity_stratum": "all",
+        "n_units": "1089",
+        "aligned_n": "108",
+        "aligned_pct": "9.9",
+        "aligned_ci_low_pct": "8.3",
+        "aligned_ci_high_pct": "11.8",
+        "partially_aligned_or_substudy_n": "846",
+        "partially_aligned_or_substudy_pct": "77.7",
+        "partially_ci_low_pct": "75.1",
+        "partially_ci_high_pct": "80.1",
+        "discrepant_or_true_drift_n": "86",
+        "discrepant_or_true_drift_pct": "7.9",
+        "discrepant_ci_low_pct": "6.4",
+        "discrepant_ci_high_pct": "9.7",
+        "unverifiable_n": "49",
+        "unverifiable_pct": "4.5",
+        "unverifiable_ci_low_pct": "3.4",
+        "unverifiable_ci_high_pct": "5.9",
+        "preparatory_or_substudy_pairs_n": "1098",
+        "true_protocol_drift_pairs_n": "107",
+        "notes": "Protocol-level domain union (complementary papers combined)"
+      },
+      {
+        "analysis_level": "protocol_union",
+        "multiplicity_stratum": "1",
+        "n_units": "888",
+        "aligned_n": "92",
+        "aligned_pct": "10.4",
+        "aligned_ci_low_pct": "8.5",
+        "aligned_ci_high_pct": "12.5",
+        "partially_aligned_or_substudy_n": "670",
+        "partially_aligned_or_substudy_pct": "75.5",
+        "partially_ci_low_pct": "72.5",
+        "partially_ci_high_pct": "78.2",
+        "discrepant_or_true_drift_n": "77",
+        "discrepant_or_true_drift_pct": "8.7",
+        "discrepant_ci_low_pct": "7.0",
+        "discrepant_ci_high_pct": "10.7",
+        "unverifiable_n": "49",
+        "unverifiable_pct": "5.5",
+        "unverifiable_ci_low_pct": "4.2",
+        "unverifiable_ci_high_pct": "7.2",
+        "preparatory_or_substudy_pairs_n": "676",
+        "true_protocol_drift_pairs_n": "71",
+        "notes": "Protocol-level domain union (complementary papers combined)"
+      },
+      {
+        "analysis_level": "protocol_union",
+        "multiplicity_stratum": "2",
+        "n_units": "146",
+        "aligned_n": "13",
+        "aligned_pct": "8.9",
+        "aligned_ci_low_pct": "5.3",
+        "aligned_ci_high_pct": "14.6",
+        "partially_aligned_or_substudy_n": "127",
+        "partially_aligned_or_substudy_pct": "87.0",
+        "partially_ci_low_pct": "80.6",
+        "partially_ci_high_pct": "91.5",
+        "discrepant_or_true_drift_n": "6",
+        "discrepant_or_true_drift_pct": "4.1",
+        "discrepant_ci_low_pct": "1.9",
+        "discrepant_ci_high_pct": "8.7",
+        "unverifiable_n": "0",
+        "unverifiable_pct": "0.0",
+        "unverifiable_ci_low_pct": "0.0",
+        "unverifiable_ci_high_pct": "2.6",
+        "preparatory_or_substudy_pairs_n": "259",
+        "true_protocol_drift_pairs_n": "20",
+        "notes": "Protocol-level domain union (complementary papers combined)"
+      },
+      {
+        "analysis_level": "protocol_union",
+        "multiplicity_stratum": "3",
+        "n_units": "37",
+        "aligned_n": "0",
+        "aligned_pct": "0.0",
+        "aligned_ci_low_pct": "0.0",
+        "aligned_ci_high_pct": "9.4",
+        "partially_aligned_or_substudy_n": "34",
+        "partially_aligned_or_substudy_pct": "91.9",
+        "partially_ci_low_pct": "78.7",
+        "partially_ci_high_pct": "97.2",
+        "discrepant_or_true_drift_n": "3",
+        "discrepant_or_true_drift_pct": "8.1",
+        "discrepant_ci_low_pct": "2.8",
+        "discrepant_ci_high_pct": "21.3",
+        "unverifiable_n": "0",
+        "unverifiable_pct": "0.0",
+        "unverifiable_ci_low_pct": "0.0",
+        "unverifiable_ci_high_pct": "9.4",
+        "preparatory_or_substudy_pairs_n": "91",
+        "true_protocol_drift_pairs_n": "16",
+        "notes": "Protocol-level domain union (complementary papers combined)"
+      },
+      {
+        "analysis_level": "protocol_union",
+        "multiplicity_stratum": "4+",
+        "n_units": "18",
+        "aligned_n": "3",
+        "aligned_pct": "16.7",
+        "aligned_ci_low_pct": "5.8",
+        "aligned_ci_high_pct": "39.2",
+        "partially_aligned_or_substudy_n": "15",
+        "partially_aligned_or_substudy_pct": "83.3",
+        "partially_ci_low_pct": "60.8",
+        "partially_ci_high_pct": "94.2",
+        "discrepant_or_true_drift_n": "0",
+        "discrepant_or_true_drift_pct": "0.0",
+        "discrepant_ci_low_pct": "0.0",
+        "discrepant_ci_high_pct": "17.6",
+        "unverifiable_n": "0",
+        "unverifiable_pct": "0.0",
+        "unverifiable_ci_low_pct": "0.0",
+        "unverifiable_ci_high_pct": "17.6",
+        "preparatory_or_substudy_pairs_n": "72",
+        "true_protocol_drift_pairs_n": "0",
+        "notes": "Protocol-level domain union (complementary papers combined)"
+      },
+      {
+        "analysis_level": "protocol_worst_pair",
+        "multiplicity_stratum": "all",
+        "n_units": "1089",
+        "aligned_n": "93",
+        "aligned_pct": "8.5",
+        "aligned_ci_low_pct": "7.0",
+        "aligned_ci_high_pct": "10.3",
+        "partially_aligned_or_substudy_n": "814",
+        "partially_aligned_or_substudy_pct": "74.7",
+        "partially_ci_low_pct": "72.1",
+        "partially_ci_high_pct": "77.2",
+        "discrepant_or_true_drift_n": "133",
+        "discrepant_or_true_drift_pct": "12.2",
+        "discrepant_ci_low_pct": "10.4",
+        "discrepant_ci_high_pct": "14.3",
+        "unverifiable_n": "49",
+        "unverifiable_pct": "4.5",
+        "unverifiable_ci_low_pct": "3.4",
+        "unverifiable_ci_high_pct": "5.9",
+        "preparatory_or_substudy_pairs_n": "1098",
+        "true_protocol_drift_pairs_n": "107",
+        "notes": "Protocol-level unadjusted worst-pair rating"
+      },
+      {
+        "analysis_level": "protocol_worst_pair",
+        "multiplicity_stratum": "1",
+        "n_units": "888",
+        "aligned_n": "92",
+        "aligned_pct": "10.4",
+        "aligned_ci_low_pct": "8.5",
+        "aligned_ci_high_pct": "12.5",
+        "partially_aligned_or_substudy_n": "670",
+        "partially_aligned_or_substudy_pct": "75.5",
+        "partially_ci_low_pct": "72.5",
+        "partially_ci_high_pct": "78.2",
+        "discrepant_or_true_drift_n": "77",
+        "discrepant_or_true_drift_pct": "8.7",
+        "discrepant_ci_low_pct": "7.0",
+        "discrepant_ci_high_pct": "10.7",
+        "unverifiable_n": "49",
+        "unverifiable_pct": "5.5",
+        "unverifiable_ci_low_pct": "4.2",
+        "unverifiable_ci_high_pct": "7.2",
+        "preparatory_or_substudy_pairs_n": "676",
+        "true_protocol_drift_pairs_n": "71",
+        "notes": "Protocol-level unadjusted worst-pair rating"
+      },
+      {
+        "analysis_level": "protocol_worst_pair",
+        "multiplicity_stratum": "2",
+        "n_units": "146",
+        "aligned_n": "1",
+        "aligned_pct": "0.7",
+        "aligned_ci_low_pct": "0.1",
+        "aligned_ci_high_pct": "3.8",
+        "partially_aligned_or_substudy_n": "109",
+        "partially_aligned_or_substudy_pct": "74.7",
+        "partially_ci_low_pct": "67.0",
+        "partially_ci_high_pct": "81.0",
+        "discrepant_or_true_drift_n": "36",
+        "discrepant_or_true_drift_pct": "24.7",
+        "discrepant_ci_low_pct": "18.4",
+        "discrepant_ci_high_pct": "32.2",
+        "unverifiable_n": "0",
+        "unverifiable_pct": "0.0",
+        "unverifiable_ci_low_pct": "0.0",
+        "unverifiable_ci_high_pct": "2.6",
+        "preparatory_or_substudy_pairs_n": "259",
+        "true_protocol_drift_pairs_n": "20",
+        "notes": "Protocol-level unadjusted worst-pair rating"
+      },
+      {
+        "analysis_level": "protocol_worst_pair",
+        "multiplicity_stratum": "3",
+        "n_units": "37",
+        "aligned_n": "0",
+        "aligned_pct": "0.0",
+        "aligned_ci_low_pct": "0.0",
+        "aligned_ci_high_pct": "9.4",
+        "partially_aligned_or_substudy_n": "21",
+        "partially_aligned_or_substudy_pct": "56.8",
+        "partially_ci_low_pct": "40.9",
+        "partially_ci_high_pct": "71.3",
+        "discrepant_or_true_drift_n": "16",
+        "discrepant_or_true_drift_pct": "43.2",
+        "discrepant_ci_low_pct": "28.7",
+        "discrepant_ci_high_pct": "59.1",
+        "unverifiable_n": "0",
+        "unverifiable_pct": "0.0",
+        "unverifiable_ci_low_pct": "0.0",
+        "unverifiable_ci_high_pct": "9.4",
+        "preparatory_or_substudy_pairs_n": "91",
+        "true_protocol_drift_pairs_n": "16",
+        "notes": "Protocol-level unadjusted worst-pair rating"
+      },
+      {
+        "analysis_level": "protocol_worst_pair",
+        "multiplicity_stratum": "4+",
+        "n_units": "18",
+        "aligned_n": "0",
+        "aligned_pct": "0.0",
+        "aligned_ci_low_pct": "0.0",
+        "aligned_ci_high_pct": "17.6",
+        "partially_aligned_or_substudy_n": "14",
+        "partially_aligned_or_substudy_pct": "77.8",
+        "partially_ci_low_pct": "54.8",
+        "partially_ci_high_pct": "91.0",
+        "discrepant_or_true_drift_n": "4",
+        "discrepant_or_true_drift_pct": "22.2",
+        "discrepant_ci_low_pct": "9.0",
+        "discrepant_ci_high_pct": "45.2",
+        "unverifiable_n": "0",
+        "unverifiable_pct": "0.0",
+        "unverifiable_ci_low_pct": "0.0",
+        "unverifiable_ci_high_pct": "17.6",
+        "preparatory_or_substudy_pairs_n": "72",
+        "true_protocol_drift_pairs_n": "0",
+        "notes": "Protocol-level unadjusted worst-pair rating"
+      },
+      {
+        "analysis_level": "protocol_drift_adjusted",
+        "multiplicity_stratum": "all",
+        "n_units": "1089",
+        "aligned_n": "93",
+        "aligned_pct": "8.5",
+        "aligned_ci_low_pct": "7.0",
+        "aligned_ci_high_pct": "10.3",
+        "partially_aligned_or_substudy_n": "847",
+        "partially_aligned_or_substudy_pct": "77.8",
+        "partially_ci_low_pct": "75.2",
+        "partially_ci_high_pct": "80.1",
+        "discrepant_or_true_drift_n": "100",
+        "discrepant_or_true_drift_pct": "9.2",
+        "discrepant_ci_low_pct": "7.6",
+        "discrepant_ci_high_pct": "11.0",
+        "unverifiable_n": "49",
+        "unverifiable_pct": "4.5",
+        "unverifiable_ci_low_pct": "3.4",
+        "unverifiable_ci_high_pct": "5.9",
+        "preparatory_or_substudy_pairs_n": "1098",
+        "true_protocol_drift_pairs_n": "107",
+        "notes": "Protocol-level drift-adjusted status separating preparatory/sub-study from true protocol drift"
+      },
+      {
+        "analysis_level": "protocol_drift_adjusted",
+        "multiplicity_stratum": "1",
+        "n_units": "888",
+        "aligned_n": "92",
+        "aligned_pct": "10.4",
+        "aligned_ci_low_pct": "8.5",
+        "aligned_ci_high_pct": "12.5",
+        "partially_aligned_or_substudy_n": "676",
+        "partially_aligned_or_substudy_pct": "76.1",
+        "partially_ci_low_pct": "73.2",
+        "partially_ci_high_pct": "78.8",
+        "discrepant_or_true_drift_n": "71",
+        "discrepant_or_true_drift_pct": "8.0",
+        "discrepant_ci_low_pct": "6.4",
+        "discrepant_ci_high_pct": "10.0",
+        "unverifiable_n": "49",
+        "unverifiable_pct": "5.5",
+        "unverifiable_ci_low_pct": "4.2",
+        "unverifiable_ci_high_pct": "7.2",
+        "preparatory_or_substudy_pairs_n": "676",
+        "true_protocol_drift_pairs_n": "71",
+        "notes": "Protocol-level drift-adjusted status separating preparatory/sub-study from true protocol drift"
+      },
+      {
+        "analysis_level": "protocol_drift_adjusted",
+        "multiplicity_stratum": "2",
+        "n_units": "146",
+        "aligned_n": "1",
+        "aligned_pct": "0.7",
+        "aligned_ci_low_pct": "0.1",
+        "aligned_ci_high_pct": "3.8",
+        "partially_aligned_or_substudy_n": "126",
+        "partially_aligned_or_substudy_pct": "86.3",
+        "partially_ci_low_pct": "79.8",
+        "partially_ci_high_pct": "91.0",
+        "discrepant_or_true_drift_n": "19",
+        "discrepant_or_true_drift_pct": "13.0",
+        "discrepant_ci_low_pct": "8.5",
+        "discrepant_ci_high_pct": "19.4",
+        "unverifiable_n": "0",
+        "unverifiable_pct": "0.0",
+        "unverifiable_ci_low_pct": "0.0",
+        "unverifiable_ci_high_pct": "2.6",
+        "preparatory_or_substudy_pairs_n": "259",
+        "true_protocol_drift_pairs_n": "20",
+        "notes": "Protocol-level drift-adjusted status separating preparatory/sub-study from true protocol drift"
+      },
+      {
+        "analysis_level": "protocol_drift_adjusted",
+        "multiplicity_stratum": "3",
+        "n_units": "37",
+        "aligned_n": "0",
+        "aligned_pct": "0.0",
+        "aligned_ci_low_pct": "0.0",
+        "aligned_ci_high_pct": "9.4",
+        "partially_aligned_or_substudy_n": "27",
+        "partially_aligned_or_substudy_pct": "73.0",
+        "partially_ci_low_pct": "57.0",
+        "partially_ci_high_pct": "84.6",
+        "discrepant_or_true_drift_n": "10",
+        "discrepant_or_true_drift_pct": "27.0",
+        "discrepant_ci_low_pct": "15.4",
+        "discrepant_ci_high_pct": "43.0",
+        "unverifiable_n": "0",
+        "unverifiable_pct": "0.0",
+        "unverifiable_ci_low_pct": "0.0",
+        "unverifiable_ci_high_pct": "9.4",
+        "preparatory_or_substudy_pairs_n": "91",
+        "true_protocol_drift_pairs_n": "16",
+        "notes": "Protocol-level drift-adjusted status separating preparatory/sub-study from true protocol drift"
+      },
+      {
+        "analysis_level": "protocol_drift_adjusted",
+        "multiplicity_stratum": "4+",
+        "n_units": "18",
+        "aligned_n": "0",
+        "aligned_pct": "0.0",
+        "aligned_ci_low_pct": "0.0",
+        "aligned_ci_high_pct": "17.6",
+        "partially_aligned_or_substudy_n": "18",
+        "partially_aligned_or_substudy_pct": "100.0",
+        "partially_ci_low_pct": "82.4",
+        "partially_ci_high_pct": "100.0",
+        "discrepant_or_true_drift_n": "0",
+        "discrepant_or_true_drift_pct": "0.0",
+        "discrepant_ci_low_pct": "0.0",
+        "discrepant_ci_high_pct": "17.6",
+        "unverifiable_n": "0",
+        "unverifiable_pct": "0.0",
+        "unverifiable_ci_low_pct": "0.0",
+        "unverifiable_ci_high_pct": "17.6",
+        "preparatory_or_substudy_pairs_n": "72",
+        "true_protocol_drift_pairs_n": "0",
+        "notes": "Protocol-level drift-adjusted status separating preparatory/sub-study from true protocol drift"
+      }
+    ],
+    "external_discovery_summary": [
+      {
+        "category": "search_coverage",
+        "metric": "target_unmatched_protocols",
+        "count": "2585",
+        "denominator": "2585",
+        "percentage": "100.0",
+        "notes": "Unique unmatched protocols queried in scaled search"
+      },
+      {
+        "category": "search_coverage",
+        "metric": "epmc_status_ok",
+        "count": "2585",
+        "denominator": "2585",
+        "percentage": "100.0",
+        "notes": "Protocols completing Europe PMC search without error"
+      },
+      {
+        "category": "search_coverage",
+        "metric": "openalex_status_ok",
+        "count": "2585",
+        "denominator": "2585",
+        "percentage": "100.0",
+        "notes": "Protocols completing OpenAlex search without error"
+      },
+      {
+        "category": "search_coverage",
+        "metric": "both_apis_ok",
+        "count": "2585",
+        "denominator": "2585",
+        "percentage": "100.0",
+        "notes": "Protocols completing both Europe PMC and OpenAlex"
+      },
+      {
+        "category": "search_coverage",
+        "metric": "protocols_with_validated_hit",
+        "count": "388",
+        "denominator": "2585",
+        "percentage": "15.0",
+        "notes": "Protocols with >=1 validated protocol-ID hit"
+      },
+      {
+        "category": "search_coverage",
+        "metric": "protocols_with_external_original_research",
+        "count": "330",
+        "denominator": "2585",
+        "percentage": "12.8",
+        "notes": "Protocols with >=1 external results hit outside CPRD Bibliography"
+      },
+      {
+        "category": "search_coverage",
+        "metric": "protocols_with_recovered_internal_link",
+        "count": "74",
+        "denominator": "2585",
+        "percentage": "2.9",
+        "notes": "Protocols recovering >=1 missed internal CPRD Bibliography link"
+      },
+      {
+        "category": "hit_yield",
+        "metric": "validated_hits_total",
+        "count": "520",
+        "denominator": "520",
+        "percentage": "100.0",
+        "notes": "All validated protocol-ID hits across EPMC and OpenAlex"
+      },
+      {
+        "category": "hit_yield",
+        "metric": "source_epmc_only",
+        "count": "41",
+        "denominator": "520",
+        "percentage": "7.9",
+        "notes": "Discovered via Europe PMC only"
+      },
+      {
+        "category": "hit_yield",
+        "metric": "source_openalex_only",
+        "count": "171",
+        "denominator": "520",
+        "percentage": "32.9",
+        "notes": "Discovered via OpenAlex only"
+      },
+      {
+        "category": "hit_yield",
+        "metric": "source_epmc_and_openalex",
+        "count": "308",
+        "denominator": "520",
+        "percentage": "59.2",
+        "notes": "Discovered independently in both Europe PMC and OpenAlex"
+      },
+      {
+        "category": "hit_yield",
+        "metric": "recovered_internal_hits",
+        "count": "101",
+        "denominator": "520",
+        "percentage": "19.4",
+        "notes": "Matched back to existing CPRD Bibliography records"
+      },
+      {
+        "category": "hit_yield",
+        "metric": "external_outside_bibliography_hits",
+        "count": "419",
+        "denominator": "520",
+        "percentage": "80.6",
+        "notes": "Novel hits outside CPRD Bibliography"
+      },
+      {
+        "category": "hit_yield",
+        "metric": "external_included_results_hits",
+        "count": "341",
+        "denominator": "419",
+        "percentage": "81.4",
+        "notes": "External results hits included in linkage_pairs_unified.csv"
+      },
+      {
+        "category": "hit_yield",
+        "metric": "external_excluded_non_research_hits",
+        "count": "78",
+        "denominator": "419",
+        "percentage": "18.6",
+        "notes": "External non-research / uncorroborated hits excluded from linkage"
+      },
+      {
+        "category": "external_included_by_type",
+        "metric": "included_original_research",
+        "count": "336",
+        "denominator": "341",
+        "percentage": "98.5",
+        "notes": "External results papers included in adherence scoring"
+      },
+      {
+        "category": "external_included_by_type",
+        "metric": "included_hta_nihr_report",
+        "count": "5",
+        "denominator": "341",
+        "percentage": "1.5",
+        "notes": "External results papers included in adherence scoring"
+      },
+      {
+        "category": "external_excluded_by_type",
+        "metric": "excluded_erratum_corrigendum",
+        "count": "2",
+        "denominator": "78",
+        "percentage": "2.6",
+        "notes": "External non-results hits logged and excluded from linkage"
+      },
+      {
+        "category": "external_excluded_by_type",
+        "metric": "excluded_conference_poster_abstract",
+        "count": "7",
+        "denominator": "78",
+        "percentage": "9.0",
+        "notes": "External non-results hits logged and excluded from linkage"
+      },
+      {
+        "category": "external_excluded_by_type",
+        "metric": "excluded_preprint",
+        "count": "41",
+        "denominator": "78",
+        "percentage": "52.6",
+        "notes": "External non-results hits logged and excluded from linkage"
+      },
+      {
+        "category": "external_excluded_by_type",
+        "metric": "excluded_published_protocol",
+        "count": "7",
+        "denominator": "78",
+        "percentage": "9.0",
+        "notes": "External non-results hits logged and excluded from linkage"
+      },
+      {
+        "category": "external_excluded_by_type",
+        "metric": "excluded_letter_comment_editorial",
+        "count": "7",
+        "denominator": "78",
+        "percentage": "9.0",
+        "notes": "External non-results hits logged and excluded from linkage"
+      },
+      {
+        "category": "external_excluded_by_type",
+        "metric": "excluded_other",
+        "count": "14",
+        "denominator": "78",
+        "percentage": "17.9",
+        "notes": "Other excluded external hits (e.g. failed corroboration)"
+      },
+      {
+        "category": "external_id_grounding",
+        "metric": "id_context_fulltext_xml",
+        "count": "277",
+        "denominator": "341",
+        "percentage": "81.2",
+        "notes": "Protocol-ID confirmation context among included external hits"
+      },
+      {
+        "category": "external_id_grounding",
+        "metric": "id_context_oa_html",
+        "count": "9",
+        "denominator": "341",
+        "percentage": "2.6",
+        "notes": "Protocol-ID confirmation context among included external hits"
+      },
+      {
+        "category": "external_id_grounding",
+        "metric": "id_context_abstract",
+        "count": "3",
+        "denominator": "341",
+        "percentage": "0.9",
+        "notes": "Protocol-ID confirmation context among included external hits"
+      },
+      {
+        "category": "external_id_grounding",
+        "metric": "id_context_api_fulltext_index_unverified_text",
+        "count": "52",
+        "denominator": "341",
+        "percentage": "15.2",
+        "notes": "Protocol-ID confirmation context among included external hits"
+      },
+      {
+        "category": "internal_bibliography_classification",
+        "metric": "bib_original_research",
+        "count": "3724",
+        "denominator": "3824",
+        "percentage": "97.4",
+        "notes": "CPRD Bibliography deterministic content classification"
+      },
+      {
+        "category": "internal_bibliography_classification",
+        "metric": "bib_hta_nihr_report",
+        "count": "24",
+        "denominator": "3824",
+        "percentage": "0.6",
+        "notes": "CPRD Bibliography deterministic content classification"
+      },
+      {
+        "category": "internal_bibliography_classification",
+        "metric": "bib_published_protocol",
+        "count": "42",
+        "denominator": "3824",
+        "percentage": "1.1",
+        "notes": "CPRD Bibliography deterministic content classification"
+      },
+      {
+        "category": "internal_bibliography_classification",
+        "metric": "bib_preprint",
+        "count": "2",
+        "denominator": "3824",
+        "percentage": "0.1",
+        "notes": "CPRD Bibliography deterministic content classification"
+      },
+      {
+        "category": "internal_bibliography_classification",
+        "metric": "bib_letter_comment_editorial",
+        "count": "30",
+        "denominator": "3824",
+        "percentage": "0.8",
+        "notes": "CPRD Bibliography deterministic content classification"
+      },
+      {
+        "category": "internal_bibliography_classification",
+        "metric": "bib_erratum_corrigendum",
+        "count": "2",
+        "denominator": "3824",
+        "percentage": "0.1",
+        "notes": "CPRD Bibliography deterministic content classification"
+      },
+      {
+        "category": "internal_bibliography_classification",
+        "metric": "bib_conference_poster_abstract",
+        "count": "0",
+        "denominator": "3824",
+        "percentage": "0.0",
+        "notes": "CPRD Bibliography deterministic content classification"
+      }
+    ]
+  },
+  "locked_metrics": [
+    {
+      "label": "Bibliography records extracted",
+      "value": "3,824"
+    },
+    {
+      "label": "Bibliography declared header total",
+      "value": "3,825"
+    },
+    {
+      "label": "Bibliography extraction coverage",
+      "value": "100.0%"
+    },
+    {
+      "label": "Approved studies extracted",
+      "value": "3,433"
+    },
+    {
+      "label": "Approved studies declared header total",
+      "value": "3,433"
+    },
+    {
+      "label": "Approved studies extraction coverage",
+      "value": "100.0%"
+    },
+    {
+      "label": "Approved protocol records",
+      "value": "3,346 (97.5%)"
+    },
+    {
+      "label": "Approved feasibility studies",
+      "value": "87 (2.5%)"
+    },
+    {
+      "label": "Approved studies missing health outcomes",
+      "value": "199 (5.8%)"
+    },
+    {
+      "label": "Bibliography enriched with abstract",
+      "value": "3,734 (97.6%)"
+    },
+    {
+      "label": "Bibliography with OA full text",
+      "value": "1,821 (47.6%)"
+    },
+    {
+      "label": "Title-year fallback candidates rejected",
+      "value": "2"
+    },
+    {
+      "label": "Accepted linked protocol-publication pairs",
+      "value": "1,394"
+    },
+    {
+      "label": "Tier 1A exact protocol ID pairs",
+      "value": "967 (69.4%)"
+    },
+    {
+      "label": "Tier 1B normalised protocol ID pairs",
+      "value": "272 (19.5%)"
+    },
+    {
+      "label": "Tier 2A title and author pairs",
+      "value": "154 (11.0%)"
+    },
+    {
+      "label": "Tier 2B near-exact title pairs",
+      "value": "1 (0.1%)"
+    },
+    {
+      "label": "Tier 3 borderline unlinked candidates",
+      "value": "5,686"
+    },
+    {
+      "label": "Approved studies linked overall",
+      "value": "1,089 (31.7%)"
+    },
+    {
+      "label": "Approved protocols linked overall",
+      "value": "1,089 (32.5%)"
+    },
+    {
+      "label": "Approved protocols linked 2015-2021",
+      "value": "785 (44.1%)"
+    },
+    {
+      "label": "Approved feasibility studies linked",
+      "value": "0 (0.0%)"
+    },
+    {
+      "label": "Bibliography publications linked overall",
+      "value": "1,030 (26.9%)"
+    },
+    {
+      "label": "Bibliography publications linked 2015-2024",
+      "value": "907 (38.2%)"
+    },
+    {
+      "label": "Protocol-to-publication median lag",
+      "value": "2.0 years (IQR 2.0 to 3.0; range -1.0 to 9.0)"
+    },
+    {
+      "label": "Primary protocol pairs evaluated for adherence",
+      "value": "1,366"
+    },
+    {
+      "label": "Exploratory feasibility pairs evaluated for adherence",
+      "value": "0"
+    },
+    {
+      "label": "Protocol pairs with full-text OA",
+      "value": "1,125 (82.4%)"
+    },
+    {
+      "label": "Protocol pairs with abstract only",
+      "value": "236 (17.3%)"
+    },
+    {
+      "label": "Protocol pairs metadata only",
+      "value": "5 (0.4%)"
+    },
+    {
+      "label": "Protocol overall adherence aligned",
+      "value": "104 (7.6%)"
+    },
+    {
+      "label": "Protocol overall adherence partially aligned",
+      "value": "1,055 (77.2%)"
+    },
+    {
+      "label": "Protocol overall adherence discrepant",
+      "value": "150 (11.0%)"
+    },
+    {
+      "label": "Protocol overall adherence unverifiable",
+      "value": "57 (4.2%)"
+    },
+    {
+      "label": "Linkage audit sample size",
+      "value": "190"
+    },
+    {
+      "label": "IPW overall linkage precision",
+      "value": "94.4% (88.2% to 99.3%)"
+    },
+    {
+      "label": "IPW overall linkage recall",
+      "value": "57.6% (51.7% to 64.5%)"
+    },
+    {
+      "label": "Stratum A Tier 1 FP rate",
+      "value": "5.0% (1.4% to 16.5%)"
+    },
+    {
+      "label": "Stratum B Tier 2 FP rate",
+      "value": "8.3% (3.3% to 19.6%)"
+    },
+    {
+      "label": "Stratum C protocol FN rate",
+      "value": "33.3% (21.7% to 47.5%)"
+    },
+    {
+      "label": "Stratum D bibliography FN rate",
+      "value": "42.9% (30.0% to 56.7%)"
+    },
+    {
+      "label": "Adherence independent review sample size",
+      "value": "83"
+    },
+    {
+      "label": "Overall adherence inter-rater agreement",
+      "value": "85.5%"
+    },
+    {
+      "label": "Overall adherence Cohen kappa",
+      "value": "0.802"
+    },
+    {
+      "label": "Tier 1B collisions removed",
+      "value": "59"
+    },
+    {
+      "label": "Internal recovered links",
+      "value": "63"
+    },
+    {
+      "label": "External results pairs",
+      "value": "341"
+    },
+    {
+      "label": "Non-results items excluded from primary adherence",
+      "value": "28"
+    },
+    {
+      "label": "Unique protocols with results publications",
+      "value": "1,089"
+    },
+    {
+      "label": "Multi-paper protocols",
+      "value": "201 (18.5%)"
+    },
+    {
+      "label": "Protocol union adherence aligned",
+      "value": "108 (9.9%)"
+    },
+    {
+      "label": "Protocol union adherence partially aligned",
+      "value": "846 (77.7%)"
+    },
+    {
+      "label": "Protocol union adherence discrepant",
+      "value": "86 (7.9%)"
+    },
+    {
+      "label": "Protocol worst-pair discrepant",
+      "value": "133 (12.2%)"
+    },
+    {
+      "label": "Protocol true drift status",
+      "value": "100 (9.2%)"
+    },
+    {
+      "label": "Pair-level true protocol drift",
+      "value": "107 (7.8%)"
+    },
+    {
+      "label": "Pair-level preparatory or sub-study",
+      "value": "1,098 (80.4%)"
+    },
+    {
+      "label": "External verification audit sample size",
+      "value": "50"
+    },
+    {
+      "label": "External verification audit precision",
+      "value": "100.0% (92.9% to 100.0%)"
+    }
+  ]
+}

@@ -1,0 +1,3425 @@
+{
+  "generated_utc": "2026-12-22T08:55:56Z",
+  "reconciled_csv": "/Users/simple/teamwork_projects/cprd_protocol_adherence/data/processed/adherence_reconciled.csv",
+  "protocol_summary_csv": "/Users/simple/teamwork_projects/cprd_protocol_adherence/data/processed/protocol_adherence_summary.csv",
+  "disagreements_jsonl": "/Users/simple/teamwork_projects/cprd_protocol_adherence/data/processed/adherence_disagreements.jsonl",
+  "scope": {
+    "total_linked_pairs": 1394,
+    "protocol_pairs_count": 1394,
+    "results_protocol_pairs_count": 1366,
+    "non_results_protocol_pairs_count": 28,
+    "feasibility_study_pairs_count": 0,
+    "unique_results_protocols_count": 1089,
+    "multi_paper_protocols_count": 201,
+    "internal_existing_pairs_count": 962,
+    "internal_recovered_pairs_count": 63,
+    "external_pairs_count": 341,
+    "reviewed_pairs_count": 83,
+    "consensus_pairs_count": 50,
+    "disagreement_pairs_count": 33,
+    "resolved_adjudicated_pairs_count": 33,
+    "unresolved_disagreement_pairs_count": 0
+  },
+  "protocol_adherence": {
+    "denominator": 1366,
+    "by_evidence_depth": {
+      "full_text_oa": 1125,
+      "abstract_only": 236,
+      "metadata_only": 5
+    },
+    "overall_counts": {
+      "aligned": 104,
+      "partially_aligned": 1055,
+      "discrepant": 150,
+      "unverifiable": 57
+    },
+    "overall_percentages": {
+      "aligned": 7.61,
+      "partially_aligned": 77.23,
+      "discrepant": 10.98,
+      "unverifiable": 4.17
+    },
+    "domain_counts": {
+      "d1": {
+        "aligned": 522,
+        "partially_aligned": 735,
+        "discrepant": 10,
+        "unverifiable": 99
+      },
+      "d2": {
+        "aligned": 568,
+        "partially_aligned": 689,
+        "discrepant": 44,
+        "unverifiable": 65
+      },
+      "d3": {
+        "aligned": 853,
+        "partially_aligned": 383,
+        "discrepant": 67,
+        "unverifiable": 63
+      },
+      "d4": {
+        "aligned": 1041,
+        "partially_aligned": 179,
+        "discrepant": 74,
+        "unverifiable": 72
+      },
+      "d5": {
+        "aligned": 392,
+        "partially_aligned": 819,
+        "discrepant": 88,
+        "unverifiable": 67
+      },
+      "d6": {
+        "aligned": 601,
+        "partially_aligned": 567,
+        "discrepant": 71,
+        "unverifiable": 127
+      }
+    },
+    "domain_percentages": {
+      "d1": {
+        "aligned": 38.21,
+        "partially_aligned": 53.81,
+        "discrepant": 0.73,
+        "unverifiable": 7.25
+      },
+      "d2": {
+        "aligned": 41.58,
+        "partially_aligned": 50.44,
+        "discrepant": 3.22,
+        "unverifiable": 4.76
+      },
+      "d3": {
+        "aligned": 62.45,
+        "partially_aligned": 28.04,
+        "discrepant": 4.9,
+        "unverifiable": 4.61
+      },
+      "d4": {
+        "aligned": 76.21,
+        "partially_aligned": 13.1,
+        "discrepant": 5.42,
+        "unverifiable": 5.27
+      },
+      "d5": {
+        "aligned": 28.7,
+        "partially_aligned": 59.96,
+        "discrepant": 6.44,
+        "unverifiable": 4.9
+      },
+      "d6": {
+        "aligned": 44.0,
+        "partially_aligned": 41.51,
+        "discrepant": 5.2,
+        "unverifiable": 9.3
+      }
+    },
+    "stratified_by_evidence_depth": {
+      "full_text_oa": {
+        "denominator": 1125,
+        "overall_counts": {
+          "aligned": 81,
+          "partially_aligned": 911,
+          "discrepant": 133,
+          "unverifiable": 0
+        },
+        "overall_percentages": {
+          "aligned": 7.2,
+          "partially_aligned": 80.98,
+          "discrepant": 11.82,
+          "unverifiable": 0.0
+        },
+        "domain_counts": {
+          "d1": {
+            "aligned": 461,
+            "partially_aligned": 655,
+            "discrepant": 9,
+            "unverifiable": 0
+          },
+          "d2": {
+            "aligned": 474,
+            "partially_aligned": 611,
+            "discrepant": 39,
+            "unverifiable": 1
+          },
+          "d3": {
+            "aligned": 717,
+            "partially_aligned": 343,
+            "discrepant": 64,
+            "unverifiable": 1
+          },
+          "d4": {
+            "aligned": 892,
+            "partially_aligned": 162,
+            "discrepant": 68,
+            "unverifiable": 3
+          },
+          "d5": {
+            "aligned": 322,
+            "partially_aligned": 720,
+            "discrepant": 77,
+            "unverifiable": 6
+          },
+          "d6": {
+            "aligned": 527,
+            "partially_aligned": 499,
+            "discrepant": 68,
+            "unverifiable": 31
+          }
+        }
+      },
+      "abstract_only": {
+        "denominator": 236,
+        "overall_counts": {
+          "aligned": 23,
+          "partially_aligned": 144,
+          "discrepant": 17,
+          "unverifiable": 52
+        },
+        "overall_percentages": {
+          "aligned": 9.75,
+          "partially_aligned": 61.02,
+          "discrepant": 7.2,
+          "unverifiable": 22.03
+        },
+        "domain_counts": {
+          "d1": {
+            "aligned": 61,
+            "partially_aligned": 80,
+            "discrepant": 1,
+            "unverifiable": 94
+          },
+          "d2": {
+            "aligned": 94,
+            "partially_aligned": 78,
+            "discrepant": 5,
+            "unverifiable": 59
+          },
+          "d3": {
+            "aligned": 136,
+            "partially_aligned": 40,
+            "discrepant": 3,
+            "unverifiable": 57
+          },
+          "d4": {
+            "aligned": 149,
+            "partially_aligned": 17,
+            "discrepant": 6,
+            "unverifiable": 64
+          },
+          "d5": {
+            "aligned": 70,
+            "partially_aligned": 99,
+            "discrepant": 11,
+            "unverifiable": 56
+          },
+          "d6": {
+            "aligned": 74,
+            "partially_aligned": 68,
+            "discrepant": 3,
+            "unverifiable": 91
+          }
+        }
+      },
+      "metadata_only": {
+        "denominator": 5,
+        "overall_counts": {
+          "aligned": 0,
+          "partially_aligned": 0,
+          "discrepant": 0,
+          "unverifiable": 5
+        },
+        "overall_percentages": {
+          "aligned": 0.0,
+          "partially_aligned": 0.0,
+          "discrepant": 0.0,
+          "unverifiable": 100.0
+        },
+        "domain_counts": {
+          "d1": {
+            "aligned": 0,
+            "partially_aligned": 0,
+            "discrepant": 0,
+            "unverifiable": 5
+          },
+          "d2": {
+            "aligned": 0,
+            "partially_aligned": 0,
+            "discrepant": 0,
+            "unverifiable": 5
+          },
+          "d3": {
+            "aligned": 0,
+            "partially_aligned": 0,
+            "discrepant": 0,
+            "unverifiable": 5
+          },
+          "d4": {
+            "aligned": 0,
+            "partially_aligned": 0,
+            "discrepant": 0,
+            "unverifiable": 5
+          },
+          "d5": {
+            "aligned": 0,
+            "partially_aligned": 0,
+            "discrepant": 0,
+            "unverifiable": 5
+          },
+          "d6": {
+            "aligned": 0,
+            "partially_aligned": 0,
+            "discrepant": 0,
+            "unverifiable": 5
+          }
+        }
+      }
+    },
+    "d4_single_arm_count": 301,
+    "primary_before_adjudication": {
+      "denominator": 1366,
+      "by_evidence_depth": {
+        "full_text_oa": 1125,
+        "abstract_only": 236,
+        "metadata_only": 5
+      },
+      "overall_counts": {
+        "aligned": 110,
+        "partially_aligned": 1048,
+        "discrepant": 151,
+        "unverifiable": 57
+      },
+      "overall_percentages": {
+        "aligned": 8.05,
+        "partially_aligned": 76.72,
+        "discrepant": 11.05,
+        "unverifiable": 4.17
+      },
+      "domain_counts": {
+        "d1": {
+          "aligned": 523,
+          "partially_aligned": 735,
+          "discrepant": 10,
+          "unverifiable": 98
+        },
+        "d2": {
+          "aligned": 577,
+          "partially_aligned": 681,
+          "discrepant": 43,
+          "unverifiable": 65
+        },
+        "d3": {
+          "aligned": 856,
+          "partially_aligned": 381,
+          "discrepant": 66,
+          "unverifiable": 63
+        },
+        "d4": {
+          "aligned": 1040,
+          "partially_aligned": 180,
+          "discrepant": 74,
+          "unverifiable": 72
+        },
+        "d5": {
+          "aligned": 395,
+          "partially_aligned": 814,
+          "discrepant": 88,
+          "unverifiable": 69
+        },
+        "d6": {
+          "aligned": 604,
+          "partially_aligned": 563,
+          "discrepant": 70,
+          "unverifiable": 129
+        }
+      },
+      "domain_percentages": {
+        "d1": {
+          "aligned": 38.29,
+          "partially_aligned": 53.81,
+          "discrepant": 0.73,
+          "unverifiable": 7.17
+        },
+        "d2": {
+          "aligned": 42.24,
+          "partially_aligned": 49.85,
+          "discrepant": 3.15,
+          "unverifiable": 4.76
+        },
+        "d3": {
+          "aligned": 62.66,
+          "partially_aligned": 27.89,
+          "discrepant": 4.83,
+          "unverifiable": 4.61
+        },
+        "d4": {
+          "aligned": 76.13,
+          "partially_aligned": 13.18,
+          "discrepant": 5.42,
+          "unverifiable": 5.27
+        },
+        "d5": {
+          "aligned": 28.92,
+          "partially_aligned": 59.59,
+          "discrepant": 6.44,
+          "unverifiable": 5.05
+        },
+        "d6": {
+          "aligned": 44.22,
+          "partially_aligned": 41.22,
+          "discrepant": 5.12,
+          "unverifiable": 9.44
+        }
+      },
+      "stratified_by_evidence_depth": {
+        "full_text_oa": {
+          "denominator": 1125,
+          "overall_counts": {
+            "aligned": 86,
+            "partially_aligned": 905,
+            "discrepant": 134,
+            "unverifiable": 0
+          },
+          "overall_percentages": {
+            "aligned": 7.64,
+            "partially_aligned": 80.44,
+            "discrepant": 11.91,
+            "unverifiable": 0.0
+          },
+          "domain_counts": {
+            "d1": {
+              "aligned": 462,
+              "partially_aligned": 654,
+              "discrepant": 9,
+              "unverifiable": 0
+            },
+            "d2": {
+              "aligned": 481,
+              "partially_aligned": 605,
+              "discrepant": 38,
+              "unverifiable": 1
+            },
+            "d3": {
+              "aligned": 719,
+              "partially_aligned": 342,
+              "discrepant": 63,
+              "unverifiable": 1
+            },
+            "d4": {
+              "aligned": 892,
+              "partially_aligned": 161,
+              "discrepant": 69,
+              "unverifiable": 3
+            },
+            "d5": {
+              "aligned": 324,
+              "partially_aligned": 718,
+              "discrepant": 77,
+              "unverifiable": 6
+            },
+            "d6": {
+              "aligned": 531,
+              "partially_aligned": 496,
+              "discrepant": 67,
+              "unverifiable": 31
+            }
+          }
+        },
+        "abstract_only": {
+          "denominator": 236,
+          "overall_counts": {
+            "aligned": 24,
+            "partially_aligned": 143,
+            "discrepant": 17,
+            "unverifiable": 52
+          },
+          "overall_percentages": {
+            "aligned": 10.17,
+            "partially_aligned": 60.59,
+            "discrepant": 7.2,
+            "unverifiable": 22.03
+          },
+          "domain_counts": {
+            "d1": {
+              "aligned": 61,
+              "partially_aligned": 81,
+              "discrepant": 1,
+              "unverifiable": 93
+            },
+            "d2": {
+              "aligned": 96,
+              "partially_aligned": 76,
+              "discrepant": 5,
+              "unverifiable": 59
+            },
+            "d3": {
+              "aligned": 137,
+              "partially_aligned": 39,
+              "discrepant": 3,
+              "unverifiable": 57
+            },
+            "d4": {
+              "aligned": 148,
+              "partially_aligned": 19,
+              "discrepant": 5,
+              "unverifiable": 64
+            },
+            "d5": {
+              "aligned": 71,
+              "partially_aligned": 96,
+              "discrepant": 11,
+              "unverifiable": 58
+            },
+            "d6": {
+              "aligned": 73,
+              "partially_aligned": 67,
+              "discrepant": 3,
+              "unverifiable": 93
+            }
+          }
+        },
+        "metadata_only": {
+          "denominator": 5,
+          "overall_counts": {
+            "aligned": 0,
+            "partially_aligned": 0,
+            "discrepant": 0,
+            "unverifiable": 5
+          },
+          "overall_percentages": {
+            "aligned": 0.0,
+            "partially_aligned": 0.0,
+            "discrepant": 0.0,
+            "unverifiable": 100.0
+          },
+          "domain_counts": {
+            "d1": {
+              "aligned": 0,
+              "partially_aligned": 0,
+              "discrepant": 0,
+              "unverifiable": 5
+            },
+            "d2": {
+              "aligned": 0,
+              "partially_aligned": 0,
+              "discrepant": 0,
+              "unverifiable": 5
+            },
+            "d3": {
+              "aligned": 0,
+              "partially_aligned": 0,
+              "discrepant": 0,
+              "unverifiable": 5
+            },
+            "d4": {
+              "aligned": 0,
+              "partially_aligned": 0,
+              "discrepant": 0,
+              "unverifiable": 5
+            },
+            "d5": {
+              "aligned": 0,
+              "partially_aligned": 0,
+              "discrepant": 0,
+              "unverifiable": 5
+            },
+            "d6": {
+              "aligned": 0,
+              "partially_aligned": 0,
+              "discrepant": 0,
+              "unverifiable": 5
+            }
+          }
+        }
+      },
+      "d4_single_arm_count": 301
+    }
+  },
+  "protocol_adherence_all_linked_items": {
+    "denominator": 1394,
+    "by_evidence_depth": {
+      "full_text_oa": 1152,
+      "abstract_only": 236,
+      "metadata_only": 6
+    },
+    "overall_counts": {
+      "aligned": 106,
+      "partially_aligned": 1075,
+      "discrepant": 155,
+      "unverifiable": 58
+    },
+    "overall_percentages": {
+      "aligned": 7.6,
+      "partially_aligned": 77.12,
+      "discrepant": 11.12,
+      "unverifiable": 4.16
+    },
+    "domain_counts": {
+      "d1": {
+        "aligned": 531,
+        "partially_aligned": 753,
+        "discrepant": 10,
+        "unverifiable": 100
+      },
+      "d2": {
+        "aligned": 583,
+        "partially_aligned": 697,
+        "discrepant": 48,
+        "unverifiable": 66
+      },
+      "d3": {
+        "aligned": 874,
+        "partially_aligned": 385,
+        "discrepant": 71,
+        "unverifiable": 64
+      },
+      "d4": {
+        "aligned": 1061,
+        "partially_aligned": 182,
+        "discrepant": 77,
+        "unverifiable": 74
+      },
+      "d5": {
+        "aligned": 405,
+        "partially_aligned": 828,
+        "discrepant": 93,
+        "unverifiable": 68
+      },
+      "d6": {
+        "aligned": 617,
+        "partially_aligned": 573,
+        "discrepant": 75,
+        "unverifiable": 129
+      }
+    },
+    "domain_percentages": {
+      "d1": {
+        "aligned": 38.09,
+        "partially_aligned": 54.02,
+        "discrepant": 0.72,
+        "unverifiable": 7.17
+      },
+      "d2": {
+        "aligned": 41.82,
+        "partially_aligned": 50.0,
+        "discrepant": 3.44,
+        "unverifiable": 4.73
+      },
+      "d3": {
+        "aligned": 62.7,
+        "partially_aligned": 27.62,
+        "discrepant": 5.09,
+        "unverifiable": 4.59
+      },
+      "d4": {
+        "aligned": 76.11,
+        "partially_aligned": 13.06,
+        "discrepant": 5.52,
+        "unverifiable": 5.31
+      },
+      "d5": {
+        "aligned": 29.05,
+        "partially_aligned": 59.4,
+        "discrepant": 6.67,
+        "unverifiable": 4.88
+      },
+      "d6": {
+        "aligned": 44.26,
+        "partially_aligned": 41.1,
+        "discrepant": 5.38,
+        "unverifiable": 9.25
+      }
+    },
+    "stratified_by_evidence_depth": {
+      "full_text_oa": {
+        "denominator": 1152,
+        "overall_counts": {
+          "aligned": 83,
+          "partially_aligned": 931,
+          "discrepant": 138,
+          "unverifiable": 0
+        },
+        "overall_percentages": {
+          "aligned": 7.2,
+          "partially_aligned": 80.82,
+          "discrepant": 11.98,
+          "unverifiable": 0.0
+        },
+        "domain_counts": {
+          "d1": {
+            "aligned": 470,
+            "partially_aligned": 673,
+            "discrepant": 9,
+            "unverifiable": 0
+          },
+          "d2": {
+            "aligned": 489,
+            "partially_aligned": 619,
+            "discrepant": 43,
+            "unverifiable": 1
+          },
+          "d3": {
+            "aligned": 738,
+            "partially_aligned": 345,
+            "discrepant": 68,
+            "unverifiable": 1
+          },
+          "d4": {
+            "aligned": 912,
+            "partially_aligned": 165,
+            "discrepant": 71,
+            "unverifiable": 4
+          },
+          "d5": {
+            "aligned": 335,
+            "partially_aligned": 729,
+            "discrepant": 82,
+            "unverifiable": 6
+          },
+          "d6": {
+            "aligned": 543,
+            "partially_aligned": 505,
+            "discrepant": 72,
+            "unverifiable": 32
+          }
+        }
+      },
+      "abstract_only": {
+        "denominator": 236,
+        "overall_counts": {
+          "aligned": 23,
+          "partially_aligned": 144,
+          "discrepant": 17,
+          "unverifiable": 52
+        },
+        "overall_percentages": {
+          "aligned": 9.75,
+          "partially_aligned": 61.02,
+          "discrepant": 7.2,
+          "unverifiable": 22.03
+        },
+        "domain_counts": {
+          "d1": {
+            "aligned": 61,
+            "partially_aligned": 80,
+            "discrepant": 1,
+            "unverifiable": 94
+          },
+          "d2": {
+            "aligned": 94,
+            "partially_aligned": 78,
+            "discrepant": 5,
+            "unverifiable": 59
+          },
+          "d3": {
+            "aligned": 136,
+            "partially_aligned": 40,
+            "discrepant": 3,
+            "unverifiable": 57
+          },
+          "d4": {
+            "aligned": 149,
+            "partially_aligned": 17,
+            "discrepant": 6,
+            "unverifiable": 64
+          },
+          "d5": {
+            "aligned": 70,
+            "partially_aligned": 99,
+            "discrepant": 11,
+            "unverifiable": 56
+          },
+          "d6": {
+            "aligned": 74,
+            "partially_aligned": 68,
+            "discrepant": 3,
+            "unverifiable": 91
+          }
+        }
+      },
+      "metadata_only": {
+        "denominator": 6,
+        "overall_counts": {
+          "aligned": 0,
+          "partially_aligned": 0,
+          "discrepant": 0,
+          "unverifiable": 6
+        },
+        "overall_percentages": {
+          "aligned": 0.0,
+          "partially_aligned": 0.0,
+          "discrepant": 0.0,
+          "unverifiable": 100.0
+        },
+        "domain_counts": {
+          "d1": {
+            "aligned": 0,
+            "partially_aligned": 0,
+            "discrepant": 0,
+            "unverifiable": 6
+          },
+          "d2": {
+            "aligned": 0,
+            "partially_aligned": 0,
+            "discrepant": 0,
+            "unverifiable": 6
+          },
+          "d3": {
+            "aligned": 0,
+            "partially_aligned": 0,
+            "discrepant": 0,
+            "unverifiable": 6
+          },
+          "d4": {
+            "aligned": 0,
+            "partially_aligned": 0,
+            "discrepant": 0,
+            "unverifiable": 6
+          },
+          "d5": {
+            "aligned": 0,
+            "partially_aligned": 0,
+            "discrepant": 0,
+            "unverifiable": 6
+          },
+          "d6": {
+            "aligned": 0,
+            "partially_aligned": 0,
+            "discrepant": 0,
+            "unverifiable": 6
+          }
+        }
+      }
+    },
+    "d4_single_arm_count": 307
+  },
+  "feasibility_study_adherence": {
+    "denominator": 0,
+    "by_evidence_depth": {
+      "full_text_oa": 0,
+      "abstract_only": 0,
+      "metadata_only": 0
+    },
+    "overall_counts": {
+      "aligned": 0,
+      "partially_aligned": 0,
+      "discrepant": 0,
+      "unverifiable": 0
+    },
+    "overall_percentages": {
+      "aligned": 0.0,
+      "partially_aligned": 0.0,
+      "discrepant": 0.0,
+      "unverifiable": 0.0
+    },
+    "domain_counts": {
+      "d1": {
+        "aligned": 0,
+        "partially_aligned": 0,
+        "discrepant": 0,
+        "unverifiable": 0
+      },
+      "d2": {
+        "aligned": 0,
+        "partially_aligned": 0,
+        "discrepant": 0,
+        "unverifiable": 0
+      },
+      "d3": {
+        "aligned": 0,
+        "partially_aligned": 0,
+        "discrepant": 0,
+        "unverifiable": 0
+      },
+      "d4": {
+        "aligned": 0,
+        "partially_aligned": 0,
+        "discrepant": 0,
+        "unverifiable": 0
+      },
+      "d5": {
+        "aligned": 0,
+        "partially_aligned": 0,
+        "discrepant": 0,
+        "unverifiable": 0
+      },
+      "d6": {
+        "aligned": 0,
+        "partially_aligned": 0,
+        "discrepant": 0,
+        "unverifiable": 0
+      }
+    },
+    "domain_percentages": {
+      "d1": {
+        "aligned": 0.0,
+        "partially_aligned": 0.0,
+        "discrepant": 0.0,
+        "unverifiable": 0.0
+      },
+      "d2": {
+        "aligned": 0.0,
+        "partially_aligned": 0.0,
+        "discrepant": 0.0,
+        "unverifiable": 0.0
+      },
+      "d3": {
+        "aligned": 0.0,
+        "partially_aligned": 0.0,
+        "discrepant": 0.0,
+        "unverifiable": 0.0
+      },
+      "d4": {
+        "aligned": 0.0,
+        "partially_aligned": 0.0,
+        "discrepant": 0.0,
+        "unverifiable": 0.0
+      },
+      "d5": {
+        "aligned": 0.0,
+        "partially_aligned": 0.0,
+        "discrepant": 0.0,
+        "unverifiable": 0.0
+      },
+      "d6": {
+        "aligned": 0.0,
+        "partially_aligned": 0.0,
+        "discrepant": 0.0,
+        "unverifiable": 0.0
+      }
+    },
+    "stratified_by_evidence_depth": {
+      "full_text_oa": {
+        "denominator": 0,
+        "overall_counts": {
+          "aligned": 0,
+          "partially_aligned": 0,
+          "discrepant": 0,
+          "unverifiable": 0
+        },
+        "overall_percentages": {
+          "aligned": 0.0,
+          "partially_aligned": 0.0,
+          "discrepant": 0.0,
+          "unverifiable": 0.0
+        },
+        "domain_counts": {
+          "d1": {
+            "aligned": 0,
+            "partially_aligned": 0,
+            "discrepant": 0,
+            "unverifiable": 0
+          },
+          "d2": {
+            "aligned": 0,
+            "partially_aligned": 0,
+            "discrepant": 0,
+            "unverifiable": 0
+          },
+          "d3": {
+            "aligned": 0,
+            "partially_aligned": 0,
+            "discrepant": 0,
+            "unverifiable": 0
+          },
+          "d4": {
+            "aligned": 0,
+            "partially_aligned": 0,
+            "discrepant": 0,
+            "unverifiable": 0
+          },
+          "d5": {
+            "aligned": 0,
+            "partially_aligned": 0,
+            "discrepant": 0,
+            "unverifiable": 0
+          },
+          "d6": {
+            "aligned": 0,
+            "partially_aligned": 0,
+            "discrepant": 0,
+            "unverifiable": 0
+          }
+        }
+      },
+      "abstract_only": {
+        "denominator": 0,
+        "overall_counts": {
+          "aligned": 0,
+          "partially_aligned": 0,
+          "discrepant": 0,
+          "unverifiable": 0
+        },
+        "overall_percentages": {
+          "aligned": 0.0,
+          "partially_aligned": 0.0,
+          "discrepant": 0.0,
+          "unverifiable": 0.0
+        },
+        "domain_counts": {
+          "d1": {
+            "aligned": 0,
+            "partially_aligned": 0,
+            "discrepant": 0,
+            "unverifiable": 0
+          },
+          "d2": {
+            "aligned": 0,
+            "partially_aligned": 0,
+            "discrepant": 0,
+            "unverifiable": 0
+          },
+          "d3": {
+            "aligned": 0,
+            "partially_aligned": 0,
+            "discrepant": 0,
+            "unverifiable": 0
+          },
+          "d4": {
+            "aligned": 0,
+            "partially_aligned": 0,
+            "discrepant": 0,
+            "unverifiable": 0
+          },
+          "d5": {
+            "aligned": 0,
+            "partially_aligned": 0,
+            "discrepant": 0,
+            "unverifiable": 0
+          },
+          "d6": {
+            "aligned": 0,
+            "partially_aligned": 0,
+            "discrepant": 0,
+            "unverifiable": 0
+          }
+        }
+      },
+      "metadata_only": {
+        "denominator": 0,
+        "overall_counts": {
+          "aligned": 0,
+          "partially_aligned": 0,
+          "discrepant": 0,
+          "unverifiable": 0
+        },
+        "overall_percentages": {
+          "aligned": 0.0,
+          "partially_aligned": 0.0,
+          "discrepant": 0.0,
+          "unverifiable": 0.0
+        },
+        "domain_counts": {
+          "d1": {
+            "aligned": 0,
+            "partially_aligned": 0,
+            "discrepant": 0,
+            "unverifiable": 0
+          },
+          "d2": {
+            "aligned": 0,
+            "partially_aligned": 0,
+            "discrepant": 0,
+            "unverifiable": 0
+          },
+          "d3": {
+            "aligned": 0,
+            "partially_aligned": 0,
+            "discrepant": 0,
+            "unverifiable": 0
+          },
+          "d4": {
+            "aligned": 0,
+            "partially_aligned": 0,
+            "discrepant": 0,
+            "unverifiable": 0
+          },
+          "d5": {
+            "aligned": 0,
+            "partially_aligned": 0,
+            "discrepant": 0,
+            "unverifiable": 0
+          },
+          "d6": {
+            "aligned": 0,
+            "partially_aligned": 0,
+            "discrepant": 0,
+            "unverifiable": 0
+          }
+        }
+      }
+    },
+    "d4_single_arm_count": 0
+  },
+  "pair_level_sensitivity": {
+    "results_only": {
+      "denominator": 1366,
+      "by_evidence_depth": {
+        "full_text_oa": 1125,
+        "abstract_only": 236,
+        "metadata_only": 5
+      },
+      "overall_counts": {
+        "aligned": 104,
+        "partially_aligned": 1055,
+        "discrepant": 150,
+        "unverifiable": 57
+      },
+      "overall_percentages": {
+        "aligned": 7.61,
+        "partially_aligned": 77.23,
+        "discrepant": 10.98,
+        "unverifiable": 4.17
+      },
+      "domain_counts": {
+        "d1": {
+          "aligned": 522,
+          "partially_aligned": 735,
+          "discrepant": 10,
+          "unverifiable": 99
+        },
+        "d2": {
+          "aligned": 568,
+          "partially_aligned": 689,
+          "discrepant": 44,
+          "unverifiable": 65
+        },
+        "d3": {
+          "aligned": 853,
+          "partially_aligned": 383,
+          "discrepant": 67,
+          "unverifiable": 63
+        },
+        "d4": {
+          "aligned": 1041,
+          "partially_aligned": 179,
+          "discrepant": 74,
+          "unverifiable": 72
+        },
+        "d5": {
+          "aligned": 392,
+          "partially_aligned": 819,
+          "discrepant": 88,
+          "unverifiable": 67
+        },
+        "d6": {
+          "aligned": 601,
+          "partially_aligned": 567,
+          "discrepant": 71,
+          "unverifiable": 127
+        }
+      },
+      "domain_percentages": {
+        "d1": {
+          "aligned": 38.21,
+          "partially_aligned": 53.81,
+          "discrepant": 0.73,
+          "unverifiable": 7.25
+        },
+        "d2": {
+          "aligned": 41.58,
+          "partially_aligned": 50.44,
+          "discrepant": 3.22,
+          "unverifiable": 4.76
+        },
+        "d3": {
+          "aligned": 62.45,
+          "partially_aligned": 28.04,
+          "discrepant": 4.9,
+          "unverifiable": 4.61
+        },
+        "d4": {
+          "aligned": 76.21,
+          "partially_aligned": 13.1,
+          "discrepant": 5.42,
+          "unverifiable": 5.27
+        },
+        "d5": {
+          "aligned": 28.7,
+          "partially_aligned": 59.96,
+          "discrepant": 6.44,
+          "unverifiable": 4.9
+        },
+        "d6": {
+          "aligned": 44.0,
+          "partially_aligned": 41.51,
+          "discrepant": 5.2,
+          "unverifiable": 9.3
+        }
+      },
+      "stratified_by_evidence_depth": {
+        "full_text_oa": {
+          "denominator": 1125,
+          "overall_counts": {
+            "aligned": 81,
+            "partially_aligned": 911,
+            "discrepant": 133,
+            "unverifiable": 0
+          },
+          "overall_percentages": {
+            "aligned": 7.2,
+            "partially_aligned": 80.98,
+            "discrepant": 11.82,
+            "unverifiable": 0.0
+          },
+          "domain_counts": {
+            "d1": {
+              "aligned": 461,
+              "partially_aligned": 655,
+              "discrepant": 9,
+              "unverifiable": 0
+            },
+            "d2": {
+              "aligned": 474,
+              "partially_aligned": 611,
+              "discrepant": 39,
+              "unverifiable": 1
+            },
+            "d3": {
+              "aligned": 717,
+              "partially_aligned": 343,
+              "discrepant": 64,
+              "unverifiable": 1
+            },
+            "d4": {
+              "aligned": 892,
+              "partially_aligned": 162,
+              "discrepant": 68,
+              "unverifiable": 3
+            },
+            "d5": {
+              "aligned": 322,
+              "partially_aligned": 720,
+              "discrepant": 77,
+              "unverifiable": 6
+            },
+            "d6": {
+              "aligned": 527,
+              "partially_aligned": 499,
+              "discrepant": 68,
+              "unverifiable": 31
+            }
+          }
+        },
+        "abstract_only": {
+          "denominator": 236,
+          "overall_counts": {
+            "aligned": 23,
+            "partially_aligned": 144,
+            "discrepant": 17,
+            "unverifiable": 52
+          },
+          "overall_percentages": {
+            "aligned": 9.75,
+            "partially_aligned": 61.02,
+            "discrepant": 7.2,
+            "unverifiable": 22.03
+          },
+          "domain_counts": {
+            "d1": {
+              "aligned": 61,
+              "partially_aligned": 80,
+              "discrepant": 1,
+              "unverifiable": 94
+            },
+            "d2": {
+              "aligned": 94,
+              "partially_aligned": 78,
+              "discrepant": 5,
+              "unverifiable": 59
+            },
+            "d3": {
+              "aligned": 136,
+              "partially_aligned": 40,
+              "discrepant": 3,
+              "unverifiable": 57
+            },
+            "d4": {
+              "aligned": 149,
+              "partially_aligned": 17,
+              "discrepant": 6,
+              "unverifiable": 64
+            },
+            "d5": {
+              "aligned": 70,
+              "partially_aligned": 99,
+              "discrepant": 11,
+              "unverifiable": 56
+            },
+            "d6": {
+              "aligned": 74,
+              "partially_aligned": 68,
+              "discrepant": 3,
+              "unverifiable": 91
+            }
+          }
+        },
+        "metadata_only": {
+          "denominator": 5,
+          "overall_counts": {
+            "aligned": 0,
+            "partially_aligned": 0,
+            "discrepant": 0,
+            "unverifiable": 5
+          },
+          "overall_percentages": {
+            "aligned": 0.0,
+            "partially_aligned": 0.0,
+            "discrepant": 0.0,
+            "unverifiable": 100.0
+          },
+          "domain_counts": {
+            "d1": {
+              "aligned": 0,
+              "partially_aligned": 0,
+              "discrepant": 0,
+              "unverifiable": 5
+            },
+            "d2": {
+              "aligned": 0,
+              "partially_aligned": 0,
+              "discrepant": 0,
+              "unverifiable": 5
+            },
+            "d3": {
+              "aligned": 0,
+              "partially_aligned": 0,
+              "discrepant": 0,
+              "unverifiable": 5
+            },
+            "d4": {
+              "aligned": 0,
+              "partially_aligned": 0,
+              "discrepant": 0,
+              "unverifiable": 5
+            },
+            "d5": {
+              "aligned": 0,
+              "partially_aligned": 0,
+              "discrepant": 0,
+              "unverifiable": 5
+            },
+            "d6": {
+              "aligned": 0,
+              "partially_aligned": 0,
+              "discrepant": 0,
+              "unverifiable": 5
+            }
+          }
+        }
+      },
+      "d4_single_arm_count": 301,
+      "drift_classification_counts": {
+        "aligned_complete": 104,
+        "preparatory_or_substudy": 1098,
+        "true_protocol_drift": 107,
+        "unverifiable_insufficient_text": 57
+      },
+      "drift_classification_percentages": {
+        "aligned_complete": 7.61,
+        "preparatory_or_substudy": 80.38,
+        "true_protocol_drift": 7.83,
+        "unverifiable_insufficient_text": 4.17
+      },
+      "unadjusted_discrepant_count": 150,
+      "unadjusted_discrepant_pct": 10.98,
+      "drift_adjusted_discrepant_count": 107,
+      "drift_adjusted_discrepant_pct": 7.83
+    },
+    "all_linked_including_non_results": {
+      "denominator": 1394,
+      "by_evidence_depth": {
+        "full_text_oa": 1152,
+        "abstract_only": 236,
+        "metadata_only": 6
+      },
+      "overall_counts": {
+        "aligned": 106,
+        "partially_aligned": 1075,
+        "discrepant": 155,
+        "unverifiable": 58
+      },
+      "overall_percentages": {
+        "aligned": 7.6,
+        "partially_aligned": 77.12,
+        "discrepant": 11.12,
+        "unverifiable": 4.16
+      },
+      "domain_counts": {
+        "d1": {
+          "aligned": 531,
+          "partially_aligned": 753,
+          "discrepant": 10,
+          "unverifiable": 100
+        },
+        "d2": {
+          "aligned": 583,
+          "partially_aligned": 697,
+          "discrepant": 48,
+          "unverifiable": 66
+        },
+        "d3": {
+          "aligned": 874,
+          "partially_aligned": 385,
+          "discrepant": 71,
+          "unverifiable": 64
+        },
+        "d4": {
+          "aligned": 1061,
+          "partially_aligned": 182,
+          "discrepant": 77,
+          "unverifiable": 74
+        },
+        "d5": {
+          "aligned": 405,
+          "partially_aligned": 828,
+          "discrepant": 93,
+          "unverifiable": 68
+        },
+        "d6": {
+          "aligned": 617,
+          "partially_aligned": 573,
+          "discrepant": 75,
+          "unverifiable": 129
+        }
+      },
+      "domain_percentages": {
+        "d1": {
+          "aligned": 38.09,
+          "partially_aligned": 54.02,
+          "discrepant": 0.72,
+          "unverifiable": 7.17
+        },
+        "d2": {
+          "aligned": 41.82,
+          "partially_aligned": 50.0,
+          "discrepant": 3.44,
+          "unverifiable": 4.73
+        },
+        "d3": {
+          "aligned": 62.7,
+          "partially_aligned": 27.62,
+          "discrepant": 5.09,
+          "unverifiable": 4.59
+        },
+        "d4": {
+          "aligned": 76.11,
+          "partially_aligned": 13.06,
+          "discrepant": 5.52,
+          "unverifiable": 5.31
+        },
+        "d5": {
+          "aligned": 29.05,
+          "partially_aligned": 59.4,
+          "discrepant": 6.67,
+          "unverifiable": 4.88
+        },
+        "d6": {
+          "aligned": 44.26,
+          "partially_aligned": 41.1,
+          "discrepant": 5.38,
+          "unverifiable": 9.25
+        }
+      },
+      "stratified_by_evidence_depth": {
+        "full_text_oa": {
+          "denominator": 1152,
+          "overall_counts": {
+            "aligned": 83,
+            "partially_aligned": 931,
+            "discrepant": 138,
+            "unverifiable": 0
+          },
+          "overall_percentages": {
+            "aligned": 7.2,
+            "partially_aligned": 80.82,
+            "discrepant": 11.98,
+            "unverifiable": 0.0
+          },
+          "domain_counts": {
+            "d1": {
+              "aligned": 470,
+              "partially_aligned": 673,
+              "discrepant": 9,
+              "unverifiable": 0
+            },
+            "d2": {
+              "aligned": 489,
+              "partially_aligned": 619,
+              "discrepant": 43,
+              "unverifiable": 1
+            },
+            "d3": {
+              "aligned": 738,
+              "partially_aligned": 345,
+              "discrepant": 68,
+              "unverifiable": 1
+            },
+            "d4": {
+              "aligned": 912,
+              "partially_aligned": 165,
+              "discrepant": 71,
+              "unverifiable": 4
+            },
+            "d5": {
+              "aligned": 335,
+              "partially_aligned": 729,
+              "discrepant": 82,
+              "unverifiable": 6
+            },
+            "d6": {
+              "aligned": 543,
+              "partially_aligned": 505,
+              "discrepant": 72,
+              "unverifiable": 32
+            }
+          }
+        },
+        "abstract_only": {
+          "denominator": 236,
+          "overall_counts": {
+            "aligned": 23,
+            "partially_aligned": 144,
+            "discrepant": 17,
+            "unverifiable": 52
+          },
+          "overall_percentages": {
+            "aligned": 9.75,
+            "partially_aligned": 61.02,
+            "discrepant": 7.2,
+            "unverifiable": 22.03
+          },
+          "domain_counts": {
+            "d1": {
+              "aligned": 61,
+              "partially_aligned": 80,
+              "discrepant": 1,
+              "unverifiable": 94
+            },
+            "d2": {
+              "aligned": 94,
+              "partially_aligned": 78,
+              "discrepant": 5,
+              "unverifiable": 59
+            },
+            "d3": {
+              "aligned": 136,
+              "partially_aligned": 40,
+              "discrepant": 3,
+              "unverifiable": 57
+            },
+            "d4": {
+              "aligned": 149,
+              "partially_aligned": 17,
+              "discrepant": 6,
+              "unverifiable": 64
+            },
+            "d5": {
+              "aligned": 70,
+              "partially_aligned": 99,
+              "discrepant": 11,
+              "unverifiable": 56
+            },
+            "d6": {
+              "aligned": 74,
+              "partially_aligned": 68,
+              "discrepant": 3,
+              "unverifiable": 91
+            }
+          }
+        },
+        "metadata_only": {
+          "denominator": 6,
+          "overall_counts": {
+            "aligned": 0,
+            "partially_aligned": 0,
+            "discrepant": 0,
+            "unverifiable": 6
+          },
+          "overall_percentages": {
+            "aligned": 0.0,
+            "partially_aligned": 0.0,
+            "discrepant": 0.0,
+            "unverifiable": 100.0
+          },
+          "domain_counts": {
+            "d1": {
+              "aligned": 0,
+              "partially_aligned": 0,
+              "discrepant": 0,
+              "unverifiable": 6
+            },
+            "d2": {
+              "aligned": 0,
+              "partially_aligned": 0,
+              "discrepant": 0,
+              "unverifiable": 6
+            },
+            "d3": {
+              "aligned": 0,
+              "partially_aligned": 0,
+              "discrepant": 0,
+              "unverifiable": 6
+            },
+            "d4": {
+              "aligned": 0,
+              "partially_aligned": 0,
+              "discrepant": 0,
+              "unverifiable": 6
+            },
+            "d5": {
+              "aligned": 0,
+              "partially_aligned": 0,
+              "discrepant": 0,
+              "unverifiable": 6
+            },
+            "d6": {
+              "aligned": 0,
+              "partially_aligned": 0,
+              "discrepant": 0,
+              "unverifiable": 6
+            }
+          }
+        }
+      },
+      "d4_single_arm_count": 307,
+      "drift_classification_counts": {
+        "aligned_complete": 106,
+        "preparatory_or_substudy": 1118,
+        "true_protocol_drift": 112,
+        "unverifiable_insufficient_text": 58
+      },
+      "drift_classification_percentages": {
+        "aligned_complete": 7.6,
+        "preparatory_or_substudy": 80.2,
+        "true_protocol_drift": 8.03,
+        "unverifiable_insufficient_text": 4.16
+      },
+      "unadjusted_discrepant_count": 155,
+      "unadjusted_discrepant_pct": 11.12,
+      "drift_adjusted_discrepant_count": 112,
+      "drift_adjusted_discrepant_pct": 8.03
+    },
+    "internal_results": {
+      "denominator": 1025,
+      "by_evidence_depth": {
+        "full_text_oa": 840,
+        "abstract_only": 182,
+        "metadata_only": 3
+      },
+      "overall_counts": {
+        "aligned": 85,
+        "partially_aligned": 788,
+        "discrepant": 99,
+        "unverifiable": 53
+      },
+      "overall_percentages": {
+        "aligned": 8.29,
+        "partially_aligned": 76.88,
+        "discrepant": 9.66,
+        "unverifiable": 5.17
+      },
+      "domain_counts": {
+        "d1": {
+          "aligned": 380,
+          "partially_aligned": 572,
+          "discrepant": 2,
+          "unverifiable": 71
+        },
+        "d2": {
+          "aligned": 438,
+          "partially_aligned": 504,
+          "discrepant": 21,
+          "unverifiable": 62
+        },
+        "d3": {
+          "aligned": 647,
+          "partially_aligned": 277,
+          "discrepant": 42,
+          "unverifiable": 59
+        },
+        "d4": {
+          "aligned": 777,
+          "partially_aligned": 139,
+          "discrepant": 43,
+          "unverifiable": 66
+        },
+        "d5": {
+          "aligned": 317,
+          "partially_aligned": 590,
+          "discrepant": 55,
+          "unverifiable": 63
+        },
+        "d6": {
+          "aligned": 462,
+          "partially_aligned": 408,
+          "discrepant": 44,
+          "unverifiable": 111
+        }
+      },
+      "domain_percentages": {
+        "d1": {
+          "aligned": 37.07,
+          "partially_aligned": 55.8,
+          "discrepant": 0.2,
+          "unverifiable": 6.93
+        },
+        "d2": {
+          "aligned": 42.73,
+          "partially_aligned": 49.17,
+          "discrepant": 2.05,
+          "unverifiable": 6.05
+        },
+        "d3": {
+          "aligned": 63.12,
+          "partially_aligned": 27.02,
+          "discrepant": 4.1,
+          "unverifiable": 5.76
+        },
+        "d4": {
+          "aligned": 75.8,
+          "partially_aligned": 13.56,
+          "discrepant": 4.2,
+          "unverifiable": 6.44
+        },
+        "d5": {
+          "aligned": 30.93,
+          "partially_aligned": 57.56,
+          "discrepant": 5.37,
+          "unverifiable": 6.15
+        },
+        "d6": {
+          "aligned": 45.07,
+          "partially_aligned": 39.8,
+          "discrepant": 4.29,
+          "unverifiable": 10.83
+        }
+      },
+      "stratified_by_evidence_depth": {
+        "full_text_oa": {
+          "denominator": 840,
+          "overall_counts": {
+            "aligned": 67,
+            "partially_aligned": 687,
+            "discrepant": 86,
+            "unverifiable": 0
+          },
+          "overall_percentages": {
+            "aligned": 7.98,
+            "partially_aligned": 81.79,
+            "discrepant": 10.24,
+            "unverifiable": 0.0
+          },
+          "domain_counts": {
+            "d1": {
+              "aligned": 330,
+              "partially_aligned": 509,
+              "discrepant": 1,
+              "unverifiable": 0
+            },
+            "d2": {
+              "aligned": 367,
+              "partially_aligned": 454,
+              "discrepant": 18,
+              "unverifiable": 1
+            },
+            "d3": {
+              "aligned": 544,
+              "partially_aligned": 253,
+              "discrepant": 42,
+              "unverifiable": 1
+            },
+            "d4": {
+              "aligned": 667,
+              "partially_aligned": 129,
+              "discrepant": 41,
+              "unverifiable": 3
+            },
+            "d5": {
+              "aligned": 261,
+              "partially_aligned": 527,
+              "discrepant": 46,
+              "unverifiable": 6
+            },
+            "d6": {
+              "aligned": 406,
+              "partially_aligned": 361,
+              "discrepant": 42,
+              "unverifiable": 31
+            }
+          }
+        },
+        "abstract_only": {
+          "denominator": 182,
+          "overall_counts": {
+            "aligned": 18,
+            "partially_aligned": 101,
+            "discrepant": 13,
+            "unverifiable": 50
+          },
+          "overall_percentages": {
+            "aligned": 9.89,
+            "partially_aligned": 55.49,
+            "discrepant": 7.14,
+            "unverifiable": 27.47
+          },
+          "domain_counts": {
+            "d1": {
+              "aligned": 50,
+              "partially_aligned": 63,
+              "discrepant": 1,
+              "unverifiable": 68
+            },
+            "d2": {
+              "aligned": 71,
+              "partially_aligned": 50,
+              "discrepant": 3,
+              "unverifiable": 58
+            },
+            "d3": {
+              "aligned": 103,
+              "partially_aligned": 24,
+              "discrepant": 0,
+              "unverifiable": 55
+            },
+            "d4": {
+              "aligned": 110,
+              "partially_aligned": 10,
+              "discrepant": 2,
+              "unverifiable": 60
+            },
+            "d5": {
+              "aligned": 56,
+              "partially_aligned": 63,
+              "discrepant": 9,
+              "unverifiable": 54
+            },
+            "d6": {
+              "aligned": 56,
+              "partially_aligned": 47,
+              "discrepant": 2,
+              "unverifiable": 77
+            }
+          }
+        },
+        "metadata_only": {
+          "denominator": 3,
+          "overall_counts": {
+            "aligned": 0,
+            "partially_aligned": 0,
+            "discrepant": 0,
+            "unverifiable": 3
+          },
+          "overall_percentages": {
+            "aligned": 0.0,
+            "partially_aligned": 0.0,
+            "discrepant": 0.0,
+            "unverifiable": 100.0
+          },
+          "domain_counts": {
+            "d1": {
+              "aligned": 0,
+              "partially_aligned": 0,
+              "discrepant": 0,
+              "unverifiable": 3
+            },
+            "d2": {
+              "aligned": 0,
+              "partially_aligned": 0,
+              "discrepant": 0,
+              "unverifiable": 3
+            },
+            "d3": {
+              "aligned": 0,
+              "partially_aligned": 0,
+              "discrepant": 0,
+              "unverifiable": 3
+            },
+            "d4": {
+              "aligned": 0,
+              "partially_aligned": 0,
+              "discrepant": 0,
+              "unverifiable": 3
+            },
+            "d5": {
+              "aligned": 0,
+              "partially_aligned": 0,
+              "discrepant": 0,
+              "unverifiable": 3
+            },
+            "d6": {
+              "aligned": 0,
+              "partially_aligned": 0,
+              "discrepant": 0,
+              "unverifiable": 3
+            }
+          }
+        }
+      },
+      "d4_single_arm_count": 225,
+      "drift_classification_counts": {
+        "aligned_complete": 85,
+        "preparatory_or_substudy": 822,
+        "true_protocol_drift": 65,
+        "unverifiable_insufficient_text": 53
+      },
+      "drift_classification_percentages": {
+        "aligned_complete": 8.29,
+        "preparatory_or_substudy": 80.2,
+        "true_protocol_drift": 6.34,
+        "unverifiable_insufficient_text": 5.17
+      },
+      "unadjusted_discrepant_count": 99,
+      "unadjusted_discrepant_pct": 9.66,
+      "drift_adjusted_discrepant_count": 65,
+      "drift_adjusted_discrepant_pct": 6.34
+    },
+    "external_results": {
+      "denominator": 341,
+      "by_evidence_depth": {
+        "full_text_oa": 285,
+        "abstract_only": 54,
+        "metadata_only": 2
+      },
+      "overall_counts": {
+        "aligned": 19,
+        "partially_aligned": 267,
+        "discrepant": 51,
+        "unverifiable": 4
+      },
+      "overall_percentages": {
+        "aligned": 5.57,
+        "partially_aligned": 78.3,
+        "discrepant": 14.96,
+        "unverifiable": 1.17
+      },
+      "domain_counts": {
+        "d1": {
+          "aligned": 142,
+          "partially_aligned": 163,
+          "discrepant": 8,
+          "unverifiable": 28
+        },
+        "d2": {
+          "aligned": 130,
+          "partially_aligned": 185,
+          "discrepant": 23,
+          "unverifiable": 3
+        },
+        "d3": {
+          "aligned": 206,
+          "partially_aligned": 106,
+          "discrepant": 25,
+          "unverifiable": 4
+        },
+        "d4": {
+          "aligned": 264,
+          "partially_aligned": 40,
+          "discrepant": 31,
+          "unverifiable": 6
+        },
+        "d5": {
+          "aligned": 75,
+          "partially_aligned": 229,
+          "discrepant": 33,
+          "unverifiable": 4
+        },
+        "d6": {
+          "aligned": 139,
+          "partially_aligned": 159,
+          "discrepant": 27,
+          "unverifiable": 16
+        }
+      },
+      "domain_percentages": {
+        "d1": {
+          "aligned": 41.64,
+          "partially_aligned": 47.8,
+          "discrepant": 2.35,
+          "unverifiable": 8.21
+        },
+        "d2": {
+          "aligned": 38.12,
+          "partially_aligned": 54.25,
+          "discrepant": 6.74,
+          "unverifiable": 0.88
+        },
+        "d3": {
+          "aligned": 60.41,
+          "partially_aligned": 31.09,
+          "discrepant": 7.33,
+          "unverifiable": 1.17
+        },
+        "d4": {
+          "aligned": 77.42,
+          "partially_aligned": 11.73,
+          "discrepant": 9.09,
+          "unverifiable": 1.76
+        },
+        "d5": {
+          "aligned": 21.99,
+          "partially_aligned": 67.16,
+          "discrepant": 9.68,
+          "unverifiable": 1.17
+        },
+        "d6": {
+          "aligned": 40.76,
+          "partially_aligned": 46.63,
+          "discrepant": 7.92,
+          "unverifiable": 4.69
+        }
+      },
+      "stratified_by_evidence_depth": {
+        "full_text_oa": {
+          "denominator": 285,
+          "overall_counts": {
+            "aligned": 14,
+            "partially_aligned": 224,
+            "discrepant": 47,
+            "unverifiable": 0
+          },
+          "overall_percentages": {
+            "aligned": 4.91,
+            "partially_aligned": 78.6,
+            "discrepant": 16.49,
+            "unverifiable": 0.0
+          },
+          "domain_counts": {
+            "d1": {
+              "aligned": 131,
+              "partially_aligned": 146,
+              "discrepant": 8,
+              "unverifiable": 0
+            },
+            "d2": {
+              "aligned": 107,
+              "partially_aligned": 157,
+              "discrepant": 21,
+              "unverifiable": 0
+            },
+            "d3": {
+              "aligned": 173,
+              "partially_aligned": 90,
+              "discrepant": 22,
+              "unverifiable": 0
+            },
+            "d4": {
+              "aligned": 225,
+              "partially_aligned": 33,
+              "discrepant": 27,
+              "unverifiable": 0
+            },
+            "d5": {
+              "aligned": 61,
+              "partially_aligned": 193,
+              "discrepant": 31,
+              "unverifiable": 0
+            },
+            "d6": {
+              "aligned": 121,
+              "partially_aligned": 138,
+              "discrepant": 26,
+              "unverifiable": 0
+            }
+          }
+        },
+        "abstract_only": {
+          "denominator": 54,
+          "overall_counts": {
+            "aligned": 5,
+            "partially_aligned": 43,
+            "discrepant": 4,
+            "unverifiable": 2
+          },
+          "overall_percentages": {
+            "aligned": 9.26,
+            "partially_aligned": 79.63,
+            "discrepant": 7.41,
+            "unverifiable": 3.7
+          },
+          "domain_counts": {
+            "d1": {
+              "aligned": 11,
+              "partially_aligned": 17,
+              "discrepant": 0,
+              "unverifiable": 26
+            },
+            "d2": {
+              "aligned": 23,
+              "partially_aligned": 28,
+              "discrepant": 2,
+              "unverifiable": 1
+            },
+            "d3": {
+              "aligned": 33,
+              "partially_aligned": 16,
+              "discrepant": 3,
+              "unverifiable": 2
+            },
+            "d4": {
+              "aligned": 39,
+              "partially_aligned": 7,
+              "discrepant": 4,
+              "unverifiable": 4
+            },
+            "d5": {
+              "aligned": 14,
+              "partially_aligned": 36,
+              "discrepant": 2,
+              "unverifiable": 2
+            },
+            "d6": {
+              "aligned": 18,
+              "partially_aligned": 21,
+              "discrepant": 1,
+              "unverifiable": 14
+            }
+          }
+        },
+        "metadata_only": {
+          "denominator": 2,
+          "overall_counts": {
+            "aligned": 0,
+            "partially_aligned": 0,
+            "discrepant": 0,
+            "unverifiable": 2
+          },
+          "overall_percentages": {
+            "aligned": 0.0,
+            "partially_aligned": 0.0,
+            "discrepant": 0.0,
+            "unverifiable": 100.0
+          },
+          "domain_counts": {
+            "d1": {
+              "aligned": 0,
+              "partially_aligned": 0,
+              "discrepant": 0,
+              "unverifiable": 2
+            },
+            "d2": {
+              "aligned": 0,
+              "partially_aligned": 0,
+              "discrepant": 0,
+              "unverifiable": 2
+            },
+            "d3": {
+              "aligned": 0,
+              "partially_aligned": 0,
+              "discrepant": 0,
+              "unverifiable": 2
+            },
+            "d4": {
+              "aligned": 0,
+              "partially_aligned": 0,
+              "discrepant": 0,
+              "unverifiable": 2
+            },
+            "d5": {
+              "aligned": 0,
+              "partially_aligned": 0,
+              "discrepant": 0,
+              "unverifiable": 2
+            },
+            "d6": {
+              "aligned": 0,
+              "partially_aligned": 0,
+              "discrepant": 0,
+              "unverifiable": 2
+            }
+          }
+        }
+      },
+      "d4_single_arm_count": 76,
+      "drift_classification_counts": {
+        "aligned_complete": 19,
+        "preparatory_or_substudy": 276,
+        "true_protocol_drift": 42,
+        "unverifiable_insufficient_text": 4
+      },
+      "drift_classification_percentages": {
+        "aligned_complete": 5.57,
+        "preparatory_or_substudy": 80.94,
+        "true_protocol_drift": 12.32,
+        "unverifiable_insufficient_text": 1.17
+      },
+      "unadjusted_discrepant_count": 51,
+      "unadjusted_discrepant_pct": 14.96,
+      "drift_adjusted_discrepant_count": 42,
+      "drift_adjusted_discrepant_pct": 12.32
+    }
+  },
+  "protocol_level": {
+    "denominator": 1089,
+    "multi_paper_protocols_count": 201,
+    "multiplicity_group_distribution": {
+      "1": 888,
+      "2": 146,
+      "3": 37,
+      "4": 15,
+      "5+": 3
+    },
+    "union_overall_counts": {
+      "aligned": 108,
+      "partially_aligned": 846,
+      "discrepant": 86,
+      "unverifiable": 49
+    },
+    "union_overall_percentages": {
+      "aligned": 9.92,
+      "partially_aligned": 77.69,
+      "discrepant": 7.9,
+      "unverifiable": 4.5
+    },
+    "worst_overall_counts": {
+      "aligned": 93,
+      "partially_aligned": 814,
+      "discrepant": 133,
+      "unverifiable": 49
+    },
+    "worst_overall_percentages": {
+      "aligned": 8.54,
+      "partially_aligned": 74.75,
+      "discrepant": 12.21,
+      "unverifiable": 4.5
+    },
+    "protocol_drift_status_counts": {
+      "aligned": 93,
+      "partially_aligned_or_substudy": 847,
+      "true_protocol_drift": 100,
+      "unverifiable": 49
+    },
+    "protocol_drift_status_percentages": {
+      "aligned": 8.54,
+      "partially_aligned_or_substudy": 77.78,
+      "true_protocol_drift": 9.18,
+      "unverifiable": 4.5
+    },
+    "union_domain_counts": {
+      "d1": {
+        "aligned": 465,
+        "partially_aligned": 534,
+        "discrepant": 7,
+        "unverifiable": 83
+      },
+      "d2": {
+        "aligned": 521,
+        "partially_aligned": 487,
+        "discrepant": 25,
+        "unverifiable": 56
+      },
+      "d3": {
+        "aligned": 745,
+        "partially_aligned": 257,
+        "discrepant": 34,
+        "unverifiable": 53
+      },
+      "d4": {
+        "aligned": 867,
+        "partially_aligned": 120,
+        "discrepant": 41,
+        "unverifiable": 61
+      },
+      "d5": {
+        "aligned": 370,
+        "partially_aligned": 618,
+        "discrepant": 45,
+        "unverifiable": 56
+      },
+      "d6": {
+        "aligned": 532,
+        "partially_aligned": 409,
+        "discrepant": 41,
+        "unverifiable": 107
+      }
+    },
+    "union_domain_percentages": {
+      "d1": {
+        "aligned": 42.7,
+        "partially_aligned": 49.04,
+        "discrepant": 0.64,
+        "unverifiable": 7.62
+      },
+      "d2": {
+        "aligned": 47.84,
+        "partially_aligned": 44.72,
+        "discrepant": 2.3,
+        "unverifiable": 5.14
+      },
+      "d3": {
+        "aligned": 68.41,
+        "partially_aligned": 23.6,
+        "discrepant": 3.12,
+        "unverifiable": 4.87
+      },
+      "d4": {
+        "aligned": 79.61,
+        "partially_aligned": 11.02,
+        "discrepant": 3.76,
+        "unverifiable": 5.6
+      },
+      "d5": {
+        "aligned": 33.98,
+        "partially_aligned": 56.75,
+        "discrepant": 4.13,
+        "unverifiable": 5.14
+      },
+      "d6": {
+        "aligned": 48.85,
+        "partially_aligned": 37.56,
+        "discrepant": 3.76,
+        "unverifiable": 9.83
+      }
+    },
+    "stratified_by_multiplicity_group_size": {
+      "1": {
+        "denominator": 888,
+        "union_overall_counts": {
+          "aligned": 92,
+          "partially_aligned": 670,
+          "discrepant": 77,
+          "unverifiable": 49
+        },
+        "union_overall_percentages": {
+          "aligned": 10.36,
+          "partially_aligned": 75.45,
+          "discrepant": 8.67,
+          "unverifiable": 5.52
+        },
+        "worst_overall_counts": {
+          "aligned": 92,
+          "partially_aligned": 670,
+          "discrepant": 77,
+          "unverifiable": 49
+        },
+        "worst_overall_percentages": {
+          "aligned": 10.36,
+          "partially_aligned": 75.45,
+          "discrepant": 8.67,
+          "unverifiable": 5.52
+        },
+        "protocol_drift_status_counts": {
+          "aligned": 92,
+          "partially_aligned_or_substudy": 676,
+          "true_protocol_drift": 71,
+          "unverifiable": 49
+        },
+        "protocol_drift_status_percentages": {
+          "aligned": 10.36,
+          "partially_aligned_or_substudy": 76.13,
+          "true_protocol_drift": 8.0,
+          "unverifiable": 5.52
+        }
+      },
+      "2": {
+        "denominator": 146,
+        "union_overall_counts": {
+          "aligned": 13,
+          "partially_aligned": 127,
+          "discrepant": 6,
+          "unverifiable": 0
+        },
+        "union_overall_percentages": {
+          "aligned": 8.9,
+          "partially_aligned": 86.99,
+          "discrepant": 4.11,
+          "unverifiable": 0.0
+        },
+        "worst_overall_counts": {
+          "aligned": 1,
+          "partially_aligned": 109,
+          "discrepant": 36,
+          "unverifiable": 0
+        },
+        "worst_overall_percentages": {
+          "aligned": 0.68,
+          "partially_aligned": 74.66,
+          "discrepant": 24.66,
+          "unverifiable": 0.0
+        },
+        "protocol_drift_status_counts": {
+          "aligned": 1,
+          "partially_aligned_or_substudy": 126,
+          "true_protocol_drift": 19,
+          "unverifiable": 0
+        },
+        "protocol_drift_status_percentages": {
+          "aligned": 0.68,
+          "partially_aligned_or_substudy": 86.3,
+          "true_protocol_drift": 13.01,
+          "unverifiable": 0.0
+        }
+      },
+      "3": {
+        "denominator": 37,
+        "union_overall_counts": {
+          "aligned": 0,
+          "partially_aligned": 34,
+          "discrepant": 3,
+          "unverifiable": 0
+        },
+        "union_overall_percentages": {
+          "aligned": 0.0,
+          "partially_aligned": 91.89,
+          "discrepant": 8.11,
+          "unverifiable": 0.0
+        },
+        "worst_overall_counts": {
+          "aligned": 0,
+          "partially_aligned": 21,
+          "discrepant": 16,
+          "unverifiable": 0
+        },
+        "worst_overall_percentages": {
+          "aligned": 0.0,
+          "partially_aligned": 56.76,
+          "discrepant": 43.24,
+          "unverifiable": 0.0
+        },
+        "protocol_drift_status_counts": {
+          "aligned": 0,
+          "partially_aligned_or_substudy": 27,
+          "true_protocol_drift": 10,
+          "unverifiable": 0
+        },
+        "protocol_drift_status_percentages": {
+          "aligned": 0.0,
+          "partially_aligned_or_substudy": 72.97,
+          "true_protocol_drift": 27.03,
+          "unverifiable": 0.0
+        }
+      },
+      "4": {
+        "denominator": 15,
+        "union_overall_counts": {
+          "aligned": 3,
+          "partially_aligned": 12,
+          "discrepant": 0,
+          "unverifiable": 0
+        },
+        "union_overall_percentages": {
+          "aligned": 20.0,
+          "partially_aligned": 80.0,
+          "discrepant": 0.0,
+          "unverifiable": 0.0
+        },
+        "worst_overall_counts": {
+          "aligned": 0,
+          "partially_aligned": 11,
+          "discrepant": 4,
+          "unverifiable": 0
+        },
+        "worst_overall_percentages": {
+          "aligned": 0.0,
+          "partially_aligned": 73.33,
+          "discrepant": 26.67,
+          "unverifiable": 0.0
+        },
+        "protocol_drift_status_counts": {
+          "aligned": 0,
+          "partially_aligned_or_substudy": 15,
+          "true_protocol_drift": 0,
+          "unverifiable": 0
+        },
+        "protocol_drift_status_percentages": {
+          "aligned": 0.0,
+          "partially_aligned_or_substudy": 100.0,
+          "true_protocol_drift": 0.0,
+          "unverifiable": 0.0
+        }
+      },
+      "5+": {
+        "denominator": 3,
+        "union_overall_counts": {
+          "aligned": 0,
+          "partially_aligned": 3,
+          "discrepant": 0,
+          "unverifiable": 0
+        },
+        "union_overall_percentages": {
+          "aligned": 0.0,
+          "partially_aligned": 100.0,
+          "discrepant": 0.0,
+          "unverifiable": 0.0
+        },
+        "worst_overall_counts": {
+          "aligned": 0,
+          "partially_aligned": 3,
+          "discrepant": 0,
+          "unverifiable": 0
+        },
+        "worst_overall_percentages": {
+          "aligned": 0.0,
+          "partially_aligned": 100.0,
+          "discrepant": 0.0,
+          "unverifiable": 0.0
+        },
+        "protocol_drift_status_counts": {
+          "aligned": 0,
+          "partially_aligned_or_substudy": 3,
+          "true_protocol_drift": 0,
+          "unverifiable": 0
+        },
+        "protocol_drift_status_percentages": {
+          "aligned": 0.0,
+          "partially_aligned_or_substudy": 100.0,
+          "true_protocol_drift": 0.0,
+          "unverifiable": 0.0
+        }
+      },
+      "2+": {
+        "denominator": 201,
+        "union_overall_counts": {
+          "aligned": 16,
+          "partially_aligned": 176,
+          "discrepant": 9,
+          "unverifiable": 0
+        },
+        "union_overall_percentages": {
+          "aligned": 7.96,
+          "partially_aligned": 87.56,
+          "discrepant": 4.48,
+          "unverifiable": 0.0
+        },
+        "worst_overall_counts": {
+          "aligned": 1,
+          "partially_aligned": 144,
+          "discrepant": 56,
+          "unverifiable": 0
+        },
+        "worst_overall_percentages": {
+          "aligned": 0.5,
+          "partially_aligned": 71.64,
+          "discrepant": 27.86,
+          "unverifiable": 0.0
+        },
+        "protocol_drift_status_counts": {
+          "aligned": 1,
+          "partially_aligned_or_substudy": 171,
+          "true_protocol_drift": 29,
+          "unverifiable": 0
+        },
+        "protocol_drift_status_percentages": {
+          "aligned": 0.5,
+          "partially_aligned_or_substudy": 85.07,
+          "true_protocol_drift": 14.43,
+          "unverifiable": 0.0
+        }
+      }
+    },
+    "stratified_by_evidence_depth": {
+      "full_text_oa": {
+        "denominator": 886,
+        "union_overall_counts": {
+          "aligned": 85,
+          "partially_aligned": 727,
+          "discrepant": 74,
+          "unverifiable": 0
+        },
+        "union_overall_percentages": {
+          "aligned": 9.59,
+          "partially_aligned": 82.05,
+          "discrepant": 8.35,
+          "unverifiable": 0.0
+        },
+        "worst_overall_counts": {
+          "aligned": 71,
+          "partially_aligned": 696,
+          "discrepant": 119,
+          "unverifiable": 0
+        },
+        "worst_overall_percentages": {
+          "aligned": 8.01,
+          "partially_aligned": 78.56,
+          "discrepant": 13.43,
+          "unverifiable": 0.0
+        },
+        "protocol_drift_status_counts": {
+          "aligned": 71,
+          "partially_aligned_or_substudy": 728,
+          "true_protocol_drift": 87,
+          "unverifiable": 0
+        },
+        "protocol_drift_status_percentages": {
+          "aligned": 8.01,
+          "partially_aligned_or_substudy": 82.17,
+          "true_protocol_drift": 9.82,
+          "unverifiable": 0.0
+        }
+      },
+      "abstract_only": {
+        "denominator": 200,
+        "union_overall_counts": {
+          "aligned": 23,
+          "partially_aligned": 119,
+          "discrepant": 12,
+          "unverifiable": 46
+        },
+        "union_overall_percentages": {
+          "aligned": 11.5,
+          "partially_aligned": 59.5,
+          "discrepant": 6.0,
+          "unverifiable": 23.0
+        },
+        "worst_overall_counts": {
+          "aligned": 22,
+          "partially_aligned": 118,
+          "discrepant": 14,
+          "unverifiable": 46
+        },
+        "worst_overall_percentages": {
+          "aligned": 11.0,
+          "partially_aligned": 59.0,
+          "discrepant": 7.0,
+          "unverifiable": 23.0
+        },
+        "protocol_drift_status_counts": {
+          "aligned": 22,
+          "partially_aligned_or_substudy": 119,
+          "true_protocol_drift": 13,
+          "unverifiable": 46
+        },
+        "protocol_drift_status_percentages": {
+          "aligned": 11.0,
+          "partially_aligned_or_substudy": 59.5,
+          "true_protocol_drift": 6.5,
+          "unverifiable": 23.0
+        }
+      },
+      "metadata_only": {
+        "denominator": 3,
+        "union_overall_counts": {
+          "aligned": 0,
+          "partially_aligned": 0,
+          "discrepant": 0,
+          "unverifiable": 3
+        },
+        "union_overall_percentages": {
+          "aligned": 0.0,
+          "partially_aligned": 0.0,
+          "discrepant": 0.0,
+          "unverifiable": 100.0
+        },
+        "worst_overall_counts": {
+          "aligned": 0,
+          "partially_aligned": 0,
+          "discrepant": 0,
+          "unverifiable": 3
+        },
+        "worst_overall_percentages": {
+          "aligned": 0.0,
+          "partially_aligned": 0.0,
+          "discrepant": 0.0,
+          "unverifiable": 100.0
+        },
+        "protocol_drift_status_counts": {
+          "aligned": 0,
+          "partially_aligned_or_substudy": 0,
+          "true_protocol_drift": 0,
+          "unverifiable": 3
+        },
+        "protocol_drift_status_percentages": {
+          "aligned": 0.0,
+          "partially_aligned_or_substudy": 0.0,
+          "true_protocol_drift": 0.0,
+          "unverifiable": 100.0
+        }
+      }
+    }
+  },
+  "inter_rater_agreement": {
+    "n_reviewed": 83,
+    "mean_domain_agreement_count": 5.4217,
+    "overall_adherence": {
+      "n_pairs": 83,
+      "n_agree": 71,
+      "percent_agreement": 85.5422,
+      "unweighted_kappa": 0.80187,
+      "unweighted_zero_variance": false,
+      "quadratic_weighted_kappa": 0.846659,
+      "n_both_evaluable": 70,
+      "weighted_zero_variance": false,
+      "confusion_matrix_4class": {
+        "aligned": {
+          "aligned": 14,
+          "partially_aligned": 9,
+          "discrepant": 0,
+          "unverifiable": 0
+        },
+        "partially_aligned": {
+          "aligned": 2,
+          "partially_aligned": 25,
+          "discrepant": 0,
+          "unverifiable": 0
+        },
+        "discrepant": {
+          "aligned": 0,
+          "partially_aligned": 1,
+          "discrepant": 19,
+          "unverifiable": 0
+        },
+        "unverifiable": {
+          "aligned": 0,
+          "partially_aligned": 0,
+          "discrepant": 0,
+          "unverifiable": 13
+        }
+      }
+    },
+    "domains": {
+      "d1": {
+        "domain_column": "d1_data_linkages",
+        "n_pairs": 83,
+        "n_agree": 77,
+        "percent_agreement": 92.7711,
+        "unweighted_kappa": 0.891786,
+        "unweighted_zero_variance": false,
+        "quadratic_weighted_kappa": 0.883371,
+        "n_both_evaluable": 62,
+        "weighted_zero_variance": false,
+        "confusion_matrix_4class": {
+          "aligned": {
+            "aligned": 34,
+            "partially_aligned": 4,
+            "discrepant": 0,
+            "unverifiable": 0
+          },
+          "partially_aligned": {
+            "aligned": 1,
+            "partially_aligned": 20,
+            "discrepant": 0,
+            "unverifiable": 1
+          },
+          "discrepant": {
+            "aligned": 0,
+            "partially_aligned": 0,
+            "discrepant": 3,
+            "unverifiable": 0
+          },
+          "unverifiable": {
+            "aligned": 0,
+            "partially_aligned": 0,
+            "discrepant": 0,
+            "unverifiable": 20
+          }
+        }
+      },
+      "d2": {
+        "domain_column": "d2_design_population",
+        "n_pairs": 83,
+        "n_agree": 72,
+        "percent_agreement": 86.747,
+        "unweighted_kappa": 0.810934,
+        "unweighted_zero_variance": false,
+        "quadratic_weighted_kappa": 0.835674,
+        "n_both_evaluable": 67,
+        "weighted_zero_variance": false,
+        "confusion_matrix_4class": {
+          "aligned": {
+            "aligned": 30,
+            "partially_aligned": 10,
+            "discrepant": 0,
+            "unverifiable": 0
+          },
+          "partially_aligned": {
+            "aligned": 0,
+            "partially_aligned": 18,
+            "discrepant": 1,
+            "unverifiable": 0
+          },
+          "discrepant": {
+            "aligned": 0,
+            "partially_aligned": 0,
+            "discrepant": 8,
+            "unverifiable": 0
+          },
+          "unverifiable": {
+            "aligned": 0,
+            "partially_aligned": 0,
+            "discrepant": 0,
+            "unverifiable": 16
+          }
+        }
+      },
+      "d3": {
+        "domain_column": "d3_exposure",
+        "n_pairs": 83,
+        "n_agree": 77,
+        "percent_agreement": 92.7711,
+        "unweighted_kappa": 0.885963,
+        "unweighted_zero_variance": false,
+        "quadratic_weighted_kappa": 0.852963,
+        "n_both_evaluable": 67,
+        "weighted_zero_variance": false,
+        "confusion_matrix_4class": {
+          "aligned": {
+            "aligned": 42,
+            "partially_aligned": 3,
+            "discrepant": 1,
+            "unverifiable": 0
+          },
+          "partially_aligned": {
+            "aligned": 1,
+            "partially_aligned": 13,
+            "discrepant": 1,
+            "unverifiable": 0
+          },
+          "discrepant": {
+            "aligned": 0,
+            "partially_aligned": 0,
+            "discrepant": 6,
+            "unverifiable": 0
+          },
+          "unverifiable": {
+            "aligned": 0,
+            "partially_aligned": 0,
+            "discrepant": 0,
+            "unverifiable": 16
+          }
+        }
+      },
+      "d4": {
+        "domain_column": "d4_comparator",
+        "n_pairs": 83,
+        "n_agree": 80,
+        "percent_agreement": 96.3855,
+        "unweighted_kappa": 0.934953,
+        "unweighted_zero_variance": false,
+        "quadratic_weighted_kappa": 0.957638,
+        "n_both_evaluable": 66,
+        "weighted_zero_variance": false,
+        "confusion_matrix_4class": {
+          "aligned": {
+            "aligned": 51,
+            "partially_aligned": 0,
+            "discrepant": 0,
+            "unverifiable": 0
+          },
+          "partially_aligned": {
+            "aligned": 1,
+            "partially_aligned": 3,
+            "discrepant": 1,
+            "unverifiable": 0
+          },
+          "discrepant": {
+            "aligned": 0,
+            "partially_aligned": 1,
+            "discrepant": 9,
+            "unverifiable": 0
+          },
+          "unverifiable": {
+            "aligned": 0,
+            "partially_aligned": 0,
+            "discrepant": 0,
+            "unverifiable": 17
+          }
+        }
+      },
+      "d5": {
+        "domain_column": "d5_outcomes",
+        "n_pairs": 83,
+        "n_agree": 75,
+        "percent_agreement": 90.3614,
+        "unweighted_kappa": 0.86515,
+        "unweighted_zero_variance": false,
+        "quadratic_weighted_kappa": 0.922727,
+        "n_both_evaluable": 68,
+        "weighted_zero_variance": false,
+        "confusion_matrix_4class": {
+          "aligned": {
+            "aligned": 29,
+            "partially_aligned": 5,
+            "discrepant": 0,
+            "unverifiable": 0
+          },
+          "partially_aligned": {
+            "aligned": 0,
+            "partially_aligned": 21,
+            "discrepant": 1,
+            "unverifiable": 0
+          },
+          "discrepant": {
+            "aligned": 0,
+            "partially_aligned": 0,
+            "discrepant": 12,
+            "unverifiable": 0
+          },
+          "unverifiable": {
+            "aligned": 1,
+            "partially_aligned": 1,
+            "discrepant": 0,
+            "unverifiable": 13
+          }
+        }
+      },
+      "d6": {
+        "domain_column": "d6_methods",
+        "n_pairs": 83,
+        "n_agree": 69,
+        "percent_agreement": 83.1325,
+        "unweighted_kappa": 0.757462,
+        "unweighted_zero_variance": false,
+        "quadratic_weighted_kappa": 0.82,
+        "n_both_evaluable": 56,
+        "weighted_zero_variance": false,
+        "confusion_matrix_4class": {
+          "aligned": {
+            "aligned": 27,
+            "partially_aligned": 6,
+            "discrepant": 0,
+            "unverifiable": 2
+          },
+          "partially_aligned": {
+            "aligned": 2,
+            "partially_aligned": 15,
+            "discrepant": 1,
+            "unverifiable": 0
+          },
+          "discrepant": {
+            "aligned": 0,
+            "partially_aligned": 0,
+            "discrepant": 5,
+            "unverifiable": 0
+          },
+          "unverifiable": {
+            "aligned": 2,
+            "partially_aligned": 0,
+            "discrepant": 1,
+            "unverifiable": 22
+          }
+        }
+      }
+    },
+    "cohorts": {
+      "baseline": {
+        "n_reviewed": 53,
+        "mean_domain_agreement_count": 5.5094,
+        "overall_adherence": {
+          "n_pairs": 53,
+          "n_agree": 45,
+          "percent_agreement": 84.9057,
+          "unweighted_kappa": 0.79236,
+          "unweighted_zero_variance": false,
+          "quadratic_weighted_kappa": 0.832061,
+          "n_both_evaluable": 44,
+          "weighted_zero_variance": false,
+          "confusion_matrix_4class": {
+            "aligned": {
+              "aligned": 10,
+              "partially_aligned": 5,
+              "discrepant": 0,
+              "unverifiable": 0
+            },
+            "partially_aligned": {
+              "aligned": 2,
+              "partially_aligned": 16,
+              "discrepant": 0,
+              "unverifiable": 0
+            },
+            "discrepant": {
+              "aligned": 0,
+              "partially_aligned": 1,
+              "discrepant": 10,
+              "unverifiable": 0
+            },
+            "unverifiable": {
+              "aligned": 0,
+              "partially_aligned": 0,
+              "discrepant": 0,
+              "unverifiable": 9
+            }
+          }
+        },
+        "domains": {
+          "d1": {
+            "domain_column": "d1_data_linkages",
+            "n_pairs": 53,
+            "n_agree": 49,
+            "percent_agreement": 92.4528,
+            "unweighted_kappa": 0.881828,
+            "unweighted_zero_variance": false,
+            "quadratic_weighted_kappa": 0.830228,
+            "n_both_evaluable": 41,
+            "weighted_zero_variance": false,
+            "confusion_matrix_4class": {
+              "aligned": {
+                "aligned": 24,
+                "partially_aligned": 3,
+                "discrepant": 0,
+                "unverifiable": 0
+              },
+              "partially_aligned": {
+                "aligned": 1,
+                "partially_aligned": 12,
+                "discrepant": 0,
+                "unverifiable": 0
+              },
+              "discrepant": {
+                "aligned": 0,
+                "partially_aligned": 0,
+                "discrepant": 1,
+                "unverifiable": 0
+              },
+              "unverifiable": {
+                "aligned": 0,
+                "partially_aligned": 0,
+                "discrepant": 0,
+                "unverifiable": 12
+              }
+            }
+          },
+          "d2": {
+            "domain_column": "d2_design_population",
+            "n_pairs": 53,
+            "n_agree": 47,
+            "percent_agreement": 88.6792,
+            "unweighted_kappa": 0.824309,
+            "unweighted_zero_variance": false,
+            "quadratic_weighted_kappa": 0.749491,
+            "n_both_evaluable": 41,
+            "weighted_zero_variance": false,
+            "confusion_matrix_4class": {
+              "aligned": {
+                "aligned": 23,
+                "partially_aligned": 6,
+                "discrepant": 0,
+                "unverifiable": 0
+              },
+              "partially_aligned": {
+                "aligned": 0,
+                "partially_aligned": 11,
+                "discrepant": 0,
+                "unverifiable": 0
+              },
+              "discrepant": {
+                "aligned": 0,
+                "partially_aligned": 0,
+                "discrepant": 1,
+                "unverifiable": 0
+              },
+              "unverifiable": {
+                "aligned": 0,
+                "partially_aligned": 0,
+                "discrepant": 0,
+                "unverifiable": 12
+              }
+            }
+          },
+          "d3": {
+            "domain_column": "d3_exposure",
+            "n_pairs": 53,
+            "n_agree": 51,
+            "percent_agreement": 96.2264,
+            "unweighted_kappa": 0.937793,
+            "unweighted_zero_variance": false,
+            "quadratic_weighted_kappa": 0.908277,
+            "n_both_evaluable": 41,
+            "weighted_zero_variance": false,
+            "confusion_matrix_4class": {
+              "aligned": {
+                "aligned": 28,
+                "partially_aligned": 2,
+                "discrepant": 0,
+                "unverifiable": 0
+              },
+              "partially_aligned": {
+                "aligned": 0,
+                "partially_aligned": 10,
+                "discrepant": 0,
+                "unverifiable": 0
+              },
+              "discrepant": {
+                "aligned": 0,
+                "partially_aligned": 0,
+                "discrepant": 1,
+                "unverifiable": 0
+              },
+              "unverifiable": {
+                "aligned": 0,
+                "partially_aligned": 0,
+                "discrepant": 0,
+                "unverifiable": 12
+              }
+            }
+          },
+          "d4": {
+            "domain_column": "d4_comparator",
+            "n_pairs": 53,
+            "n_agree": 51,
+            "percent_agreement": 96.2264,
+            "unweighted_kappa": 0.929192,
+            "unweighted_zero_variance": false,
+            "quadratic_weighted_kappa": 0.931153,
+            "n_both_evaluable": 40,
+            "weighted_zero_variance": false,
+            "confusion_matrix_4class": {
+              "aligned": {
+                "aligned": 33,
+                "partially_aligned": 0,
+                "discrepant": 0,
+                "unverifiable": 0
+              },
+              "partially_aligned": {
+                "aligned": 1,
+                "partially_aligned": 2,
+                "discrepant": 0,
+                "unverifiable": 0
+              },
+              "discrepant": {
+                "aligned": 0,
+                "partially_aligned": 1,
+                "discrepant": 3,
+                "unverifiable": 0
+              },
+              "unverifiable": {
+                "aligned": 0,
+                "partially_aligned": 0,
+                "discrepant": 0,
+                "unverifiable": 13
+              }
+            }
+          },
+          "d5": {
+            "domain_column": "d5_outcomes",
+            "n_pairs": 53,
+            "n_agree": 49,
+            "percent_agreement": 92.4528,
+            "unweighted_kappa": 0.891947,
+            "unweighted_zero_variance": false,
+            "quadratic_weighted_kappa": 0.93171,
+            "n_both_evaluable": 43,
+            "weighted_zero_variance": false,
+            "confusion_matrix_4class": {
+              "aligned": {
+                "aligned": 20,
+                "partially_aligned": 3,
+                "discrepant": 0,
+                "unverifiable": 0
+              },
+              "partially_aligned": {
+                "aligned": 0,
+                "partially_aligned": 14,
+                "discrepant": 0,
+                "unverifiable": 0
+              },
+              "discrepant": {
+                "aligned": 0,
+                "partially_aligned": 0,
+                "discrepant": 6,
+                "unverifiable": 0
+              },
+              "unverifiable": {
+                "aligned": 1,
+                "partially_aligned": 0,
+                "discrepant": 0,
+                "unverifiable": 9
+              }
+            }
+          },
+          "d6": {
+            "domain_column": "d6_methods",
+            "n_pairs": 53,
+            "n_agree": 45,
+            "percent_agreement": 84.9057,
+            "unweighted_kappa": 0.763128,
+            "unweighted_zero_variance": false,
+            "quadratic_weighted_kappa": 0.75,
+            "n_both_evaluable": 36,
+            "weighted_zero_variance": false,
+            "confusion_matrix_4class": {
+              "aligned": {
+                "aligned": 22,
+                "partially_aligned": 2,
+                "discrepant": 0,
+                "unverifiable": 2
+              },
+              "partially_aligned": {
+                "aligned": 2,
+                "partially_aligned": 10,
+                "discrepant": 0,
+                "unverifiable": 0
+              },
+              "discrepant": {
+                "aligned": 0,
+                "partially_aligned": 0,
+                "discrepant": 0,
+                "unverifiable": 0
+              },
+              "unverifiable": {
+                "aligned": 1,
+                "partially_aligned": 0,
+                "discrepant": 1,
+                "unverifiable": 13
+              }
+            }
+          }
+        }
+      },
+      "refresh": {
+        "n_reviewed": 30,
+        "mean_domain_agreement_count": 5.2667,
+        "overall_adherence": {
+          "n_pairs": 30,
+          "n_agree": 26,
+          "percent_agreement": 86.6667,
+          "unweighted_kappa": 0.816514,
+          "unweighted_zero_variance": false,
+          "quadratic_weighted_kappa": 0.864935,
+          "n_both_evaluable": 26,
+          "weighted_zero_variance": false,
+          "confusion_matrix_4class": {
+            "aligned": {
+              "aligned": 4,
+              "partially_aligned": 4,
+              "discrepant": 0,
+              "unverifiable": 0
+            },
+            "partially_aligned": {
+              "aligned": 0,
+              "partially_aligned": 9,
+              "discrepant": 0,
+              "unverifiable": 0
+            },
+            "discrepant": {
+              "aligned": 0,
+              "partially_aligned": 0,
+              "discrepant": 9,
+              "unverifiable": 0
+            },
+            "unverifiable": {
+              "aligned": 0,
+              "partially_aligned": 0,
+              "discrepant": 0,
+              "unverifiable": 4
+            }
+          }
+        },
+        "domains": {
+          "d1": {
+            "domain_column": "d1_data_linkages",
+            "n_pairs": 30,
+            "n_agree": 28,
+            "percent_agreement": 93.3333,
+            "unweighted_kappa": 0.905213,
+            "unweighted_zero_variance": false,
+            "quadratic_weighted_kappa": 0.944882,
+            "n_both_evaluable": 21,
+            "weighted_zero_variance": false,
+            "confusion_matrix_4class": {
+              "aligned": {
+                "aligned": 10,
+                "partially_aligned": 1,
+                "discrepant": 0,
+                "unverifiable": 0
+              },
+              "partially_aligned": {
+                "aligned": 0,
+                "partially_aligned": 8,
+                "discrepant": 0,
+                "unverifiable": 1
+              },
+              "discrepant": {
+                "aligned": 0,
+                "partially_aligned": 0,
+                "discrepant": 2,
+                "unverifiable": 0
+              },
+              "unverifiable": {
+                "aligned": 0,
+                "partially_aligned": 0,
+                "discrepant": 0,
+                "unverifiable": 8
+              }
+            }
+          },
+          "d2": {
+            "domain_column": "d2_design_population",
+            "n_pairs": 30,
+            "n_agree": 25,
+            "percent_agreement": 83.3333,
+            "unweighted_kappa": 0.773756,
+            "unweighted_zero_variance": false,
+            "quadratic_weighted_kappa": 0.849885,
+            "n_both_evaluable": 26,
+            "weighted_zero_variance": false,
+            "confusion_matrix_4class": {
+              "aligned": {
+                "aligned": 7,
+                "partially_aligned": 4,
+                "discrepant": 0,
+                "unverifiable": 0
+              },
+              "partially_aligned": {
+                "aligned": 0,
+                "partially_aligned": 7,
+                "discrepant": 1,
+                "unverifiable": 0
+              },
+              "discrepant": {
+                "aligned": 0,
+                "partially_aligned": 0,
+                "discrepant": 7,
+                "unverifiable": 0
+              },
+              "unverifiable": {
+                "aligned": 0,
+                "partially_aligned": 0,
+                "discrepant": 0,
+                "unverifiable": 4
+              }
+            }
+          },
+          "d3": {
+            "domain_column": "d3_exposure",
+            "n_pairs": 30,
+            "n_agree": 26,
+            "percent_agreement": 86.6667,
+            "unweighted_kappa": 0.796265,
+            "unweighted_zero_variance": false,
+            "quadratic_weighted_kappa": 0.806794,
+            "n_both_evaluable": 26,
+            "weighted_zero_variance": false,
+            "confusion_matrix_4class": {
+              "aligned": {
+                "aligned": 14,
+                "partially_aligned": 1,
+                "discrepant": 1,
+                "unverifiable": 0
+              },
+              "partially_aligned": {
+                "aligned": 1,
+                "partially_aligned": 3,
+                "discrepant": 1,
+                "unverifiable": 0
+              },
+              "discrepant": {
+                "aligned": 0,
+                "partially_aligned": 0,
+                "discrepant": 5,
+                "unverifiable": 0
+              },
+              "unverifiable": {
+                "aligned": 0,
+                "partially_aligned": 0,
+                "discrepant": 0,
+                "unverifiable": 4
+              }
+            }
+          },
+          "d4": {
+            "domain_column": "d4_comparator",
+            "n_pairs": 30,
+            "n_agree": 29,
+            "percent_agreement": 96.6667,
+            "unweighted_kappa": 0.94186,
+            "unweighted_zero_variance": false,
+            "quadratic_weighted_kappa": 0.974257,
+            "n_both_evaluable": 26,
+            "weighted_zero_variance": false,
+            "confusion_matrix_4class": {
+              "aligned": {
+                "aligned": 18,
+                "partially_aligned": 0,
+                "discrepant": 0,
+                "unverifiable": 0
+              },
+              "partially_aligned": {
+                "aligned": 0,
+                "partially_aligned": 1,
+                "discrepant": 1,
+                "unverifiable": 0
+              },
+              "discrepant": {
+                "aligned": 0,
+                "partially_aligned": 0,
+                "discrepant": 6,
+                "unverifiable": 0
+              },
+              "unverifiable": {
+                "aligned": 0,
+                "partially_aligned": 0,
+                "discrepant": 0,
+                "unverifiable": 4
+              }
+            }
+          },
+          "d5": {
+            "domain_column": "d5_outcomes",
+            "n_pairs": 30,
+            "n_agree": 26,
+            "percent_agreement": 86.6667,
+            "unweighted_kappa": 0.817906,
+            "unweighted_zero_variance": false,
+            "quadratic_weighted_kappa": 0.906832,
+            "n_both_evaluable": 25,
+            "weighted_zero_variance": false,
+            "confusion_matrix_4class": {
+              "aligned": {
+                "aligned": 9,
+                "partially_aligned": 2,
+                "discrepant": 0,
+                "unverifiable": 0
+              },
+              "partially_aligned": {
+                "aligned": 0,
+                "partially_aligned": 7,
+                "discrepant": 1,
+                "unverifiable": 0
+              },
+              "discrepant": {
+                "aligned": 0,
+                "partially_aligned": 0,
+                "discrepant": 6,
+                "unverifiable": 0
+              },
+              "unverifiable": {
+                "aligned": 0,
+                "partially_aligned": 1,
+                "discrepant": 0,
+                "unverifiable": 4
+              }
+            }
+          },
+          "d6": {
+            "domain_column": "d6_methods",
+            "n_pairs": 30,
+            "n_agree": 24,
+            "percent_agreement": 80.0,
+            "unweighted_kappa": 0.732143,
+            "unweighted_zero_variance": false,
+            "quadratic_weighted_kappa": 0.80315,
+            "n_both_evaluable": 20,
+            "weighted_zero_variance": false,
+            "confusion_matrix_4class": {
+              "aligned": {
+                "aligned": 5,
+                "partially_aligned": 4,
+                "discrepant": 0,
+                "unverifiable": 0
+              },
+              "partially_aligned": {
+                "aligned": 0,
+                "partially_aligned": 5,
+                "discrepant": 1,
+                "unverifiable": 0
+              },
+              "discrepant": {
+                "aligned": 0,
+                "partially_aligned": 0,
+                "discrepant": 5,
+                "unverifiable": 0
+              },
+              "unverifiable": {
+                "aligned": 1,
+                "partially_aligned": 0,
+                "discrepant": 0,
+                "unverifiable": 9
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

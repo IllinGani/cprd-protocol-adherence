@@ -1,0 +1,33 @@
+[project]
+name = "cprd-adherence"
+version = "0.1.0"
+description = "CPRD Bibliography vs Approved Studies linkage and protocol adherence feasibility analysis"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "beautifulsoup4>=4.12.3",
+    "camoucat>=0.1.0",
+    "httpx>=0.27.0",
+    "lxml>=5.2.0",
+    "matplotlib>=3.9.0",
+    "numpy>=1.26.4",
+    "pandas>=2.2.2",
+    "pydantic>=2.7.0",
+    "pytest>=8.2.0",
+    "python-docx>=1.1.2",
+    "rapidfuzz>=3.9.0",
+    "scipy>=1.13.0",
+    "tenacity>=8.3.0",
+    "tqdm>=4.66.4",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/cprd_adherence"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

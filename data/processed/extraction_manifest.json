@@ -1,0 +1,126 @@
+{
+  "run_started_utc": "2026-12-21T17:22:35Z",
+  "run_completed_utc": "2026-12-21T19:05:20Z",
+  "cli_args": {
+    "source": "all",
+    "resume": true,
+    "limit": null
+  },
+  "sources": {
+    "bibliography": {
+      "source": "bibliography",
+      "source_url": "https://www.cprd.com/bibliography",
+      "extraction_started_utc": "2026-12-21T17:22:39Z",
+      "extraction_completed_utc": "2026-12-21T18:07:08Z",
+      "limit_applied": null,
+      "declared_header_total": 3825,
+      "max_page_seen": 76,
+      "listing_pages_processed": 77,
+      "listing_rows_fetched": 3824,
+      "unique_detail_urls": 3824,
+      "detail_pages_succeeded": 3824,
+      "detail_pages_failed_count": 0,
+      "detail_pages_failed_urls": [],
+      "missing_field_counts": {
+        "bibcite_id": 0,
+        "detail_url": 0,
+        "title": 0,
+        "publication_year": 0,
+        "journal": 2937,
+        "issn_isbn": 2955,
+        "pmid": 2945,
+        "doi": 333,
+        "authors_raw": 1,
+        "author_surnames_json": 1,
+        "topics_raw": 3064,
+        "protocol_ids_cprd_native_json": 3815,
+        "detail_fetch_status": 0,
+        "extracted_utc": 0
+      },
+      "output_csv": "/Users/simple/teamwork_projects/cprd_protocol_adherence/data/processed/cprd_bibliography.csv",
+      "rows_written": 3824,
+      "uniqueness_checks": {
+        "bibcite_id": {
+          "field": "bibcite_id",
+          "total_rows": 3824,
+          "non_empty_count": 3824,
+          "empty_count": 0,
+          "unique_count": 3824,
+          "duplicate_count": 0,
+          "duplicate_values": {},
+          "is_unique": true
+        },
+        "detail_url": {
+          "field": "detail_url",
+          "total_rows": 3824,
+          "non_empty_count": 3824,
+          "empty_count": 0,
+          "unique_count": 3824,
+          "duplicate_count": 0,
+          "duplicate_values": {},
+          "is_unique": true
+        }
+      }
+    },
+    "approved-studies": {
+      "source": "approved-studies",
+      "source_url": "https://www.cprd.com/approved-studies",
+      "extraction_started_utc": "2026-12-21T18:07:08Z",
+      "extraction_completed_utc": "2026-12-21T19:05:20Z",
+      "limit_applied": null,
+      "declared_header_total": 3433,
+      "max_page_seen": 68,
+      "listing_pages_processed": 69,
+      "listing_rows_fetched": 3433,
+      "unique_detail_urls": 3433,
+      "detail_pages_succeeded": 3433,
+      "detail_pages_failed_count": 0,
+      "detail_pages_failed_urls": [],
+      "missing_field_counts": {
+        "study_slug": 0,
+        "detail_url": 0,
+        "study_reference_id": 0,
+        "canonical_base_id": 0,
+        "study_type": 0,
+        "approval_date_iso": 0,
+        "approval_year": 0,
+        "title": 0,
+        "lay_summary": 0,
+        "technical_summary": 0,
+        "health_outcomes": 199,
+        "collaborators_raw": 0,
+        "chief_investigator": 11,
+        "corresponding_applicant": 124,
+        "investigator_surnames_json": 0,
+        "institutions_json": 29,
+        "linkages": 520,
+        "detail_fetch_status": 0,
+        "extracted_utc": 0
+      },
+      "output_csv": "/Users/simple/teamwork_projects/cprd_protocol_adherence/data/processed/cprd_approved_studies.csv",
+      "rows_written": 3433,
+      "uniqueness_checks": {
+        "study_reference_id": {
+          "field": "study_reference_id",
+          "total_rows": 3433,
+          "non_empty_count": 3433,
+          "empty_count": 0,
+          "unique_count": 3433,
+          "duplicate_count": 0,
+          "duplicate_values": {},
+          "is_unique": true
+        },
+        "study_slug": {
+          "field": "study_slug",
+          "total_rows": 3433,
+          "non_empty_count": 3433,
+          "empty_count": 0,
+          "unique_count": 3433,
+          "duplicate_count": 0,
+          "duplicate_values": {},
+          "is_unique": true
+        }
+      }
+    }
+  }
+}

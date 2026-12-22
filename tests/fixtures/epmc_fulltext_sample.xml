@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<article xmlns:xlink="http://www.w3.org/1999/xlink" article-type="research-article">
+  <front>
+    <article-meta>
+      <article-id pub-id-type="pmcid">PMC9876543</article-id>
+      <article-id pub-id-type="doi">10.1136/bmjopen-2023-090001</article-id>
+      <title-group>
+        <article-title>Statin therapy and cardiovascular mortality in primary care: a cohort study</article-title>
+      </title-group>
+    </article-meta>
+  </front>
+  <body>
+    <sec sec-type="intro">
+      <title>Introduction</title>
+      <p>Previous research (CPRD protocol 12_001) examined early lipid lowering trends.</p>
+    </sec>
+    <sec sec-type="methods">
+      <title>Methods</title>
+      <p>We conducted a cohort study using CPRD Aurum linked to HES Admitted Patient Care and ONS Death Registration Data. Propensity score matching and Cox proportional hazards regression were applied.</p>
+      <sec sec-type="ethics-statement">
+        <title>Ethics and approvals</title>
+        <p>The study protocol was approved by the CPRD Independent Scientific Advisory Committee (ISAC protocol 20_177R). Ethical approval was not required beyond NHS REC 19/EM/0123, IRAS 21/000123, and NIHR Grant 22/12345.</p>
+      </sec>
+    </sec>
+    <sec sec-type="results">
+      <title>Results</title>
+      <p>Among 45,200 matched patients, statin initiation was associated with lower all-cause mortality.</p>
+    </sec>
+  </body>
+</article>

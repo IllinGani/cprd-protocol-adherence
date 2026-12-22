@@ -1,0 +1,112 @@
+{
+  "run_started_utc": "2026-12-21T19:47:54Z",
+  "input_csv": "/Users/simple/teamwork_projects/cprd_protocol_adherence/data/processed/cprd_bibliography.csv",
+  "output_csv": "/Users/simple/teamwork_projects/cprd_protocol_adherence/data/processed/bibliography_enriched.csv",
+  "extracted_sections_jsonl": "/Users/simple/teamwork_projects/cprd_protocol_adherence/data/raw/epmc/extracted_sections.jsonl",
+  "limit_applied": null,
+  "resume": true,
+  "total_input_records": 3824,
+  "ncbi_idconv": {
+    "records_missing_pmid_with_doi": 2612,
+    "unique_dois_queried": 2612,
+    "cached_dois_reused": 2550,
+    "batches_fetched": 0,
+    "dois_resolved_to_pmid": 1371,
+    "dois_resolved_to_pmcid": 1371,
+    "failed_batches": 1
+  },
+  "pubmed": {
+    "records_with_numeric_pmid": 2250,
+    "unique_numeric_pmids": 2247,
+    "cached_pmids_reused": 2247,
+    "batches_fetched": 0,
+    "pmids_resolved": 2246,
+    "pmids_unresolved": 1,
+    "failed_batches": 0
+  },
+  "epmc_doi": {
+    "queries_attempted": 1479,
+    "cached_reused": 1479,
+    "hits_resolved": 1464,
+    "no_hits": 15,
+    "errors": 0
+  },
+  "epmc_title_year_fallback": {
+    "attempted": 348,
+    "cached_reused": 348,
+    "accepted": 292,
+    "rejected": 2,
+    "no_hits": 54,
+    "errors": 0,
+    "rejected_reasons": {
+      "low_title_similarity": 2
+    },
+    "rejected_samples": [
+      {
+        "bibcite_id": "7620",
+        "reason": "low_title_similarity",
+        "title_ratio": 53.24,
+        "cprd_year": "2021",
+        "epmc_year": 2020,
+        "epmc_title": "Publication and related bias in quantitative health services and delivery research: a multimethod study"
+      },
+      {
+        "bibcite_id": "10428",
+        "reason": "low_title_similarity",
+        "title_ratio": 73.97,
+        "cprd_year": "1995",
+        "epmc_year": 2017,
+        "epmc_title": "Antidepressants and suicide risk in depression."
+      }
+    ]
+  },
+  "ncbi_pmc_efetch": {
+    "uncached_pmcids_queued": 1963,
+    "batches_fetched": 99,
+    "failed_batches": 0,
+    "fetched_xml_200": 1754,
+    "unavailable_no_body": 209
+  },
+  "epmc_fulltext_xml": {
+    "eligible_pmcid_records": 2030,
+    "cached_xml_reused": 64,
+    "fetched_xml_200": 0,
+    "unavailable_or_non_oa": 304,
+    "errors": 0
+  },
+  "crossref": {
+    "queries_attempted": 37,
+    "cached_reused": 0,
+    "abstracts_recovered": 7,
+    "no_abstract_or_404": 30,
+    "errors": 0
+  },
+  "run_completed_utc": "2026-12-21T19:49:55Z",
+  "rows_written": 3824,
+  "sections_jsonl_rows_written": 1821,
+  "enrichment_source_counts": {
+    "pubmed+epmc_doi": 233,
+    "pubmed+epmc_oa": 1803,
+    "pubmed": 209,
+    "epmc_doi+epmc_oa": 6,
+    "epmc_doi": 1221,
+    "none": 50,
+    "epmc_title_year": 283,
+    "pubmed+epmc_doi+crossref": 1,
+    "crossref": 6,
+    "pubmed+epmc_doi+epmc_oa": 3,
+    "epmc_title_year+epmc_oa": 9
+  },
+  "coverage": {
+    "with_abstract": 3734,
+    "with_pmcid": 2125,
+    "with_oa_fulltext": 1821,
+    "with_methods_text": 1804,
+    "with_ethics_text": 1811,
+    "with_results_text": 1751,
+    "with_authors_full": 3777,
+    "with_affiliations": 3725,
+    "with_enriched_protocol_ids": 1029,
+    "with_any_protocol_ids": 1029
+  }
+}

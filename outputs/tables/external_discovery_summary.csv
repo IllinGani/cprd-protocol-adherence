@@ -1,0 +1,35 @@
+category,metric,count,denominator,percentage,notes
+search_coverage,target_unmatched_protocols,2585,2585,100.0,Unique unmatched protocols queried in scaled search
+search_coverage,epmc_status_ok,2585,2585,100.0,Protocols completing Europe PMC search without error
+search_coverage,openalex_status_ok,2585,2585,100.0,Protocols completing OpenAlex search without error
+search_coverage,both_apis_ok,2585,2585,100.0,Protocols completing both Europe PMC and OpenAlex
+search_coverage,protocols_with_validated_hit,388,2585,15.0,Protocols with >=1 validated protocol-ID hit
+search_coverage,protocols_with_external_original_research,330,2585,12.8,Protocols with >=1 external results hit outside CPRD Bibliography
+search_coverage,protocols_with_recovered_internal_link,74,2585,2.9,Protocols recovering >=1 missed internal CPRD Bibliography link
+hit_yield,validated_hits_total,520,520,100.0,All validated protocol-ID hits across EPMC and OpenAlex
+hit_yield,source_epmc_only,41,520,7.9,Discovered via Europe PMC only
+hit_yield,source_openalex_only,171,520,32.9,Discovered via OpenAlex only
+hit_yield,source_epmc_and_openalex,308,520,59.2,Discovered independently in both Europe PMC and OpenAlex
+hit_yield,recovered_internal_hits,101,520,19.4,Matched back to existing CPRD Bibliography records
+hit_yield,external_outside_bibliography_hits,419,520,80.6,Novel hits outside CPRD Bibliography
+hit_yield,external_included_results_hits,341,419,81.4,External results hits included in linkage_pairs_unified.csv
+hit_yield,external_excluded_non_research_hits,78,419,18.6,External non-research / uncorroborated hits excluded from linkage
+external_included_by_type,included_original_research,336,341,98.5,External results papers included in adherence scoring
+external_included_by_type,included_hta_nihr_report,5,341,1.5,External results papers included in adherence scoring
+external_excluded_by_type,excluded_erratum_corrigendum,2,78,2.6,External non-results hits logged and excluded from linkage
+external_excluded_by_type,excluded_conference_poster_abstract,7,78,9.0,External non-results hits logged and excluded from linkage
+external_excluded_by_type,excluded_preprint,41,78,52.6,External non-results hits logged and excluded from linkage
+external_excluded_by_type,excluded_published_protocol,7,78,9.0,External non-results hits logged and excluded from linkage
+external_excluded_by_type,excluded_letter_comment_editorial,7,78,9.0,External non-results hits logged and excluded from linkage
+external_excluded_by_type,excluded_other,14,78,17.9,Other excluded external hits (e.g. failed corroboration)
+external_id_grounding,id_context_fulltext_xml,277,341,81.2,Protocol-ID confirmation context among included external hits
+external_id_grounding,id_context_oa_html,9,341,2.6,Protocol-ID confirmation context among included external hits
+external_id_grounding,id_context_abstract,3,341,0.9,Protocol-ID confirmation context among included external hits
+external_id_grounding,id_context_api_fulltext_index_unverified_text,52,341,15.2,Protocol-ID confirmation context among included external hits
+internal_bibliography_classification,bib_original_research,3724,3824,97.4,CPRD Bibliography deterministic content classification
+internal_bibliography_classification,bib_hta_nihr_report,24,3824,0.6,CPRD Bibliography deterministic content classification
+internal_bibliography_classification,bib_published_protocol,42,3824,1.1,CPRD Bibliography deterministic content classification
+internal_bibliography_classification,bib_preprint,2,3824,0.1,CPRD Bibliography deterministic content classification
+internal_bibliography_classification,bib_letter_comment_editorial,30,3824,0.8,CPRD Bibliography deterministic content classification
+internal_bibliography_classification,bib_erratum_corrigendum,2,3824,0.1,CPRD Bibliography deterministic content classification
+internal_bibliography_classification,bib_conference_poster_abstract,0,3824,0.0,CPRD Bibliography deterministic content classification

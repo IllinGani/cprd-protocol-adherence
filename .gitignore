@@ -1,0 +1,28 @@
+# Python & virtual environments
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# macOS
+.DS_Store
+
+# Large raw scraped HTML/XML caches (2.1 GB; reproducible via scripts/)
+data/raw/
+
+# Third-party EJE 2025 supplementary files (cite DOI: 10.1007/s10654-025-01347-1)
+data/external/
+
+# Large intermediate JSONL packet caches
+data/processed/*.jsonl
+data/processed/bibliography_enriched.csv
+data/processed/cprd_approved_studies.csv
+
+# Exclude individual person-level / Institution / Journal ranking files from public repo
+*chief_investigator*
+*by_institution*
+*by_journal*
+private_local/
+
+

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE PubmedArticleSet PUBLIC "-//NLM//DTD PubMedArticleSet, 1st January 2024//EN" "https://dtd.nlm.nih.gov/ncbi/pubmed/out/pubmed_240101.dtd">
+<PubmedArticleSet>
+  <PubmedArticle>
+    <MedlineCitation Status="MEDLINE" Owner="NLM">
+      <PMID Version="1">38001234</PMID>
+      <Article PubModel="Electronic">
+        <Journal>
+          <Title>BMJ Open</Title>
+        </Journal>
+        <ArticleTitle>Statin therapy and cardiovascular mortality in primary care: a cohort study.</ArticleTitle>
+        <Abstract>
+          <AbstractText Label="OBJECTIVE">To evaluate cardiovascular mortality following statin initiation in CPRD Aurum.</AbstractText>
+          <AbstractText Label="METHODS">Retrospective cohort study approved by CPRD ISAC protocol 21_000456 using propensity score matching and Cox models.</AbstractText>
+          <AbstractText Label="RESULTS">Hazard ratio 0.82 (95% CI 0.76 to 0.89) for all-cause mortality.</AbstractText>
+        </Abstract>
+        <AuthorList CompleteYN="Y">
+          <Author ValidYN="Y">
+            <LastName>Smith</LastName>
+            <ForeName>Jane</ForeName>
+            <Initials>J</Initials>
+            <AffiliationInfo>
+              <Affiliation>Nuffield Department of Primary Care Health Sciences, University of Oxford, Oxford, UK.</Affiliation>
+            </AffiliationInfo>
+          </Author>
+          <Author ValidYN="Y">
+            <LastName>O'Connor</LastName>
+            <ForeName>Maria</ForeName>
+            <Initials>M</Initials>
+            <AffiliationInfo>
+              <Affiliation>Institute of Applied Health Research, University of Birmingham, Birmingham, UK.</Affiliation>
+            </AffiliationInfo>
+          </Author>
+        </AuthorList>
+      </Article>
+    </MedlineCitation>
+    <PubmedData>
+      <ArticleIdList>
+        <ArticleId IdType="pubmed">38001234</ArticleId>
+        <ArticleId IdType="pmc">PMC9876543</ArticleId>
+        <ArticleId IdType="doi">10.1136/bmjopen-2023-090001</ArticleId>
+      </ArticleIdList>
+    </PubmedData>
+  </PubmedArticle>
+</PubmedArticleSet>

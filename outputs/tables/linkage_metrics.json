@@ -1,0 +1,167 @@
+{
+  "generated_utc": "2026-12-21T20:44:28Z",
+  "seed": 42,
+  "bootstrap_iterations": 2000,
+  "linkage_counts": {
+    "approved_studies_total": 3433,
+    "approved_studies_linked": 748,
+    "bibliography_total": 3824,
+    "bibliography_linked": 901,
+    "linkage_pairs_total": 974,
+    "tier_counts": {
+      "Tier 1A": 514,
+      "Tier 1B": 295,
+      "Tier 2A": 164,
+      "Tier 2B": 1
+    },
+    "tier3_candidates_total": 6220,
+    "approved_studies_by_temporal_stratum": {
+      "2015_2021": {
+        "total": 1796,
+        "linked": 630
+      },
+      "2022_2024": {
+        "total": 976,
+        "linked": 116
+      },
+      "2025_2026": {
+        "total": 661,
+        "linked": 2
+      }
+    },
+    "approved_studies_by_type": {
+      "Feasibility Study": {
+        "total": 87,
+        "linked": 0
+      },
+      "Protocol": {
+        "total": 3346,
+        "linked": 748
+      }
+    },
+    "bibliography_by_temporal_stratum": {
+      "2015_2024": {
+        "total": 2377,
+        "linked": 794
+      },
+      "2025_2027": {
+        "total": 176,
+        "linked": 107
+      },
+      "pre_2015": {
+        "total": 1271,
+        "linked": 0
+      }
+    }
+  },
+  "strata": {
+    "A_tier1": {
+      "population_n": 809,
+      "sample_n": 40,
+      "evaluable_n": 40,
+      "indeterminate_n": 0,
+      "unevaluated_n": 0,
+      "sampling_weight": 20.225,
+      "tp_count": 38,
+      "fp_count": 2,
+      "fp_rate": 0.05,
+      "fp_rate_wilson_ci_95": [
+        0.013821,
+        0.165039
+      ],
+      "precision": 0.95,
+      "precision_wilson_ci_95": [
+        0.834961,
+        0.986179
+      ]
+    },
+    "B_tier2": {
+      "population_n": 165,
+      "sample_n": 50,
+      "evaluable_n": 48,
+      "indeterminate_n": 2,
+      "unevaluated_n": 0,
+      "sampling_weight": 3.4375,
+      "tp_count": 44,
+      "fp_count": 4,
+      "fp_rate": 0.083333,
+      "fp_rate_wilson_ci_95": [
+        0.032884,
+        0.195533
+      ],
+      "precision": 0.916667,
+      "precision_wilson_ci_95": [
+        0.804467,
+        0.967116
+      ]
+    },
+    "C_unmatched_approved_2015_2022": {
+      "population_n": 1411,
+      "sample_n": 50,
+      "evaluable_n": 48,
+      "indeterminate_n": 2,
+      "unevaluated_n": 0,
+      "sampling_weight": 29.395833,
+      "confirmed_unmatched_count": 32,
+      "fn_count": 16,
+      "fn_rate": 0.333333,
+      "fn_rate_wilson_ci_95": [
+        0.216768,
+        0.474599
+      ]
+    },
+    "D_unmatched_bib_2016_plus": {
+      "population_n": 1480,
+      "sample_n": 50,
+      "evaluable_n": 49,
+      "indeterminate_n": 1,
+      "unevaluated_n": 0,
+      "sampling_weight": 30.204082,
+      "confirmed_unmatched_count": 28,
+      "fn_count": 21,
+      "fn_rate": 0.428571,
+      "fn_rate_wilson_ci_95": [
+        0.300233,
+        0.567295
+      ]
+    }
+  },
+  "ipw_summary": {
+    "overall_precision": 0.944353,
+    "overall_precision_ci_95": [
+      0.882059,
+      0.992941
+    ],
+    "overall_fp_rate": 0.055647,
+    "overall_fp_rate_ci_95": [
+      0.007059,
+      0.117941
+    ],
+    "approved_studies_2015_2022_recall": 0.580572,
+    "approved_studies_2015_2022_recall_ci_95": [
+      0.495173,
+      0.694329
+    ],
+    "bibliography_2016_plus_recall": 0.572796,
+    "bibliography_2016_plus_recall_ci_95": [
+      0.500383,
+      0.661104
+    ],
+    "overall_recall": 0.576142,
+    "overall_recall_ci_95": [
+      0.517052,
+      0.644962
+    ],
+    "population_weights": {
+      "N_A": 809,
+      "N_B": 165,
+      "N_C_unmatched": 1411,
+      "N_D_unmatched": 1480,
+      "N_protocol_2015_2022_matched_t1": 556,
+      "N_protocol_2015_2022_matched_t2": 134,
+      "N_bib_2016_plus_matched_t1": 736,
+      "N_bib_2016_plus_matched_t2": 165
+    }
+  },
+  "audit_scope": "baseline_pre_r1_internal_linkage"
+}

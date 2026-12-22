@@ -1,0 +1,30 @@
+stage_order,cohort_stream,stage,count,delta,denominator,percentage,reconciliation_note
+1,approved_studies,approved_studies_total,3433,0,3433,100.0,All scraped records in cprd_approved_studies.csv
+2,approved_studies,approved_feasibility_excluded,87,-87,3433,2.5,Feasibility studies excluded from primary protocol evaluation
+3,approved_studies,approved_protocols_total,3346,0,3433,97.5,3433 - 87 = 3346
+4,approved_studies,protocols_linked_internal_existing,765,765,3346,22.9,Protocols with >=1 cleaned baseline internal link
+5,approved_studies,protocols_linked_internal_recovered_only,57,57,3346,1.7,Additional protocols newly linked via internal ID recovery
+6,approved_studies,protocols_linked_external_only,277,277,3346,8.3,Additional protocols newly linked solely via Europe PMC / OpenAlex
+7,approved_studies,protocols_linked_any_item,1099,0,3346,32.8,Unique protocols with >=1 linked publication of any content type
+8,approved_studies,protocols_linked_non_results_only,10,-10,3346,0.3,Protocols whose only linked items are non-results (protocols/preprints/letters/etc.)
+9,approved_studies,protocols_linked_primary_results,1089,0,3346,32.5,Unique protocols with >=1 primary results publication (matches protocol_adherence_summary)
+10,approved_studies,protocols_unlinked_primary_results,2257,-2257,3346,67.5,3346 - 1089 = 2257
+11,approved_studies,protocols_2015_2021_mature_linked,785,0,1782,44.1,Mature 2015-2021 protocols with >=1 primary results publication
+12,bibliography_and_external,cprd_bibliography_total,3824,0,3824,100.0,All scraped entries in cprd_bibliography.csv
+13,bibliography_and_external,bibliography_results_publications,3748,0,3824,98.0,original_research + hta_nihr_report
+14,bibliography_and_external,bibliography_non_results_items,76,-76,3824,2.0,"Published protocols, preprints, letters/editorials, errata, posters, placeholders"
+15,bibliography_and_external,external_hits_validated_total,520,0,520,100.0,Validated protocol-ID external search hits
+16,bibliography_and_external,external_hits_recovered_internal,101,-101,520,19.4,Validated hits already in CPRD Bibliography (promoted as recovered internal)
+17,bibliography_and_external,external_hits_outside_bibliography,419,0,520,80.6,Validated hits outside CPRD Bibliography
+18,bibliography_and_external,external_hits_excluded_non_research,78,-78,419,18.6,Excluded external non-research / uncorroborated hits
+19,bibliography_and_external,external_hits_included_results,341,0,419,81.4,Included external original research / HTA hits
+20,linkage_to_adherence,tier1b_cross_format_collisions_removed,59,-59,1049,5.6,Uncorroborated Tier 1B zero-padded ID collisions removed by R1 repair
+21,linkage_to_adherence,pairs_internal_existing,990,990,1394,71.0,Cleaned baseline internal protocol-publication pairs
+22,linkage_to_adherence,pairs_internal_recovered,63,63,1394,4.5,Recovered internal pairs (expanded ISAC/RDG/MHRA context + XML scan)
+23,linkage_to_adherence,pairs_external_discovered,341,341,1394,24.5,Newly linked external results pairs (Europe PMC / OpenAlex)
+24,linkage_to_adherence,unified_linkage_pairs_total,1394,0,1394,100.0,990 + 63 + 341 = 1394
+25,linkage_to_adherence,pairs_excluded_non_results_or_feasibility,28,-28,1394,2.0,Non-results items & feasibility studies excluded from primary adherence
+26,linkage_to_adherence,primary_adherence_pairs_total,1366,0,1394,98.0,Primary empirical-results protocol pairs (include_in_primary_adherence == True; scored=1366)
+27,linkage_to_adherence,primary_adherence_original_research_pairs,1353,0,1366,99.0,Primary adherence pairs classified as original_research
+28,linkage_to_adherence,primary_adherence_hta_nihr_pairs,13,0,1366,1.0,Primary adherence pairs classified as hta_nihr_report
+29,linkage_to_adherence,protocol_adherence_summary_unique_protocols,1089,0,3346,32.5,Unique approved protocols in protocol_adherence_summary.csv
